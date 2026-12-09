@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MarketMood</title>
+<meta name="claude:search" content="Slovenska spletna stran s tečaji in novicami za Bitcoin, Ethereum, Solano, PEPE, XRP, zlato in delnico NVIDIA. Toplotni zemljevid sredstev, merilnik strahu in pohlepa z zgodovino 30 dni, kalkulator kaj če bi vložil pred tednom, interaktivni graf NVIDIE, novice z viri, objave z argumenti optimistov in pesimistov ter pretvornik evrov. Kobaltno in ledeno modra, igriv tržni bilten.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE: igriv, živ tržni bilten, ki ga je zabavno raziskovati, a pošten.
+   IDEA: borzni toplotni zemljevid — ploščice, obarvane po premiku cene.
+   PICTURE: klikljive ploščice na kobaltnem polju, bitcoin največji; preklop 24 ur / 7 dni.
+   COLOUR and TYPE: kobaltna #2541f5 vodi, ledeno modra #e3e9ff podpira, globoka tinta #0e1030; zelena/rdeča le za gor/dol. Sora + Inter.
+   LAYOUT: modri junak s toplotnim zemljevidom, trak, rumen pas trga z merilnikom, kartice, kaj-če kalkulator + strah, NVIDIA, novice, pretvornik, vodič, noga. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0d26);--ink:light-dark(#0e1030,#eef0ff);--mute:light-dark(#5a5f86,#a7acd6);--surf:light-dark(#f0f2ff,#161a40);--line:light-dark(#dfe3fb,#262b5c);--blue:#2541f5;--sun:#e3e9ff;--deep:#0e1030;--up:light-dark(#00975f,#3ee6a0);--dn:light-dark(#e0284f,#ff6b85)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.05;text-wrap:balance;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(28px,4vw,42px)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}.up{color:var(--up)}.dn{color:var(--dn)}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid #7f97ff;outline-offset:2px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+.note{font-size:13px;color:var(--mute)}.note a{color:inherit}
+.fig{position:relative}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--blue);color:#fff;border-bottom:1px solid rgba(255,255,255,.15)}
+.nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font:800 22px Sora,sans-serif;text-decoration:none;color:inherit}.logo svg{width:34px;height:34px}
+.links{display:flex;gap:2px;margin-left:auto;overflow-x:auto}
+.links a{flex:none;color:inherit;text-decoration:none;font-weight:500;padding:10px 11px;border-radius:10px}.links a:hover{background:rgba(255,255,255,.14)}
+@media(max-width:860px){.links{margin-left:0;width:100%}}
+</style>
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="#top"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="12" cy="20" r="10" fill="#9fb4ff"/><circle cx="24" cy="11" r="7" fill="#fff"/><circle cx="26" cy="25" r="4.5" fill="#ff6b85"/></svg>MarketMood</a>
+  <div class="links"><a href="#trg">Trg</a><a href="#tecaji">Tečaji</a><a href="#kajce">Kaj, če</a><a href="#nvidia">NVIDIA</a><a href="#novice">Novice</a><a href="#pretvornik">Pretvornik</a><a href="#vodic">Vodič</a></div>
+</div></nav>
+
+<style>
+.hero{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,48px);align-items:center}
+.hero h1{font-size:clamp(36px,5.2vw,60px);font-weight:800}
+.hero p{font-size:17px;max-width:32em;margin:18px 0 26px;color:#dfe4ff}
+.cd{display:flex;gap:18px;align-items:center;flex-wrap:wrap;background:#fff;color:var(--deep);border-radius:20px;padding:16px 20px;width:fit-content}
+.cd b{font:700 34px Sora,sans-serif;font-variant-numeric:tabular-nums}.cd small{display:block;font-size:13px;font-weight:600}
+.slots{display:flex;gap:6px}.slots span{padding:4px 9px;border-radius:8px;background:rgba(14,16,48,.1);font-size:14px}.slots span.on{background:var(--blue);color:#fff;font-weight:600}
+.heat{display:grid;gap:12px}
+.hbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.hbar span{font-size:14px;color:#c9d1ff}
+.ptab{display:flex;background:rgba(14,16,48,.35);border-radius:99px;padding:4px}
+.ptab button{border:0;background:transparent;color:#fff;border-radius:99px;padding:9px 16px;min-height:40px;font-size:14px;font-weight:600}
+.ptab button[aria-pressed=true]{background:#fff;color:var(--deep)}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(3,minmax(118px,auto));gap:8px;grid-template-areas:"bitcoin bitcoin nvidia nvidia" "bitcoin bitcoin ethereum ethereum" "solana ripple pepe gold"}
+.tile{border:0;border-radius:18px;padding:14px 16px;color:#fff;text-align:left;display:flex;flex-direction:column;justify-content:space-between;gap:8px;transition:background .5s,transform .15s;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+.tile:hover{transform:scale(1.015)}.tile[aria-pressed=true]{box-shadow:inset 0 0 0 3px #fff}
+.tile .tn{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600}.tile .tn i{width:12px;height:12px;border-radius:50%;flex:none;box-shadow:0 0 0 2px rgba(255,255,255,.7)}
+.tile .tp{font:800 clamp(22px,2.6vw,30px)/1 Sora,sans-serif;font-variant-numeric:tabular-nums}
+.tile .tc{font-size:13px;opacity:.9;font-variant-numeric:tabular-nums}
+.tile.big .tp{font-size:clamp(34px,4.6vw,56px)}.tile.big .tn{font-size:17px}
+.tile.mid .tp{font-size:clamp(26px,3.2vw,38px)}
+@media(max-width:520px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;grid-auto-rows:minmax(104px,auto);grid-template-areas:"bitcoin bitcoin" "nvidia ethereum" "solana ripple" "pepe gold"}.tile.big{min-height:150px}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+  <div>
+    <h1>Kripto, zlato in NVIDIA, razloženo trikrat na dan.</h1>
+    <p>Tečaji, razpoloženje trga in novice za sedem sredstev, z argumenti obeh strani, da se odločiš sam. Klikni ploščico za novice o tem sredstvu.</p>
+    <div class="cd" aria-live="polite">
+      <div><small>Naslednja objava čez</small><b id="cd">--:--:--</b></div>
+      <div class="slots" id="slots"><span>08:00</span><span>15:00</span><span>20:00</span></div>
+    </div>
+  </div>
+  <div class="heat">
+    <div class="hbar"><span>Zelena je rast, rdeča padec. Močnejša barva pomeni večji premik.</span><div class="ptab" role="group" aria-label="Obdobje"><button data-per="d" aria-pressed="false">24 ur</button><button data-per="w" aria-pressed="true">7 dni</button></div></div>
+    <div class="tiles" id="tiles" aria-label="Toplotni zemljevid sredstev"></div>
+  </div>
+</div></header>
+
+<style>
+.tape{background:var(--deep);color:#fff;overflow:hidden;white-space:nowrap;font-size:15px}
+.tape-in{display:inline-flex;gap:36px;padding:12px 0;animation:tape 45s linear infinite}
+.tape-in b{font-weight:600;margin-right:6px;color:var(--sun)}
+.tape .up{color:#3ee6a0}.tape .dn{color:#ff6b85}
+@keyframes tape{to{transform:translateX(-50%)}}
+.mkt{background:var(--sun);color:var(--deep)}
+.mkt .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,4vw,48px);align-items:center}
+@media(max-width:900px){.mkt .wrap{grid-template-columns:minmax(0,1fr)}}
+.gauge{background:#fff;border-radius:28px;padding:22px 22px 18px;box-shadow:0 18px 0 -8px rgba(14,16,48,.18);margin:0;color:var(--deep)}
+.gauge svg{width:100%;height:auto;display:block}
+.gv{text-align:center;margin-top:-6px}.gv b{font:800 clamp(44px,6vw,60px) Sora,sans-serif;display:block;line-height:1}.gv span{font:700 19px Sora,sans-serif}
+.streak{margin-top:12px;background:var(--deep);color:var(--sun);border-radius:12px;padding:10px 14px;font-size:15px;font-weight:600;text-align:center}
+#needle{transform-origin:200px 200px;transition:transform 1.6s cubic-bezier(.2,1.4,.4,1)}
+.mk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 32px;margin-top:22px}
+.mk small{display:block;font-size:14px;font-weight:600;opacity:.75}
+.mk b{font:700 clamp(26px,3vw,34px) Sora,sans-serif;display:block;margin:4px 0}
+.dom{height:10px;border-radius:9px;background:rgba(14,16,48,.15);overflow:hidden;margin-top:8px}.dom i{display:block;height:100%;background:var(--blue)}
+.mkt .up{color:#006b43}.mkt .dn{color:#b3133a}
+@media(max-width:460px){.mk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="tape" aria-hidden="true"><div class="tape-in" id="tape"></div></div>
+<section class="band mkt" id="trg"><div class="wrap">
+  <figure class="gauge" aria-label="Indeks strahu in pohlepa">
+    <h2 style="font-size:21px;margin:0 0 4px">Kako se danes počutijo kripto vlagatelji?</h2>
+    <p class="note" style="margin:0 0 10px;color:#5a5f86">Indeks strahu in pohlepa meri razpoloženje celotnega kripto trga iz nihanj cen, obsega trgovanja, družbenih omrežij in Googlovih iskanj. 0 pomeni panično prodajo, 100 evforičen nakup.</p>
+    <svg viewBox="0 0 400 225" role="img">
+      <defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#e0284f"/><stop offset=".3" stop-color="#ff8a3d"/><stop offset=".5" stop-color="#ffd23f"/><stop offset=".75" stop-color="#7bd44a"/><stop offset="1" stop-color="#00975f"/></linearGradient></defs>
+      <path d="M40 200a160 160 0 0 1 320 0" fill="none" stroke="#eceefb" stroke-width="44"/>
+      <path d="M40 200a160 160 0 0 1 320 0" fill="none" stroke="url(#gg)" stroke-width="34"/>
+      <g id="ticks"></g>
+      <g id="needle" style="transform:rotate(-90deg)"><path d="M200 200L196 70l4-14 4 14z" fill="#0e1030"/></g>
+      <circle cx="200" cy="200" r="16" fill="#0e1030"/><circle cx="200" cy="200" r="6" fill="#2541f5"/>
+      <text x="28" y="222" font-size="13" fill="#5a5f86" font-family="Inter">Skrajni strah</text>
+      <text x="372" y="222" font-size="13" fill="#5a5f86" text-anchor="end" font-family="Inter">Skrajni pohlep</text>
+    </svg>
+    <div class="gv"><b id="fgv">–</b><span id="fgl">Nalagam …</span><div class="note" style="color:#5a5f86">Vir: alternative.me · osveži se enkrat na dan</div></div>
+    <div class="streak" id="streak"></div>
+  </figure>
+  <div>
+    <h2>Trg danes</h2>
+    <div class="mk">
+      <div><small>Vrednost celotnega kripto trga</small><b class="num" id="mcap">1,86 bilijona $</b><span id="mchg"></span></div>
+      <div><small>Delež bitcoina na trgu</small><b class="num" id="dom">53,6 %</b><div class="dom"><i id="domb" style="width:53.6%"></i></div></div>
+      <div><small>Promet v zadnjih 24 urah</small><b class="num" id="vol">88 milijard $</b><span style="font-size:14px">vse kriptovalute skupaj</span></div>
+      <div><small id="evl">Danes ob 20:00</small><b id="evt">Fed odloča o obrestih</b><span id="evx" style="font-size:14px">Zadnja odločitev letos; trg pričakuje dvig za četrt točke.</span></div>
+    </div>
+    <p style="font-size:13px;margin:22px 0 0;opacity:.75" id="mkts">Posnetek: 9. 12. 2026, 13:45 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka.</p>
+  </div>
+</div></section>
+
+<style>
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:16px}
+.coin{text-align:left;background:var(--surf);border:2px solid transparent;border-radius:24px;padding:20px;display:grid;gap:12px;align-content:start;transition:transform .2s,border-color .2s}
+.coin:hover{transform:translateY(-3px);border-color:var(--c)}.coin[aria-pressed=true]{border-color:var(--c);background:var(--bg)}
+.coin .top{display:flex;align-items:center;gap:12px}
+.badge{width:46px;height:46px;border-radius:50%;background:var(--c);display:grid;place-items:center;color:#fff;font:700 14px Sora,sans-serif;flex:none;box-shadow:inset 0 -4px 8px rgba(0,0,0,.2)}
+.coin h3{font-size:19px}.coin .sym{color:var(--mute);font-size:13px}
+.sent{margin-left:auto;font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;background:var(--bg);white-space:nowrap}
+.price{font:700 30px Sora,sans-serif}
+.chg{display:flex;gap:16px;font-size:14px;font-weight:600;flex-wrap:wrap}.chg em{font-style:normal;color:var(--mute);font-weight:500;margin-right:4px}
+.spark{width:100%;height:56px;display:block}
+</style>
+<section class="band" id="tecaji"><div class="wrap">
+  <div class="head"><div><h2>Tečaji in razpoloženje</h2><p class="note" id="upd">Nalagam tečaje …</p></div><p class="note" style="max-width:28em">Klikni kartico, da vidiš samo novice in objave o tem sredstvu.</p></div>
+  <div class="grid" id="coins"></div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+.wif{background:var(--surf);border-radius:28px;padding:clamp(20px,3vw,32px)}
+.wif h2{font-size:clamp(24px,3vw,34px)}
+.amt{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:16px 0 8px}
+.amt input{width:9em;font:700 22px Sora,sans-serif;padding:10px 14px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);min-height:52px}
+.amt input:focus{border-color:var(--blue);outline:0}
+.rows{display:grid;gap:8px;margin-top:14px}
+.wr{display:grid;grid-template-columns:6.5em minmax(0,1fr) 6.5em;gap:10px;align-items:center;font-size:15px}
+.wr .l{font-weight:600}.wr .v{text-align:right}
+.wr .v b{display:block;font:700 16px Sora,sans-serif}.wr .v small{font-size:13px;font-weight:600}
+.bar{height:30px;background:var(--bg);border-radius:9px;position:relative;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;border-radius:9px;transition:width .6s cubic-bezier(.2,.9,.3,1)}
+.bar s{position:absolute;top:0;bottom:0;width:2px;background:var(--ink);opacity:.5;text-decoration:none}
+.verdict{margin-top:16px;padding:14px 16px;border-radius:16px;background:var(--bg);font-size:15px}
+.panel h2{font-size:clamp(24px,3vw,34px);margin-bottom:6px}
+.fg{height:270px;margin-top:20px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-top:10px}.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}
+</style>
+<section class="band" id="kajce" style="padding-top:0"><div class="wrap two">
+  <div class="wif">
+    <h2>Kaj, če bi pred tednom vložil …</h2>
+    <div class="amt"><input id="wamt" type="number" inputmode="decimal" min="0" value="100" aria-label="Znesek v evrih"><span style="font:700 22px Sora,sans-serif">€ v vsako sredstvo?</span></div>
+    <p class="note" style="margin:0">Navpična črta je tvoj vložek. Po zadnjih 7 dnevih, brez provizij.</p>
+    <div class="rows" id="wrows"></div>
+    <div class="verdict" id="verd"></div>
+  </div>
+  <div class="panel">
+    <h2>Strah zadnjih 30 dni</h2>
+    <p class="note">Indeks strahu in pohlepa po dnevih. Pod 25 je skrajni strah.</p>
+    <div class="fig fg"><svg id="fgc" role="img" aria-label="Indeks strahu in pohlepa zadnjih 30 dni"></svg></div>
+    <div class="legend"><span><i style="background:#e0284f"></i>Skrajni strah (0–24)</span><span><i style="background:#ff8a3d"></i>Strah (25–44)</span><span><i style="background:#ffd23f"></i>Nevtralno</span><span><i style="background:#00975f"></i>Pohlep</span></div>
+  </div>
+</div></section>
+
+<style>
+.nv{background:var(--deep);color:#e6e9ff}
+.nvg{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start}
+@media(max-width:900px){.nvg{grid-template-columns:minmax(0,1fr)}}
+.nv h2{color:#fff}.nv .note{color:#a7acd6}
+.nvp{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:14px 0 6px}
+.nvp b{font:800 clamp(40px,6vw,58px) Sora,sans-serif;color:#fff}
+.nv .up{color:#3ee6a0}.nv .dn{color:#ff6b85}
+.nvc{height:320px;margin-top:10px;touch-action:pan-y}
+.tip{position:absolute;pointer-events:none;background:var(--sun);color:var(--deep);border-radius:10px;padding:6px 10px;font-size:13px;font-weight:700;white-space:nowrap;transform:translate(-50%,-125%);display:none}
+.facts div{padding:14px 0;border-top:1px solid #262b5c}
+.facts small{display:block;color:#a7acd6;font-size:14px}.facts b{font:700 22px Sora,sans-serif;color:#fff}
+.rng{position:relative;height:10px;border-radius:9px;background:linear-gradient(90deg,#ff6b85,#ffd23f,#3ee6a0);margin:12px 0 6px}
+.rng i{position:absolute;top:-5px;width:5px;height:20px;background:#fff;border-radius:3px;transform:translateX(-50%)}
+.why{background:#76b900;color:#0d1a00;border-radius:22px;padding:18px 20px;margin-top:18px}
+.why h3{font-size:19px;margin-bottom:8px}.why p{margin:0 0 8px;font-size:15px}.why a{color:inherit}
+</style>
+<section class="band nv" id="nvidia"><div class="wrap nvg">
+  <div>
+    <h2 id="nvt">NVIDIA na dan roka za četrtletno poročilo</h2>
+    <div class="nvp"><b class="num" id="nvpr">132,29 $</b><span id="nvch"></span></div>
+    <p class="note" id="nvs">Posnetek med trgovanjem 9. 12. 2026 · zaključni tečaji: NVIDIA Investor Relations. Premakni miško ali prst po grafu.</p>
+    <div class="fig nvc" id="nvbox"><svg id="nvc" role="img" aria-label="Tečaj delnice NVIDIA zadnji mesec"></svg><div class="tip" id="tip"></div></div>
+  </div>
+  <div>
+    <div class="facts">
+      <div><small>Sprememba v enem mesecu</small><b class="num" id="nvm"></b></div>
+      <div><small>52-tedenski razpon</small><b class="num" id="nvr">124,50 $ – 243,37 $</b><div class="rng"><i id="rngi"></i></div><span class="note">Bela črta je današnja cena.</span></div>
+      <div><small>Tržna vrednost</small><b class="num" id="nvcap">okoli 3,1 bilijona $</b></div>
+    </div>
+    <div class="why">
+      <h3>Zakaj je danes v novicah</h3>
+      <div id="why">
+      <p>NVIDIA mora do danes oddati zamujeno četrtletno poročilo 10-Q. Med drugim preverja morebitne neustrezne odnose med vodilnimi in kupci.</p>
+      <p>Delnica je padala pet dni zapored, danes se odbija. Ob odstopu direktorja in novih izvoznih pravilih je bil mesec za delnico zelo težak.</p>
+      <p style="font-size:13px">Viri: <a href="https://www.thecoinrepublic.com/2026/12/09/nvidia-stock-surges-ahead-of-10-q-filing-deadline-whats-next/">The Coin Republic</a>, <a href="https://247wallst.com/investing/2026/12/09/nvidia-could-be-the-deal-of-the-decade-heres-why/">24/7 Wall St.</a></p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 20px}
+.chip{border:1.5px solid var(--line);background:var(--bg);border-radius:99px;padding:9px 15px;min-height:44px;font-size:15px}
+.chip[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
+.news{list-style:none;padding:0;margin:0}
+.news li{padding:16px 0;border-top:1px solid var(--line);display:grid;gap:4px}
+.news h3{font:600 17px/1.35 Inter,sans-serif}.news p{margin:0;color:var(--mute);font-size:15px}
+.tag{font-size:13px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}.tag span{background:var(--surf);padding:2px 8px;border-radius:6px}.tag a{color:var(--mute)}
+.post{background:var(--surf);border-radius:24px;padding:clamp(18px,3vw,28px);margin-bottom:16px}
+.post header{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:10px}.post header b{font:700 20px Sora,sans-serif;background:var(--blue);color:#fff;padding:2px 10px;border-radius:8px}
+.post h3{font-size:24px;margin-bottom:10px}
+.pc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin:16px 0}
+@media(max-width:560px){.pc{grid-template-columns:minmax(0,1fr)}}
+.pc div{background:var(--bg);border-radius:14px;padding:14px 16px;font-size:15px}.pc h4{margin:0 0 6px;font-size:15px}.pc ul{margin:0;padding-left:18px}
+.mean{background:var(--blue);color:#fff;border-radius:14px;padding:14px 16px;font-size:15px}.mean b{display:block;margin-bottom:4px;color:var(--sun)}
+.empty{padding:24px;border:2px dashed var(--line);border-radius:18px;color:var(--mute);list-style:none}
+</style>
+<section class="band" id="novice"><div class="wrap">
+  <div class="two" style="grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)">
+    <div>
+      <h2>Novice dneva</h2>
+      <p class="note" id="ndate">Današnje novice, 9. decembra, z viri.</p>
+      <div class="chips" id="chips"></div>
+      <ul class="news" id="news"></ul>
+    </div>
+    <div id="objave">
+      <h2>Današnje objave</h2>
+      <p class="note">Najnovejša na vrhu. Primera objav, sestavljena iz današnjih podatkov.</p>
+      <div id="posts" style="margin-top:20px"></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.conv{background:var(--blue);color:#fff;border-radius:32px;padding:clamp(22px,4vw,44px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+@media(max-width:760px){.conv{grid-template-columns:minmax(0,1fr)}}
+.conv label{display:block;font-size:14px;margin:14px 0 6px;opacity:.85}
+.conv input,.conv select{width:100%;font:16px Inter,sans-serif;padding:13px 14px;border-radius:12px;border:0;background:#fff;color:var(--deep);min-height:48px}
+.res{font:800 clamp(36px,6vw,58px)/1.05 Sora,sans-serif;color:#fff;overflow-wrap:anywhere}
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.presets button{background:transparent;border:1.5px solid currentColor;border-radius:99px;padding:8px 14px;min-height:44px}
+</style>
+<section class="band" id="pretvornik" style="padding-top:0"><div class="wrap">
+  <div class="conv">
+    <div>
+      <h2>Koliko dobim za svoje evre?</h2>
+      <label for="eur">Znesek v evrih</label><input id="eur" type="number" inputmode="decimal" min="0" value="100">
+      <div class="presets" id="pre"><button data-v="50">50 €</button><button data-v="100">100 €</button><button data-v="500">500 €</button><button data-v="1000">1.000 €</button></div>
+      <label for="sel">Sredstvo</label><select id="sel"></select>
+    </div>
+    <div aria-live="polite"><div class="res num" id="res">–</div><p id="resn" style="opacity:.85;margin:12px 0 0"></p></div>
+  </div>
+</div></section>
+
+<style>
+.guide{background:var(--surf)}
+.g4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px;margin-top:28px}
+.g4 h3{font-size:21px;margin:14px 0 8px}.g4 p{margin:0;color:var(--mute)}.g4 svg{width:56px;height:56px}
+</style>
+<section class="band guide" id="vodic"><div class="wrap">
+  <h2>Kdaj se najbolj splača vlagati?</h2>
+  <div class="g4">
+    <div><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="#2541f5"/><path d="M12 36l9-10 7 6 15-16" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Pravi trenutek</h3><p>Dna in vrha nihče zanesljivo ne napove. Največji odboji se pogosto zgodijo prav sredi hudih padcev, ko je strah največji.</p></div>
+    <div><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="#2541f5"/><g fill="#ffffff"><rect x="13" y="30" width="7" height="12" rx="2"/><rect x="24.5" y="24" width="7" height="18" rx="2"/><rect x="36" y="17" width="7" height="25" rx="2"/></g></svg><h3>Postopno vlaganje</h3><p>Enak znesek v rednih presledkih (DCA) zmanjša tveganje slabe izbire trenutka. Dobička ne zagotavlja.</p></div>
+    <div><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="#2541f5"/><path d="M14 34a14 14 0 0 1 28 0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/><path d="M28 34l7-8" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><h3>Signali, ki jih spremljamo</h3><p>Indeks strahu in pohlepa, prilivi v ETF-je, obrestne mere ameriške centralne banke in pri delnicah četrtletni rezultati.</p></div>
+    <div><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="#2541f5"/><path d="M28 13l13 5v9c0 8-6 14-13 16-7-2-13-8-13-16v-9z" fill="#ffffff"/><path d="M22 28l4 4 8-8" fill="none" stroke="#0e1030" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Preden kupiš</h3><p>Vloži le, kar si lahko privoščiš izgubiti, ne vsega v eno sredstvo, premisli o hrambi in davkih. PEPE je kot memekovanec najbolj tvegan.</p></div>
+  </div>
+</div></section>
+
+<style>
+.foot{background:var(--deep);color:#d4d8f5}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px}
+@media(max-width:760px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+.foot h2{color:#fff;font-size:28px;margin-bottom:12px}.foot p{margin:0 0 10px;max-width:60ch}
+</style>
+<footer class="band foot"><div class="wrap">
+  <div>
+    <h2>Ali se splača kupiti ali prodati?</h2>
+    <p>MarketMood ne daje priporočil za nakup ali prodajo. Povzamemo novice, razpoloženje ter argumente optimistov in pesimistov, odločitev pa je tvoja.</p>
+    <p>Kriptovalute in posamezne delnice so lahko zelo nestanovitne, memekovanci še posebej. Za osebni nasvet se obrni na licenciranega finančnega svetovalca.</p>
+  </div>
+  <div>
+    <p>Tečaji so posnetek ob objavi in se lahko razlikujejo od trenutnih. NVIDIA je v dolarjih, kripto in zlato v evrih.</p>
+    <p style="font-size:13px;color:#a7acd6">Viri: CoinGecko, CoinPaprika in alternative.me (kripto, zlato prek PAXG, preračunano na gram, indeks strahu in pohlepa), NVIDIA Investor Relations in Robinhood (delnica).</p>
+    <p style="margin-top:24px;font:800 20px Sora,sans-serif;color:var(--sun)">MarketMood</p>
+  </div>
+</div></footer>
+
+
+<script>
+{
+const FINNHUB_KEY=''; // brezplačen ključ s finnhub.io za NVIDIO v živo
+const EURUSD=1.086;
+const C=[
+ {id:'bitcoin',n:'Bitcoin',s:'BTC',c:'#f7931a',u:'€',p:47049,d:4.5,w:-14.5},
+ {id:'ethereum',n:'Ethereum',s:'ETH',c:'#627eea',u:'€',p:1400.23,d:2.8,w:-9.2},
+ {id:'solana',n:'Solana',s:'SOL',c:'#9945ff',u:'€',p:57.99,d:1.6,w:-13.4},
+ {id:'nvidia',n:'NVIDIA',s:'NVDA',c:'#76b900',u:'$',p:132.29,d:1.9,w:-12.8,stock:1},
+ {id:'ripple',n:'XRP',s:'XRP',c:'#23292f',u:'€',p:0.7579,d:0.6,w:-12.9},
+ {id:'pepe',n:'PEPE',s:'PEPE',c:'#3d9a3d',u:'€',p:0.000003288,d:-1.9,w:-4.1},
+ {id:'pax-gold',n:'Zlato',s:'g',b:'Au',c:'#c9a227',u:'€/g',p:3456/31.1035,gold:1,d:0.5,w:3.4}
+];
+let SNAP='9. 12. 2026 ob 20:33 (PEPE in zlato: 8. 12. ob 6:37)';
+let NV=[['9. 11.',178.67],['10. 11.',168.89],['11. 11.',173.73],['12. 11.',166.19],['13. 11.',162.85],['16. 11.',156.14],['17. 11.',155.46],['18. 11.',150.96],['19. 11.',145.98],['20. 11.',125.53],['23. 11.',165.05],['24. 11.',155.38],['25. 11.',149.3],['27. 11.',150.49],['30. 11.',152.55],['1. 12.',156.67],['2. 12.',151.72],['3. 12.',150.57],['4. 12.',138.81],['7. 12.',130.87],['8. 12.',129.86],['9. 12.',132.29]];
+C.find(c=>c.id==='nvidia').sp=NV.map(x=>x[1]).slice(-6);
+let RANGE=[124.5,243.37];
+let FG=[32,29,28,20,13,10,10,12,11,10,12,12,11,11,11,13,11,12,10,11,19,12,12,13,6,9,8,6,7,5];
+let NEWS=[
+ {k:['bitcoin','nvidia','pax-gold'],cat:'Makro',h:'Fed danes ob 20:00 objavi zadnjo odločitev o obrestih letos',x:'Trg pričakuje dvig za četrt odstotne točke; ključno bo, kaj Fed napove za naprej.',src:'Nexo',url:'https://nexo.com/blog/markets-today-december-9'},
+ {k:['bitcoin'],cat:'Tečaj',h:'Bitcoin je 22 % nad dnom s 5. decembra',x:'Po padcu na okoli 40.800 $ je zrasel proti 49.800 $, a ostaja daleč pod rekordom.',src:'CryptoTicker',url:'https://cryptoticker.io/en/bitcoin-rally-fed-day-crypto-news-49800-dollars/'},
+ {k:['bitcoin'],cat:'ETF',h:'Bitcoin ETF-ji znova s prilivi',x:'Po odlivih 4. decembra so skladi 8. decembra neto pridobili 418 milijonov $.',src:'The Crypto Times',url:'https://www.cryptotimes.io/2026/12/09/bitcoin-price-today-holds-48k-ahead-of-fomc-etf-flows-return-quantum-fears-ease/'},
+ {k:['nvidia'],cat:'Delnice',h:'NVIDIA prekinja niz petih padcev pred rokom za 10-Q',x:'Delnica se odbija; podjetje mora danes oddati zamujeno četrtletno poročilo.',src:'Yahoo Finance',url:'https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-5-day-losing-streak-as-investors-await-financial-10-q-report-130215904.html'},
+ {k:['bitcoin','ethereum','solana','ripple','pepe'],cat:'Regulacija',h:'EU pripravlja sankcije proti menjalnici KuCoin',x:'Predlog neposredno zadeva evropske uporabnike te menjalnice.',src:'CryptoTicker',url:'https://cryptoticker.io/en/crypto-market-december-9-2026/'},
+ {k:['bitcoin','ethereum'],cat:'Regulacija',h:'SEC bi lahko do praznikov objavil smernice za kripto posojila',x:'Prve smernice za strategije posojanja kriptovalut so napovedali na političnem vrhu.',src:'Gate',url:'https://www.gate.com/news/detail/gate-crypto-daily-market-reportdecember-9-2026-26162951'},
+ {k:['bitcoin','ethereum','solana','ripple','pepe'],cat:'Razpoloženje',h:'Skrajni strah traja že skoraj mesec',x:'Indeks strahu in pohlepa je pod 25 vsak dan od 13. novembra, danes je na 5.',src:'alternative.me',url:'https://alternative.me/crypto/fear-and-greed-index/'}
+];
+let POSTS=[
+ {t:'20:00',k:['bitcoin','pax-gold'],h:'Bitcoin pred Fedom: odboj sredi skrajnega strahu',o:['Odboj z dna 5. decembra je že 22-odstoten','ETF-ji so se vrnili k prilivom'],p:['Teden je še vedno globoko v minusu','Dvig obresti lahko znova pritisne na tvegana sredstva'],m:'Trg je v skrajnem strahu že skoraj mesec. Postopni vlagatelji nadaljujejo po načrtu; nihče ne ve, ali je dno že za nami.'},
+ {t:'15:00',k:['nvidia'],h:'NVIDIA na dan resnice',o:['Delnica je po mesecu padcev bistveno cenejša','Analitiki večinoma ohranjajo priporočila za nakup'],p:['Preiskava odnosov med vodilnimi in kupci ni končana','Zamujeno poročilo kaže na težave z notranjimi kontrolami'],m:'Pri posamezni delnici je tveganje novic veliko. Odločitev je smiselno počakati do objave poročila.'}
+];
+const $=q=>document.querySelector(q),esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const fmt=v=>v>=1000?v.toLocaleString('sl-SI',{maximumFractionDigits:0}):v>=1?v.toLocaleString('sl-SI',{minimumFractionDigits:2,maximumFractionDigits:2}):v.toLocaleString('sl-SI',{maximumSignificantDigits:4});
+const eur=v=>v.toLocaleString('sl-SI',{minimumFractionDigits:2,maximumFractionDigits:2})+' €';
+const f1=v=>Math.abs(v).toFixed(1).replace('.',',');
+const pct=v=>`<span class="${v>=0?'up':'dn'} num">${v>=0?'▲':'▼'} ${f1(v)} %</span>`;
+const sentOf=c=>c.w>5?['Optimizem','up']:c.w<-5?['Pesimizem','dn']:['Nevtralno',''];
+const zone=v=>v<25?'#e0284f':v<45?'#ff8a3d':v<56?'#ffd23f':v<75?'#7bd44a':'#00975f';
+let filt='all',per='w';
+function spark(a,col){const mn=Math.min(...a),mx=Math.max(...a),r=mx-mn||1;const pts=a.map((v,i)=>`${(i/(a.length-1)*100).toFixed(2)},${(28-(v-mn)/r*26).toFixed(2)}`).join(' ');return `<svg class="spark" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,30 ${pts} 100,30" fill="${col}" opacity=".14"/><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`}
+
+function tileBg(v,m){const t=Math.min(1,Math.abs(v)/Math.max(m,1));return v>=0?`hsl(156 ${45+t*30}% ${46-t*16}%)`:`hsl(348 ${55+t*25}% ${58-t*18}%)`}
+function renderTiles(){const mx=Math.max(...C.map(c=>Math.abs(c[per])),1);
+ $('#tiles').innerHTML=C.map(c=>{const v=c[per],cls=c.id==='bitcoin'?'big':(c.id==='nvidia'||c.id==='ethereum')?'mid':'';return `<button class="tile ${cls}" data-id="${c.id}" aria-pressed="${filt===c.id}" style="grid-area:${c.id==='pax-gold'?'gold':c.id};background:${tileBg(v,mx)}"><span class="tn"><i style="background:${c.c}"></i>${esc(c.n)}</span><span><div class="tp">${v>=0?'+':'−'}${f1(v)} %</div><div class="tc">${fmt(c.p)} ${c.u}</div></span></button>`}).join('')}
+document.querySelectorAll('.ptab button').forEach(bt=>bt.addEventListener('click',()=>{per=bt.dataset.per;document.querySelectorAll('.ptab button').forEach(x=>x.setAttribute('aria-pressed',x===bt));renderTiles()}));
+
+function renderCoins(){
+ $('#coins').innerHTML=C.map(c=>{const[sl,cl]=sentOf(c);return `<button class="coin" style="--c:${c.c}" data-id="${c.id}" aria-pressed="${filt===c.id}">
+  <div class="top"><div class="badge">${esc(c.b||c.s.slice(0,4))}</div><div><h3>${esc(c.n)}</h3><div class="sym">${c.stock?'Delnica · Nasdaq':c.gold?'Cena za gram':esc(c.s)}</div></div><span class="sent ${cl}">${sl}</span></div>
+  <div class="price num">${fmt(c.p)} ${c.u}</div>
+  <div class="chg"><span><em>${c.stock?'Danes':'24 ur'}</em>${pct(c.d)}</span><span><em>7 dni</em>${pct(c.w)}</span></div>
+  ${c.sp?spark(c.sp,c.c):'<div class="note">Graf za 7 dni se prikaže ob podatkih v živo.</div>'}</button>`}).join('');
+ const t=C.map(c=>`<span><b>${c.gold?'ZLATO':esc(c.s.toUpperCase())}</b>${fmt(c.p)} ${c.u} ${pct(c.d)}</span>`).join('');$('#tape').innerHTML=t+t;
+ const cur=$('#sel').value;$('#sel').innerHTML=C.map(c=>`<option value="${c.id}">${esc(c.n)} (${c.gold?'grami':esc(c.s)})</option>`).join('');if(cur)$('#sel').value=cur;conv();
+ renderWif();renderTiles();
+}
+function renderWif(){const a=Math.max(0,parseFloat($('#wamt').value)||0),s=[...C].sort((x,y)=>y.w-x.w),mx=Math.max(...s.map(c=>1+c.w/100))*1.04;
+ $('#wrows').innerHTML=s.map(c=>{const v=a*(1+c.w/100),g=v-a;return `<div class="wr"><span class="l">${esc(c.n)}</span><div class="bar"><i style="width:${(1+c.w/100)/mx*100}%;background:${c.w>=0?'var(--up)':'var(--dn)'}"></i><s style="left:${1/mx*100}%"></s></div><span class="v"><b class="num">${eur(v)}</b><small class="${g>=0?'up':'dn'} num">${g>=0?'+':'−'}${eur(Math.abs(g))}</small></span></div>`}).join('');
+ const best=s[0],worst=s[s.length-1],tot=C.reduce((t,c)=>t+a*(1+c.w/100),0);
+ $('#verd').innerHTML=`Najbolje bi se odrezalo <b>${esc(best.n)}</b>, najslabše <b>${esc(worst.n)}</b>. Če bi ${eur(a)} vložil v vseh ${C.length}, bi imel zdaj <b class="num">${eur(tot)}</b> namesto ${eur(a*C.length)}.`}
+$('#wamt').addEventListener('input',renderWif);
+function renderChips(){$('#chips').innerHTML=[{id:'all',n:'Vse'},...C].map(c=>`<button class="chip" data-f="${c.id}" aria-pressed="${filt===c.id}">${esc(c.n)}</button>`).join('')}
+function renderNews(){
+ const nm=id=>(C.find(c=>c.id===id)||{n:id}).n;
+ const n=NEWS.filter(x=>filt==='all'||x.k.includes(filt));
+ $('#news').innerHTML=n.length?n.map(x=>`<li><h3>${esc(x.h)}</h3><p>${esc(x.x)}</p><div class="tag"><span>${esc(x.cat)}</span><a href="${x.url}" rel="noopener">${esc(x.src)}</a></div></li>`).join(''):`<li class="empty">Danes ni posebnih novic o tem sredstvu. Izberi »Vse«.</li>`;
+ const p=POSTS.filter(x=>filt==='all'||x.k.includes(filt));
+ $('#posts').innerHTML=p.length?p.map(x=>`<article class="post"><header><b class="num">${x.t}</b><span class="note">${x.k.map(nm).join(', ')}</span></header><h3>${esc(x.h)}</h3>
+  <div class="pc"><div><h4 class="up">Optimisti pravijo</h4><ul>${x.o.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div><div><h4 class="dn">Pesimisti pravijo</h4><ul>${x.p.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div></div>
+  <div class="mean"><b>Kaj to pomeni za vlagatelje</b>${esc(x.m)}</div></article>`).join(''):`<div class="empty">Danes še ni objave o tem sredstvu.</div>`;
+}
+function setFilt(f){filt=filt===f&&f!=='all'?'all':f;renderCoins();renderChips();renderNews();try{localStorage.setItem('ik-f',filt)}catch(e){}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-id],[data-f]');if(b){setFilt(b.dataset.id||b.dataset.f);if(b.dataset.id)$('#novice').scrollIntoView()}const pr=e.target.closest('#pre button');if(pr){$('#eur').value=pr.dataset.v;conv()}});
+function conv(){const c=C.find(x=>x.id===$('#sel').value)||C[0];const e=parseFloat($('#eur').value)||0;const pe=c.stock?c.p/EURUSD:c.p;const q=e/pe;
+ $('#res').textContent=`${c.gold?q.toLocaleString('sl-SI',{minimumFractionDigits:2,maximumFractionDigits:2}):q>=1000?q.toLocaleString('sl-SI',{maximumFractionDigits:0}):q.toLocaleString('sl-SI',{maximumSignificantDigits:5})} ${c.stock?'delnic':c.s}`;
+ $('#resn').textContent=`${e.toLocaleString('sl-SI')} € po tečaju ${fmt(pe)} € za 1 ${c.stock?'delnico':c.s}${c.stock?' (preračunano iz dolarjev)':''}, brez provizij.`}
+$('#eur').addEventListener('input',conv);$('#sel').addEventListener('change',()=>{conv();try{localStorage.setItem('ik-c',$('#sel').value)}catch(e){}});
+function gauge(v){$('#needle').style.transform=`rotate(${-90+v*1.8}deg)`;$('#fgv').textContent=v;$('#fgl').textContent=v<25?'Skrajni strah':v<45?'Strah':v<56?'Nevtralno':v<75?'Pohlep':'Skrajni pohlep';
+ let n=0;for(let i=FG.length-1;i>=0&&FG[i]<25;i--)n++;$('#streak').textContent=n>1?`${n} dni zapored v skrajnem strahu`:'Indeks ni v skrajnem strahu'}
+$('#ticks').innerHTML=[0,25,50,75,100].map(v=>{const a=Math.PI*(1-v/100),x=200+Math.cos(a)*118,y=200-Math.sin(a)*118;return `<text x="${x.toFixed(1)}" y="${(y+5).toFixed(1)}" text-anchor="middle" font-size="14" font-family="Inter" fill="#5a5f86">${v}</text>`}).join('');
+const fgc=$('#fgc');
+function drawFG(){const W=fgc.clientWidth,H=fgc.clientHeight;if(!W)return;const L=28,Bm=24,T=8,cw=(W-L)/FG.length,y=v=>T+(H-Bm-T)*(1-v/100);
+ let s=[0,25,50,75,100].map(v=>`<line x1="${L}" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="currentColor" opacity=".12"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end" font-size="12" fill="currentColor" opacity=".6">${v}</text>`).join('');
+ s+=FG.map((v,i)=>`<rect x="${(L+i*cw+cw*.15).toFixed(1)}" y="${y(v).toFixed(1)}" width="${(cw*.7).toFixed(1)}" height="${(H-Bm-y(v)).toFixed(1)}" rx="3" fill="${zone(v)}"><title>${v}</title></rect>`).join('');
+ s+=`<text x="${L}" y="${H-6}" font-size="12" fill="currentColor" opacity=".6">pred 30 dnevi</text><text x="${W}" y="${H-6}" font-size="12" text-anchor="end" fill="currentColor" opacity=".6">danes: ${FG[FG.length-1]}</text>`;
+ fgc.innerHTML=s}
+const fgro=new ResizeObserver(drawFG);fgro.observe(fgc);
+const nvc=$('#nvc'),tip=$('#tip');let NP=[];
+function drawNV(){const W=nvc.clientWidth,H=nvc.clientHeight;if(!W)return;const L=44,R=10,T=14,Bm=26,v=NV.map(x=>x[1]),mn=Math.floor(Math.min(...v)/10)*10,mx=Math.ceil(Math.max(...v)/10)*10;
+ const x=i=>L+(W-L-R)*i/(NV.length-1),y=p=>T+(H-T-Bm)*(1-(p-mn)/(mx-mn));NP=NV.map((d,i)=>[x(i),y(d[1]),d]);
+ const pts=NP.map(p=>`${p[0].toFixed(1)},${p[1].toFixed(1)}`).join(' ');let s='';
+ for(let g=mn;g<=mx;g+=(mx-mn>60?20:10))s+=`<line x1="${L}" x2="${W-R}" y1="${y(g)}" y2="${y(g)}" stroke="#a7acd6" opacity=".18"/><text x="${L-8}" y="${y(g)+4}" text-anchor="end" font-size="12" fill="#a7acd6">${g} $</text>`;
+ const step=W<520?Math.ceil(NV.length/4):Math.ceil(NV.length/7);NV.forEach((d,i)=>{if((i%step===0&&NV.length-1-i>=step*.7)||i===NV.length-1)s+=`<text x="${x(i)}" y="${H-6}" text-anchor="${i===NV.length-1?'end':'middle'}" font-size="12" fill="#a7acd6">${d[0]}</text>`});
+ s+=`<defs><linearGradient id="nvf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#76b900" stop-opacity=".5"/><stop offset="1" stop-color="#76b900" stop-opacity="0"/></linearGradient></defs><polygon points="${L},${H-Bm} ${pts} ${W-R},${H-Bm}" fill="url(#nvf)"/><polyline points="${pts}" fill="none" stroke="#9be03c" stroke-width="2.5" stroke-linejoin="round"/>`;
+ const last=NP[NP.length-1];s+=`<circle cx="${last[0]}" cy="${last[1]}" r="6" fill="#ffffff"/><g id="hov" style="display:none"><line id="hl" y1="${T}" y2="${H-Bm}" stroke="#fff" opacity=".5"/><circle id="hc" r="5" fill="#fff"/></g>`;
+ nvc.innerHTML=s}
+const nvro=new ResizeObserver(drawNV);nvro.observe(nvc);
+function hover(ev){const r=nvc.getBoundingClientRect(),px=(ev.touches?ev.touches[0].clientX:ev.clientX)-r.left;if(!NP.length)return;let b=NP[0];for(const p of NP)if(Math.abs(p[0]-px)<Math.abs(b[0]-px))b=p;
+ const g=$('#hov');if(!g)return;g.style.display='';$('#hl').setAttribute('x1',b[0]);$('#hl').setAttribute('x2',b[0]);$('#hc').setAttribute('cx',b[0]);$('#hc').setAttribute('cy',b[1]);
+ tip.style.display='block';tip.style.left=Math.min(Math.max(b[0],50),r.width-50)+'px';tip.style.top=b[1]+'px';tip.textContent=`${b[2][0]} · ${fmt(b[2][1])} $`}
+$('#nvbox').addEventListener('pointermove',hover);$('#nvbox').addEventListener('touchmove',hover,{passive:true});
+$('#nvbox').addEventListener('pointerleave',()=>{tip.style.display='none';const g=$('#hov');if(g)g.style.display='none'});
+function renderNV(){const n=C.find(c=>c.id==='nvidia');$('#nvpr').textContent=fmt(n.p)+' $';$('#nvch').innerHTML=pct(n.d)+' <span class="note">danes</span>';
+ const m=(n.p/NV[0][1]-1)*100;$('#nvm').innerHTML=`<span class="${m>=0?'up':'dn'}">${m>=0?'+':'−'}${f1(m)} %</span>`;
+ $('#rngi').style.left=Math.min(100,Math.max(0,(n.p-RANGE[0])/(RANGE[1]-RANGE[0])*100))+'%'}
+function tick(){const n=new Date(),sl=[8,15,20];let nx=null,idx=0;for(let i=0;i<3;i++){const d=new Date(n);d.setHours(sl[i],0,0,0);if(d>n){nx=d;idx=i;break}}if(!nx){nx=new Date(n);nx.setDate(nx.getDate()+1);nx.setHours(8,0,0,0);idx=0}
+ const s=Math.floor((nx-n)/1000),p=x=>String(x).padStart(2,'0');$('#cd').textContent=`${p(Math.floor(s/3600))}:${p(Math.floor(s%3600/60))}:${p(s%60)}`;[...$('#slots').children].forEach((el,i)=>el.classList.toggle('on',i===idx))}
+tick();setInterval(tick,1000);
+try{const f=localStorage.getItem('ik-f');if(f&&(f==='all'||C.some(c=>c.id===f)))filt=f}catch(e){}
+try{const w=localStorage.getItem('ik-w');if(w)$('#wamt').value=w}catch(e){}
+$('#wamt').addEventListener('change',()=>{try{localStorage.setItem('ik-w',$('#wamt').value)}catch(e){}});
+renderCoins();renderChips();renderNews();renderNV();
+try{const sc=localStorage.getItem('ik-c');if(sc&&C.some(c=>c.id===sc)){$('#sel').value=sc;conv()}}catch(e){}
+function setMarket(cap,chg,dom,vol,note){if(!(cap>0))return;$('#mcap').textContent=(cap/1e12).toFixed(2).replace('.',',')+' bilijona $';$('#vol').textContent=Math.round(vol/1e9)+' milijard $';$('#dom').textContent=dom.toFixed(1).replace('.',',')+' %';$('#domb').style.width=dom+'%';
+ $('#mchg').innerHTML=pct(chg)+' <span style="font-size:14px">v 24 urah</span>';if(note)$('#mkts').textContent=note}
+setMarket(1.856e12,2.24,53.59,88.2e9);
+const hm=()=>new Date().toLocaleTimeString('sl-SI',{hour:'2-digit',minute:'2-digit'});
+$('#upd').textContent='Posnetek tečajev: '+SNAP+'. Na tvoji domeni se kripto tečaji osvežijo v živo.';
+setTimeout(()=>gauge(FG[FG.length-1]),300);
+const setT=(q,v)=>{if(typeof v==='string'&&v.trim())$(q).textContent=v};
+const safeUrl=u=>/^https:\/\/[^\s"'<>]+$/.test(String(u))?esc(u):'#';
+const IDS=C.map(c=>c.id);
+function applyData(d){if(!d||typeof d!=='object')return;
+ if(Array.isArray(d.assets))d.assets.forEach(a=>{const c=C.find(x=>x.id===a.id);if(c&&isFinite(a.p)&&+a.p>0){c.p=+a.p;c.d=+a.d||0;c.w=+a.w||0}});
+ if(typeof d.snapshot==='string')SNAP=d.snapshot;
+ if(Array.isArray(d.fearGreed)&&d.fearGreed.length>5&&d.fearGreed.every(v=>isFinite(v)))FG=d.fearGreed.map(Number);
+ const m=d.market;if(m)setMarket(+m.cap,+m.chg,+m.dom,+m.vol,typeof m.note==='string'?m.note:'');
+ if(d.event){setT('#evl',d.event.label);setT('#evt',d.event.title);setT('#evx',d.event.text)}
+ const n=d.nvidia;if(n){
+  if(Array.isArray(n.history)&&n.history.length>3&&n.history.every(x=>Array.isArray(x)&&isFinite(x[1]))){NV=n.history.map(x=>[String(x[0]),+x[1]]);C.find(c=>c.id==='nvidia').sp=NV.map(x=>x[1]).slice(-6)}
+  if(Array.isArray(n.range)&&n.range.length===2&&n.range.every(v=>isFinite(v)))RANGE=n.range.map(Number);
+  $('#nvr').textContent=`${fmt(RANGE[0])} $ – ${fmt(RANGE[1])} $`;setT('#nvt',n.title);setT('#nvs',n.note);setT('#nvcap',n.cap);
+  if(Array.isArray(n.why)&&n.why.length)$('#why').innerHTML=n.why.map(p=>`<p>${esc(p)}</p>`).join('')+(Array.isArray(n.sources)&&n.sources.length?`<p style="font-size:13px">Viri: ${n.sources.map(x=>`<a href="${safeUrl(x.url)}" rel="noopener">${esc(x.name)}</a>`).join(', ')}</p>`:'')}
+ setT('#ndate',d.newsDate);
+ const okK=k=>Array.isArray(k)?k.filter(i=>IDS.includes(i)):[],okL=l=>Array.isArray(l)?l.filter(x=>typeof x==='string'):[];
+ if(Array.isArray(d.news)&&d.news.length)NEWS=d.news.filter(x=>x&&x.h).map(x=>({k:okK(x.k),cat:String(x.cat||'Novica'),h:String(x.h),x:String(x.x||''),src:String(x.src||'Vir'),url:safeUrl(x.url)}));
+ if(Array.isArray(d.posts)&&d.posts.length)POSTS=d.posts.filter(x=>x&&x.h).map(x=>({t:String(x.t||''),k:okK(x.k),h:String(x.h),o:okL(x.o),p:okL(x.p),m:String(x.m||'')}));
+ renderCoins();renderChips();renderNews();renderNV();drawNV();drawFG();gauge(FG[FG.length-1]);
+ $('#upd').textContent='Posnetek tečajev: '+SNAP+'. Na tvoji domeni se kripto tečaji osvežijo v živo.'}
+function startLive(){
+fetch('https://api.coingecko.com/api/v3/coins/markets?vs_currency=eur&ids='+C.filter(c=>!c.stock).map(c=>c.id).join(',')+'&sparkline=true&price_change_percentage=24h,7d').then(r=>r.json()).then(d=>{
+ if(!Array.isArray(d))return;d.forEach(x=>{const c=C.find(c=>c.id===x.id);if(!c)return;c.p=(+x.current_price/(c.gold?31.1035:1))||c.p;c.d=+x.price_change_percentage_24h_in_currency||0;c.w=+x.price_change_percentage_7d_in_currency||0;const sp=x.sparkline_in_7d&&x.sparkline_in_7d.price;if(sp&&sp.length>10)c.sp=sp.map(Number)});
+ renderCoins();$('#upd').textContent='Kripto posodobljeno ob '+hm()+' · vir: CoinGecko';}).catch(()=>{});
+fetch('https://api.coingecko.com/api/v3/global').then(r=>r.json()).then(g=>{const d=g.data;if(!d)return;setMarket(+d.total_market_cap.usd,+d.market_cap_change_percentage_24h_usd,+d.market_cap_percentage.btc,+d.total_volume.usd,'Posodobljeno ob '+hm()+' · vir: CoinGecko')}).catch(()=>{});
+fetch('https://api.alternative.me/fng/?limit=30').then(r=>r.json()).then(d=>{const a=d.data.map(x=>+x.value).reverse();if(a.length>5){FG=a;drawFG();gauge(FG[FG.length-1])}}).catch(()=>{});
+if(FINNHUB_KEY)fetch('https://finnhub.io/api/v1/quote?symbol=NVDA&token='+FINNHUB_KEY).then(r=>r.json()).then(q=>{if(!q.c)return;const n=C.find(c=>c.id==='nvidia');n.p=q.c;n.d=q.dp;NV[NV.length-1]=['danes',q.c];renderCoins();renderNV();drawNV();$('#nvs').textContent='Posodobljeno ob '+hm()+' · vir: Finnhub';}).catch(()=>{});
+}
+fetch('data.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(applyData).catch(()=>{}).finally(startLive);
+}
+</script>
+</body>
+</html>
