@@ -1,48 +1,48 @@
 {
- "updated": "2026-12-09T20:33:00+01:00",
- "snapshot": "9. 12. 2026 ob 20:33 (PEPE in zlato: 8. 12. ob 6:37)",
+ "updated": "2026-12-09T22:23:00+01:00",
+ "snapshot": "9. 12. 2026 ob 22:20 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 47049,
-   "d": 4.5,
-   "w": -14.5
+   "p": 46215,
+   "d": 5.8,
+   "w": -15.6
   },
   {
    "id": "ethereum",
-   "p": 1400.23,
-   "d": 2.8,
-   "w": -9.2
+   "p": 1390.6,
+   "d": 5.3,
+   "w": -9.3
   },
   {
    "id": "solana",
-   "p": 57.99,
-   "d": 1.6,
-   "w": -13.4
+   "p": 57.05,
+   "d": 3.4,
+   "w": -13.7
   },
   {
    "id": "nvidia",
-   "p": 132.29,
-   "d": 1.9,
-   "w": -12.8
+   "p": 132.82,
+   "d": 2.3,
+   "w": -12.5
   },
   {
    "id": "ripple",
-   "p": 0.7579,
-   "d": 0.6,
-   "w": -12.9
+   "p": 0.7498,
+   "d": 2.8,
+   "w": -13.1
   },
   {
    "id": "pepe",
-   "p": 0.000003288,
-   "d": -1.9,
-   "w": -4.1
+   "p": 0.00000335,
+   "d": -1.8,
+   "w": 6.7
   },
   {
    "id": "pax-gold",
-   "p": 111.112897262,
-   "d": 0.5,
-   "w": 3.4
+   "p": 112.52,
+   "d": 1.7,
+   "w": 4
   }
  ],
  "market": {
@@ -85,13 +85,13 @@
   5
  ],
  "event": {
-  "label": "Danes ob 20:00",
-  "title": "Fed odloča o obrestih",
-  "text": "Zadnja odločitev letos; trg pričakuje dvig za četrt točke."
+  "label": "Ta teden",
+  "title": "Petek: zapadlost opcij na bitcoin",
+  "text": "Po oceni Bitfinexa opcije do petka nakazujejo gibanje bitcoina med 44.000 in 50.500 $."
  },
  "nvidia": {
-  "title": "NVIDIA na dan roka za četrtletno poročilo",
-  "note": "Posnetek med trgovanjem 9. 12. 2026 · zaključni tečaji: NVIDIA Investor Relations. Premakni miško ali prst po grafu.",
+  "title": "NVIDIA prekinila niz padcev na dan roka za 10-Q",
+  "note": "Zadnji znani tečaj 9. 12. 2026 (Investing.com); prejšnji zaključni tečaji: NVIDIA Investor Relations. Premakni miško ali prst po grafu.",
   "history": [
    [
     "9. 11.",
@@ -179,26 +179,30 @@
    ],
    [
     "9. 12.",
-    132.29
+    132.82
    ]
   ],
   "range": [
    124.5,
    243.37
   ],
-  "cap": "okoli 3,1 bilijona $",
+  "cap": "okoli 3,2 bilijona $",
   "why": [
-   "NVIDIA mora do danes oddati zamujeno četrtletno poročilo 10-Q. Med drugim preverja morebitne neustrezne odnose med vodilnimi in kupci.",
-   "Delnica je padala pet dni zapored, danes se odbija. Ob odstopu direktorja in novih izvoznih pravilih je bil mesec za delnico zelo težak."
+   "Danes ob 23.30 po našem času je potekel podaljšani rok za zamujeno četrtletno poročilo 10-Q. NVIDIA je že priznala slabosti notranjih kontrol, odbor pa preiskuje tudi nekatere pošiljke čipov prek Tajvana.",
+   "Delnica je po petih padcih zapored danes pridobila nekaj več kot 2 %. Od 1. decembra, ko je bila pri 156,67 $, je izgubila okoli 15 %."
   ],
   "sources": [
    {
-    "name": "The Coin Republic",
-    "url": "https://www.thecoinrepublic.com/2026/12/09/nvidia-stock-surges-ahead-of-10-q-filing-deadline-whats-next/"
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/nvidia-stock-rises-2-amid-speculation-company-will-meet-10q-deadline-5076818"
    },
    {
-    "name": "24/7 Wall St.",
-    "url": "https://247wallst.com/investing/2026/12/09/nvidia-could-be-the-deal-of-the-decade-heres-why/"
+    "name": "24/7 Wall St. (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-10-q-says-122219396.html"
+   },
+   {
+    "name": "Bloomingbit",
+    "url": "https://en.bloomingbit.io/feed/news/126280"
    }
   ]
  },
@@ -207,24 +211,36 @@
   {
    "k": [
     "bitcoin",
+    "ethereum",
     "nvidia",
     "pax-gold"
    ],
    "cat": "Makro",
-   "h": "Fed danes ob 20:00 objavi zadnjo odločitev o obrestih letos",
-   "x": "Trg pričakuje dvig za četrt odstotne točke; ključno bo, kaj Fed napove za naprej.",
-   "src": "Nexo",
-   "url": "https://nexo.com/blog/markets-today-december-9"
+   "h": "Fed je dvignil obresti za četrt točke na 4,00–4,25 %",
+   "x": "Odločitev je bila soglasna, večina članov za prihodnje leto pričakuje še nekaj dvigov.",
+   "src": "The Block",
+   "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
+  },
+  {
+   "k": [
+    "bitcoin",
+    "pax-gold"
+   ],
+   "cat": "Tečaj",
+   "h": "Bitcoin in zlato sta se po odločitvi Feda pocenila",
+   "x": "Bitcoin je v nekaj minutah zdrsnil z okoli 50.900 $ proti 50.500 $, zlato pa z okoli 3.786 $ na 3.751 $ za unčo.",
+   "src": "BeInCrypto (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/economy/policy/articles/fed-raises-rates-4-25-190320533.html"
   },
   {
    "k": [
     "bitcoin"
    ],
    "cat": "Tečaj",
-   "h": "Bitcoin je 22 % nad dnom s 5. decembra",
-   "x": "Po padcu na okoli 40.800 $ je zrasel proti 49.800 $, a ostaja daleč pod rekordom.",
-   "src": "CryptoTicker",
-   "url": "https://cryptoticker.io/en/bitcoin-rally-fed-day-crypto-news-49800-dollars/"
+   "h": "Bitcoin je pred Fedom presegel 50.000 $",
+   "x": "Del analitikov je dvig obresti v času šibkega trga označil za napako.",
+   "src": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000"
   },
   {
    "k": [
@@ -241,10 +257,10 @@
     "nvidia"
    ],
    "cat": "Delnice",
-   "h": "NVIDIA prekinja niz petih padcev pred rokom za 10-Q",
-   "x": "Delnica se odbija; podjetje mora danes oddati zamujeno četrtletno poročilo.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-5-day-losing-streak-as-investors-await-financial-10-q-report-130215904.html"
+   "h": "NVIDIA je na dan roka za 10-Q zrasla za več kot 2 %",
+   "x": "Po poročanju je bila ekipa na poti, da poročilo odda do roka; potrditve oddaje do te posodobitve nismo našli.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/nvidia-stock-rises-2-amid-speculation-company-will-meet-10q-deadline-5076818"
   },
   {
    "k": [
@@ -291,18 +307,19 @@
    "t": "20:00",
    "k": [
     "bitcoin",
+    "ethereum",
     "pax-gold"
    ],
-   "h": "Bitcoin pred Fedom: odboj sredi skrajnega strahu",
+   "h": "Fed dvignil obresti, kripto trg oddal del dnevnega dviga",
    "o": [
-    "Odboj z dna 5. decembra je že 22-odstoten",
-    "ETF-ji so se vrnili k prilivom"
+    "Bitcoin je še vedno okoli 6 % višje kot pred 24 urami",
+    "Dvig je bil pričakovan, zato večjega pretresa ni bilo"
    ],
    "p": [
-    "Teden je še vedno globoko v minusu",
-    "Dvig obresti lahko znova pritisne na tvegana sredstva"
+    "Fed za prihodnje leto nakazuje nove dvige obresti",
+    "Analitiki opozarjajo, da bi padec pod 48.000 $ lahko odprl pot nižje"
    ],
-   "m": "Trg je v skrajnem strahu že skoraj mesec. Postopni vlagatelji nadaljujejo po načrtu; nihče ne ve, ali je dno že za nami."
+   "m": "Višje obresti so običajno breme za tvegana sredstva, a ta odločitev ni bila presenečenje. Več bodo povedali naslednji tedni; nihanja ostajajo velika."
   },
   {
    "t": "15:00",
