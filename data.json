@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:49:00+01:00",
+ "updated": "2026-12-10T14:50:00+01:00",
  "snapshot": "9. 12. 2026 ob 22:20 · vir: CoinPaprika",
  "assets": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "id": "nvidia",
-   "p": 132.82,
-   "d": 2.3,
-   "w": -12.5
+   "p": 132.42,
+   "d": -0.3,
+   "w": -12.1
   },
   {
    "id": "ripple",
@@ -90,13 +90,9 @@
   "text": "Po oceni Bitfinexa opcije do petka nakazujejo gibanje bitcoina med 44.000 in 50.500 $."
  },
  "nvidia": {
-  "title": "NVIDIA je zamujeno poročilo 10-Q oddala tik pred rokom",
-  "note": "Zaključni tečaj 9. 12. 2026 (BeInCrypto prek Yahoo Finance); prejšnji zaključni tečaji: NVIDIA Investor Relations. Premakni miško ali prst po grafu.",
+  "title": "Po poročilu 10-Q analitiki govorijo o večjem tveganju",
+  "note": "Zadnji podatek: cena pred odprtjem borze 10. 12. 2026 ob 14.34 po našem času (Yahoo Finance); prejšnji zaključni tečaji: NVIDIA Investor Relations. Premakni miško ali prst po grafu.",
   "history": [
-   [
-    "9. 11.",
-    178.67
-   ],
    [
     "10. 11.",
     168.89
@@ -180,6 +176,10 @@
    [
     "9. 12.",
     132.82
+   ],
+   [
+    "10. 12.",
+    132.42
    ]
   ],
   "range": [
@@ -188,17 +188,17 @@
   ],
   "cap": "okoli 3,2 bilijona $",
   "why": [
-   "NVIDIA je četrtletno poročilo oddala v sredo ob 22.41 po našem času, manj kot uro pred iztekom roka. V njem piše, da notranje kontrole razkritij niso delovale učinkovito in da so zaradi izvoznih pravil možne tudi večje kazni. Prihodki v četrtletju so se na letni ravni podvojili na 115,8 milijarde $.",
-   "Delnica je v sredo zaprla pri 132,82 $. Po objavi poročila je zunaj rednega trgovanja najprej padla do 125,87 $, nato pa v nekaj minutah poskočila do 136 $."
+   "NVIDIA je v zamujenem četrtletnem poročilu zapisala, da notranje kontrole razkritij niso delovale in da ni jasno, kdaj bodo težave odpravljene. Opozorila je tudi na možne večje kazni zaradi izvoza čipov ter na preiskave več ameriških ustanov.",
+   "Analitik Stifela ocenjuje, da se poslovanje podjetja ni spremenilo, se je pa povečalo tveganje, ki ga vlagatelji pripisujejo delnici. Ta je pred odprtjem borze v četrtek okoli 0,3 % nižje in je v zadnjem mesecu izgubila približno četrtino vrednosti."
   ],
   "sources": [
    {
-    "name": "BeInCrypto (Yahoo Finance)",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/delayed-nvidia-10-q-finally-220046083.html"
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/article/nvidia-just-put-a-giant-warning-label-on-its-own-stock-110535507.html"
    },
    {
-    "name": "Axios (Yahoo Finance)",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-just-filed-delayed-quarterly-215935775.html"
+    "name": "BeInCrypto (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/delayed-nvidia-10-q-finally-220046083.html"
    },
    {
     "name": "SEC EDGAR – poročilo 10-Q",
@@ -213,6 +213,16 @@
     "nvidia"
    ],
    "cat": "Delnice",
+   "h": "Stifel: pri NVIDII se je povečalo tveganje",
+   "x": "Po zamujenem poročilu analitik ocenjuje, da je poslovanje nespremenjeno, vlagatelji pa zdaj zahtevajo višjo premijo za tveganje.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-just-put-a-giant-warning-label-on-its-own-stock-110535507.html"
+  },
+  {
+   "k": [
+    "nvidia"
+   ],
+   "cat": "Delnice",
    "h": "NVIDIA je oddala zamujeno poročilo 10-Q",
    "x": "Poročilo je prispelo manj kot uro pred rokom; podjetje navaja neučinkovite kontrole in možne kazni zaradi izvoza čipov, popravkov preteklih številk pa ne.",
    "src": "BeInCrypto (Yahoo Finance)",
@@ -220,33 +230,45 @@
   },
   {
    "k": [
-    "nvidia"
+    "bitcoin",
+    "ethereum",
+    "ripple"
    ],
-   "cat": "Delnice",
-   "h": "Huangova plača znižana na 1 $",
-   "x": "Šef NVIDIE do konca poslovnega leta 2028 ne bo prejemal denarnih nagrad, revizorjeve pretekle ocene kontrol pa niso več zanesljive.",
-   "src": "Axios (Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-just-filed-delayed-quarterly-215935775.html"
+   "cat": "Fed",
+   "h": "Kripto po strogem tonu Feda spet nižje",
+   "x": "Bitcoin je čez dan preizkušal mejo 48.000 $, saj napovedi Feda nakazujejo nova dviga obrestnih mer tudi v letu 2027.",
+   "src": "FXStreet",
+   "url": "https://fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-pullback-as-hawkish-fed-weighs-202612101028"
   },
   {
    "k": [
     "bitcoin"
    ],
-   "cat": "Tečaj",
-   "h": "Bitcoin se je ustavil pod 50.000 $",
-   "x": "Po odboju za več kot 18 % od začetka decembra se bitcoin zjutraj giblje okoli 48.700 $, a je v tednu še vedno precej nižje.",
-   "src": "The Sunday Guardian",
-   "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-10-2026-btc-trades-at-4518-lakh-48744-check-latest-bitcoin-rate-in-india-market-trends-price-snapshot-more-334165/"
+   "cat": "Varnost",
+   "h": "Premaknilo se je 43.000 dolgo mirujočih bitcoinov",
+   "x": "Od 3. decembra so se premaknili kovanci iz starih denarnic v vrednosti okoli 2 milijard $, na borze pa jih je prišlo manj kot desetina.",
+   "src": "The Crypto Times",
+   "url": "https://www.cryptotimes.io/2026/12/10/bitcoin-price-today-btc-bounces-near-48900-despite-extreme-fear-and-2b-dormant-coin-wave/"
   },
   {
    "k": [
     "ethereum"
    ],
-   "cat": "Tečaj",
-   "h": "Ether pridobil več kot 4 %",
-   "x": "Rast pripisujejo načrtom fundacije Ethereum za zaščito pred kvantnimi računalniki; ether ostaja okoli 30 % nižje kot pred mesecem.",
-   "src": "crypto.news",
-   "url": "https://crypto.news/why-is-ethereum-price-going-up-today-and-can-eth-reclaim-1600"
+   "cat": "Omrežje",
+   "h": "Buterin predlaga močnejšo zaščito Ethereuma",
+   "x": "Predlog za nadgradnjo v letih 2027–2028 bi dvignil raven kriptografske varnosti omrežja, med drugim z zgoščevalno funkcijo SHA3-384.",
+   "src": "Gate",
+   "url": "https://www.gate.com/news/detail/gate-crypto-daily-market-report-december-10-2026-26185133"
+  },
+  {
+   "k": [
+    "pax-gold"
+   ],
+   "cat": "Zlato",
+   "h": "Zlato po dvigu obrestnih mer pod pritiskom",
+   "x": "Unča je čez dan padla za približno 1,4 % na okoli 3.780 $, ker višje obresti zmanjšujejo privlačnost naložb brez donosa.",
+   "src": "Upstox",
+   "url": "https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-10-mcx-gold-mcx-silver-in-focus-after-us-fed-rate-hike-comex-gold-silver-drops-check-jewellery-stocks-today/liveblog-204781/"
   },
   {
    "k": [
@@ -257,29 +279,30 @@
    "x": "Začelo je veljati tretje znižanje t. i. najemnine za račune, nadaljnji dve sta predvideni najprej od 14. decembra.",
    "src": "crypto.news",
    "url": "https://crypto.news/solana-cuts-account-storage-costs-by-63-as-third-rent-reduction-goes-live/"
-  },
-  {
-   "k": [
-    "solana"
-   ],
-   "cat": "Varnost",
-   "h": "Mastercard in Stripe v skupini za kvantno varno Solano",
-   "x": "Cilj delovne skupine je zaščita sredstev na glavnem omrežju do konca marca 2027.",
-   "src": "Bitcoin.com News",
-   "url": "https://news.bitcoin.com/security/mastercard-stripe-solanas-post-quantum-transition-crypto-races-address-threat"
-  },
-  {
-   "k": [
-    "pax-gold"
-   ],
-   "cat": "Zlato",
-   "h": "Zlato po Fedu močno nihalo",
-   "x": "Po odločitvi se je unča dvignila skoraj do 3.850 $, nato pa zaradi prodaje z dobičkom zdrsnila pod 3.800 $.",
-   "src": "Mitrade",
-   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-whipsaws-after-fed-rate-hike"
   }
  ],
  "posts": [
+  {
+   "t": "15:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "nvidia",
+    "pax-gold"
+   ],
+   "h": "Popoldne: Fed še vedno pritiska na kripto in zlato",
+   "o": [
+    "Analitiki pri NVIDII ne vidijo sprememb v samem poslovanju",
+    "Večina premaknjenih starih bitcoinov ni odšla na borze",
+    "Razvijalci Ethereuma in Solane krepijo varnost omrežij"
+   ],
+   "p": [
+    "Bitcoin je čez dan zdrsnil proti 48.000 $",
+    "Fed nakazuje nadaljnje dvige obrestnih mer, kar pritiska tudi na zlato",
+    "Indeks strahu in pohlepa je pri 5, kar je skrajni strah"
+   ],
+   "m": "Trg še vedno prebavlja dvig obrestnih mer, zato so nihanja velika. Pri NVIDII bo več povedal odziv po odprtju ameriške borze ob 15.30."
+  },
   {
    "t": "08:00",
    "k": [
