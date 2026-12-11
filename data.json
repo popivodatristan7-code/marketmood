@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:50:00+01:00",
+ "updated": "2026-12-11T07:50:00+01:00",
  "snapshot": "10. 12. 2026 ob 06:37 (zlato ob 19:41) · vir: CoinPaprika",
  "assets": [
   {
@@ -22,19 +22,19 @@
   },
   {
    "id": "nvidia",
-   "p": 125.97,
-   "d": -5.2,
-   "w": -16.3
+   "p": 125.57,
+   "d": -5.5,
+   "w": -16.6
   },
   {
    "id": "ripple",
    "p": 0.7463,
    "d": 3.5,
-   "w": -11.0
+   "w": -11
   },
   {
    "id": "pepe",
-   "p": 3.29e-06,
+   "p": 0.00000329,
    "d": -1.9,
    "w": 6.6
   },
@@ -53,7 +53,6 @@
   "note": "Posnetek: 10. 12. 2026, 13:47 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
-  29,
   28,
   20,
   13,
@@ -82,16 +81,17 @@
   6,
   7,
   5,
+  5,
   5
  ],
  "event": {
-  "label": "Nocoj ob 22:00",
-  "title": "Zaprtje Wall Streeta in tokovi v bitcoin ETF-je",
-  "text": "Po zaprtju ameriške borze bodo znani četrtkovi pritoki ali odlivi iz bitcoin ETF-jev, ki so bili v zadnjih treh dneh pozitivni."
+  "label": "Danes",
+  "title": "Govor Austana Goolsbeeja (Fed)",
+  "text": "Po dvigu obrestne mere bo trg pozorno poslušal, kaj predsednik čikaške centralne banke pove o nadaljnjih korakih Feda."
  },
  "nvidia": {
-  "title": "Po poročilu in pred zaslišanjem Huanga delnica okoli 5 % nižje",
-  "note": "Zadnji podatek: približna cena med trgovanjem 10. 12. 2026 ob 19.24 po našem času, izračunana iz spremembe −5,16 % (Yahoo Finance) in zaključnega tečaja 9. 12. (132,82 $). Premakni miško ali prst po grafu.",
+  "title": "Delnica ob zaprtju 5,5 % nižje zaradi možnih kazni za izvoz čipov",
+  "note": "Zadnji podatek: zaključni tečaj 10. 12. 2026 (ob 16.00 po newyorškem času), vir: Motley Fool. Premakni miško ali prst po grafu.",
   "history": [
    [
     "10. 11.",
@@ -179,7 +179,7 @@
    ],
    [
     "10. 12.",
-    125.97
+    125.57
    ]
   ],
   "range": [
@@ -188,174 +188,117 @@
   ],
   "cap": "okoli 3,0 bilijona $",
   "why": [
-   "Zamujeno četrtletno poročilo je razkrilo, da NVIDIO preiskujejo SEC, ministrstvo za pravosodje in ministrstvo za trgovino, med drugim zaradi izvoza čipov. Podjetje priznava tudi slabosti notranjih kontrol, čeprav pravi, da prejšnje številke niso bile napačne.",
-   "Jensen Huang je v četrtek popoldne nastopil na zaprtem zaslišanju obveščevalnega odbora predstavniškega doma. Hkrati je ves trg padal po dvigu obrestnih mer in podatkih o inflaciji, zato je delnica popoldne izgubljala okoli 5 % in se približala 52-tedenskemu dnu pri 124,50 $."
+   "Zamujeno četrtletno poročilo navaja, da NVIDII »razumno mogoče« grozijo kazni zaradi kršitev ameriških pravil o izvozu čipov, povezanih s pošiljkami za neimenovano tajvansko stranko. Višina morebitne kazni ni znana.",
+   "Delnico so dodatno obremenili dvig obrestne mere Feda, splošen padec ameriških borz za okoli 3 % in skrbi glede gradnje podatkovnih centrov. Zaprla je pri 125,57 $, le malo nad 52-tedenskim dnem pri 124,50 $."
   ],
   "sources": [
    {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+    "name": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-nvidia-slides-on-possible-fines-and-export-control-risks-in-late-10-q/"
    },
    {
-    "name": "IBTimes",
-    "url": "https://www.ibtimes.com.au/nvidia-shares-slip-jensen-huang-congressional-hearing-federal-investigations-1880238"
-   },
-   {
-    "name": "FinanceFeeds",
-    "url": "https://financefeeds.com/why-is-the-stock-market-down-today-dow-1200-points-cpi/"
+    "name": "KuCoin",
+    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026"
    }
   ]
  },
- "newsDate": "Današnje novice, 10. decembra, z viri.",
+ "newsDate": "Današnje novice, 11. decembra, z viri.",
  "news": [
   {
    "k": [
     "nvidia"
    ],
    "cat": "Delnice",
-   "h": "Wall Street močno nižje, Dow izgubil več kot 1.200 točk",
-   "x": "Borze so padale zaradi strožjega Feda in skrbi glede umetne inteligence; NVIDIA je bila med večjimi poraženci dneva.",
-   "src": "FinanceFeeds",
-   "url": "https://financefeeds.com/why-is-the-stock-market-down-today-dow-1200-points-cpi/"
+   "h": "NVIDIA zaradi možnih kazni izgubila 5,5 %",
+   "x": "Delnica je zaprla pri 125,57 $, ker poročilo omenja možne kazni zaradi kršenja pravil o izvozu čipov.",
+   "src": "Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-nvidia-slides-on-possible-fines-and-export-control-risks-in-late-10-q/"
   },
   {
    "k": [
-    "nvidia"
+    "nvidia",
+    "bitcoin"
    ],
    "cat": "Delnice",
-   "h": "Huang na zaprtem zaslišanju v kongresu",
-   "x": "Šef NVIDIE je odgovarjal obveščevalnemu odboru, medtem ko podjetje preiskujejo tri ameriške zvezne ustanove.",
-   "src": "IBTimes",
-   "url": "https://www.ibtimes.com.au/nvidia-shares-slip-jensen-huang-congressional-hearing-federal-investigations-1880238"
-  },
-  {
-   "k": [
-    "bitcoin",
-    "pax-gold"
-   ],
-   "cat": "Makro",
-   "h": "Inflacija v ZDA ostaja pri 3,7 %",
-   "x": "Cene so se novembra mesečno znižale za 0,1 %, predvsem zaradi cenejšega bencina; podatki so bili v skladu s pričakovanji.",
-   "src": "CBS News",
-   "url": "https://cbsnews.com/news/cpi-report-inflation-november-2026"
-  },
-  {
-   "k": [
-    "bitcoin",
-    "pax-gold"
-   ],
-   "cat": "Makro",
-   "h": "Bitcoin in zlato po podatkih o inflaciji poskočila in hitro padla",
-   "x": "Bitcoin je za kratek čas dosegel 48.823 $, zlato 3.832 $ za unčo, nato sta oba v nekaj minutah izgubila pridobljeno.",
-   "src": "BeInCrypto",
-   "url": "https://beincrypto.com/us-inflation-bitcoin-gold-reverse/"
+   "h": "Ameriške borze v četrtek izgubile okoli 3 %",
+   "x": "S&P 500 je padel za 2,91 %, Nasdaq za 3,03 %; močno so izgubile tudi delnice kripto podjetij, kot sta Coinbase in Strategy.",
+   "src": "KuCoin",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026"
   },
   {
    "k": [
     "bitcoin"
    ],
    "cat": "Trg",
-   "h": "Bitcoin čez dan zdrsnil pod 48.000 $",
-   "x": "Po skoku nad 51.000 $ pred odločitvijo Feda je padel za okoli 6,5 %; analitiki kot pomembno podporo omenjajo 44.400 $.",
-   "src": "FinScans",
-   "url": "https://finscans.com/news/2026/12/10/bitcoin-slips-65-to-47170-as-inflation-data-and-fed-outlook"
+   "h": "Bitcoin spet pod 47.000 $",
+   "x": "Po odboju z 40.700 $ na več kot 51.000 $ v tem tednu je bitcoin v četrtek izgubil dobrih 4 % in se ni obdržal nad 50.000 $.",
+   "src": "The Crypto Basic",
+   "url": "https://thecryptobasic.com/2026/12/11/crypto-price-analysis-btc-xrp-vvv-near-and-zec-dec-11-bitcoin-gives-up-50000-as-xrp-ends-a-five-day-winning-streak-and-venice-token-reverses-from-27/"
   },
   {
    "k": [
-    "bitcoin"
+    "ripple"
    ],
    "cat": "ETF",
-   "h": "Bitcoin ETF-ji v treh dneh pridobili 809 milijonov $",
-   "x": "Kljub padanju cene so skladi od ponedeljka do srede beležili pritoke, največ k Fidelityjevemu skladu FBTC.",
-   "src": "Invezz",
-   "url": "https://invezz.com/news/2026/12/10/bitcoin-price-today-etfs-add-809m-in-three-days-as-btc-slides-after-fed/"
+   "h": "XRP po petih dneh rasti nižje, iz ETF-jev odlivi",
+   "x": "XRP je padel na okoli 0,78 $, iz skladov XRP pa je ta teden odteklo 31,7 milijona $, največ od marca.",
+   "src": "FXStreet",
+   "url": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-riple-bitcoin-pi-asian-wrap-11-december-202612110612"
   },
   {
    "k": [
-    "solana",
-    "ripple",
+    "bitcoin",
+    "pax-gold"
+   ],
+   "cat": "Makro",
+   "h": "Indeks strahu ostaja pri 5, zlato in srebro nižje",
+   "x": "Razpoloženje na kripto trgu ostaja v skrajnem strahu, po podatkih o inflaciji in dvigu obresti sta izrazito padla tudi zlato in srebro.",
+   "src": "KuCoin",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026"
+  },
+  {
+   "k": [
+    "bitcoin",
+    "ethereum"
+   ],
+   "cat": "Regulacija",
+   "h": "FDIC sprejela končna pravila za izdajatelje stabilnih kovancev",
+   "x": "Ameriška agencija za zavarovanje vlog je potrdila pravila po zakonu GENIUS, nigerijska SEC pa je izdala prve licence kripto borzam.",
+   "src": "KuCoin",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026"
+  },
+  {
+   "k": [
     "bitcoin"
    ],
    "cat": "Varnost",
-   "h": "Kripto podjetja pripravljajo zaščito pred kvantnimi računalniki",
-   "x": "83 podjetij, med njimi Ripple, je obljubilo načrte za kvantno varnost, Solana pa jo želi za glavno omrežje do konca marca 2027.",
+   "h": "Več bitcoinov na naslovih, varnejših pred kvantnimi računalniki",
+   "x": "Po podatkih Galaxy Research je vsaj 600.000 BTC prešlo na varnejše naslove, delež izpostavljenih bitcoinov pa je padel s 36 na 33 %.",
    "src": "KuCoin",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-10-2026"
-  },
-  {
-   "k": [
-    "ethereum"
-   ],
-   "cat": "Omrežje",
-   "h": "Buterin predlaga močnejšo zaščito Ethereuma",
-   "x": "Predlog za nadgradnjo v letih 2027–2028 bi dvignil raven kriptografske varnosti omrežja, med drugim z zgoščevalno funkcijo SHA3-384.",
-   "src": "Gate",
-   "url": "https://www.gate.com/news/detail/gate-crypto-daily-market-report-december-10-2026-26185133"
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026"
   }
  ],
  "posts": [
   {
-   "t": "20:00",
-   "k": [
-    "bitcoin",
-    "nvidia",
-    "pax-gold"
-   ],
-   "h": "Večer: inflacija po pričakovanjih, trgi vseeno rdeči",
-   "o": [
-    "Inflacija se novembra ni povečala, mesečno so cene celo padle",
-    "Bitcoin ETF-ji so v treh dneh pridobili 809 milijonov $",
-    "NVIDIA je poročilo oddala in ni popravljala preteklih številk"
-   ],
-   "p": [
-    "Dow je izgubil več kot 1.200 točk, NVIDIA okoli 5 %",
-    "Bitcoin je padel pod 48.000 $, zlato pod 3.800 $ za unčo",
-    "Fed nakazuje nove dvige obrestnih mer tudi v letu 2027"
-   ],
-   "m": "Dan je pokazal, da trg trenutno bolj kot podatki o inflaciji skrbijo višje obresti in negotovost okoli NVIDIE. V takih dneh so nihanja velika, zato je smiselno spremljati tudi tveganje, ne le ceno."
-  },
-  {
-   "t": "15:00",
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "nvidia",
-    "pax-gold"
-   ],
-   "h": "Popoldne: Fed še vedno pritiska na kripto in zlato",
-   "o": [
-    "Analitiki pri NVIDII ne vidijo sprememb v samem poslovanju",
-    "Večina premaknjenih starih bitcoinov ni odšla na borze",
-    "Razvijalci Ethereuma in Solane krepijo varnost omrežij"
-   ],
-   "p": [
-    "Bitcoin je čez dan zdrsnil proti 48.000 $",
-    "Fed nakazuje nadaljnje dvige obrestnih mer, kar pritiska tudi na zlato",
-    "Indeks strahu in pohlepa je pri 5, kar je skrajni strah"
-   ],
-   "m": "Trg še vedno prebavlja dvig obrestnih mer, zato so nihanja velika. Pri NVIDII bo več povedal odziv po odprtju ameriške borze ob 15.30."
-  },
-  {
    "t": "08:00",
    "k": [
     "bitcoin",
-    "ethereum",
-    "solana",
+    "ripple",
     "nvidia",
     "pax-gold"
    ],
-   "h": "Jutro po Fedu: kripto miruje, NVIDIA oddala poročilo",
+   "h": "Jutro: po padcu borz kripto in NVIDIA pod pritiskom",
    "o": [
-    "Bitcoin in ether sta v 24 urah še vedno v plusu",
-    "NVIDIA je poročilo oddala pravočasno, prihodki so se podvojili",
-    "Solana in Ethereum pospešeno krepita zaščito pred kvantnimi grožnjami"
+    "Bitcoin je še vedno precej nad tedenskim dnem pri okoli 40.700 $",
+    "Več bitcoinov je na naslovih, ki so bolje zaščiteni pred kvantnimi grožnjami",
+    "ZDA so dobile končna pravila za stabilne kovance, kar prinaša več jasnosti"
    ],
    "p": [
-    "Indeks strahu in pohlepa je že skoraj mesec v skrajnem strahu",
-    "NVIDIA sama priznava možne večje kazni in neučinkovite kontrole",
-    "Bitcoin se ni obdržal nad 50.000 $"
+    "Bitcoin je izgubil 50.000 $ in je spet pod 47.000 $",
+    "NVIDIA je padla za 5,5 % in je tik nad 52-tedenskim dnem",
+    "Indeks strahu in pohlepa je pri 5, iz XRP skladov odtekajo sredstva"
    ],
-   "m": "Trg se po odločitvi Feda umirja, a nihanja ostajajo velika. Pri NVIDII bodo odziv vlagateljev na poročilo pokazale prve ure današnjega trgovanja."
+   "m": "Po dvigu obresti trg ostaja zelo previden, nihanja so velika pri kriptu in pri NVIDII. Danes bodo pozornost pritegnile besede predstavnikov Feda."
   }
  ]
 }
