@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:55:00+01:00",
+ "updated": "2026-12-11T19:55:00+01:00",
  "snapshot": "10. 12. 2026 ob 06:37 (zlato ob 19:41) · vir: CoinPaprika",
  "assets": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "id": "nvidia",
-   "p": 125.57,
-   "d": -5.5,
-   "w": -16.6
+   "p": 125.74,
+   "d": 0.1,
+   "w": -9.4
   },
   {
    "id": "ripple",
@@ -34,7 +34,7 @@
   },
   {
    "id": "pepe",
-   "p": 0.00000329,
+   "p": 3.29e-06,
    "d": -1.9,
    "w": 6.6
   },
@@ -86,17 +86,13 @@
  ],
  "event": {
   "label": "Četrtek, 17. 12.",
-  "title": "Odločitev ECB o obrestnih merah",
-  "text": "Ekonomisti Bloomberga pričakujejo, da bo ECB dvignila depozitno obrestno mero za 0,25 odstotne točke na 2,75 %; danes v ZDA ni večjih gospodarskih podatkov."
+  "title": "ECB, Micron in zaslišanje ministra Lutnicka",
+  "text": "Ekonomisti pričakujejo dvig obresti pri ECB, isti dan objavi rezultate Micron, ameriški minister za trgovino Lutnick pa pričanje pred senatnim odborom za bančništvo."
  },
  "nvidia": {
-  "title": "Delnica ob zaprtju 5,5 % nižje zaradi možnih kazni za izvoz čipov",
-  "note": "Zadnji podatek: zaključni tečaj 10. 12. 2026 (ob 16.00 po newyorškem času), vir: Motley Fool. Premakni miško ali prst po grafu.",
+  "title": "Delnica se drži blizu letnega dna po padcu za 5,5 %",
+  "note": "Zadnji podatek: 11. 12. 2026 ob 9.32 po newyorškem času (med trgovanjem), vir: Motley Fool. Premakni miško ali prst po grafu.",
   "history": [
-   [
-    "10. 11.",
-    168.89
-   ],
    [
     "11. 11.",
     173.73
@@ -180,6 +176,10 @@
    [
     "10. 12.",
     125.57
+   ],
+   [
+    "11. 12.",
+    125.74
    ]
   ],
   "range": [
@@ -188,17 +188,21 @@
   ],
   "cap": "okoli 3,0 bilijona $",
   "why": [
-   "Zamujeno četrtletno poročilo navaja, da NVIDII »razumno mogoče« grozijo kazni zaradi kršitev ameriških pravil o izvozu čipov, povezanih s pošiljkami za neimenovano tajvansko stranko. Višina morebitne kazni ni znana.",
-   "Delnico so dodatno obremenili dvig obrestne mere Feda, splošen padec ameriških borz za okoli 3 % in skrbi glede gradnje podatkovnih centrov. Zaprla je pri 125,57 $, le malo nad 52-tedenskim dnem pri 124,50 $."
+   "Po četrtkovem padcu za 5,5 % se je delnica v petek zjutraj gibala okoli 125–126 $, blizu 52-tedenskega dna pri 124,50 $. Vlagatelje skrbijo možne kazni zaradi izvoza čipov, ki jih omenja zamujeno četrtletno poročilo, ter šibkosti notranjih kontrol.",
+   "Pritisk povečujejo tudi skrbi glede financiranja podatkovnih centrov: podjetje Nscale, ki ga podpira NVIDIA, je ustavilo gradnjo velikega centra v Zahodni Virginiji. Direktor Jensen Huang je bil v tednu dni že tretjič pred ameriškimi kongresniki, tokrat na zaprtem zaslišanju obveščevalnega odbora."
   ],
   "sources": [
    {
     "name": "Motley Fool",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-nvidia-slides-on-possible-fines-and-export-control-risks-in-late-10-q/"
+    "url": "https://www.fool.com/investing/2026/12/11/nvidia-stock-is-down-near-usd130-here-s-why-i-m-not-buying-more-yet/"
    },
    {
-    "name": "KuCoin",
-    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026"
+    "name": "TradingKey",
+    "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262345635-nvidia-stock-nears-2026-low-nvda-124-50-house-hearing-december-11-2026-tradingkey"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/article/nvidia-stock-tests-a-13-year-floor-at-a-valuation-not-seen-since-2008-151522826.html"
    }
   ]
  },
@@ -209,31 +213,72 @@
     "bitcoin"
    ],
    "cat": "Trg",
-   "h": "Bitcoin pri okoli 46.700 $ po dvigu obresti",
-   "x": "Zjutraj je bil bitcoin v 24 urah za 4,3 % nižje, od dviga obrestne mere Feda 9. decembra pa je izgubil nekaj več kot 8 %.",
-   "src": "CoinStats",
-   "url": "https://coinstats.app/news/395a74deb6e84eb309803badba34457aa16510b350fba75953eec45cbd2574e7_Crypto-market-December-11-2026-Bitcoin-at-46700-after-Fed-hike-Ether-exit-queue-swells/"
+   "h": "Bitcoin popoldne pri okoli 46.500 $",
+   "x": "Bitcoin je bil v petek popoldne čez dan nižje za okoli 3 %, kljub temu pa je na poti do prvega tedenskega dviga po desetih tednih.",
+   "src": "Archyde",
+   "url": "https://www.archyde.com/bitcoin-falls-to-46k-but-secures-first-weekly-gain-in-10-weeks/"
+  },
+  {
+   "k": [
+    "bitcoin"
+   ],
+   "cat": "Varnost",
+   "h": "Ledger opozarja uporabnike Taproot naslovov",
+   "x": "Kdor je BTC pošiljal s Taproot naslova s starejšo aplikacijo Bitcoin (pred 2.6.0), ima lahko ogrožen račun; po oceni Galaxy Research gre za okoli 1.211 BTC.",
+   "src": "Bitcoin Sistemi",
+   "url": "https://en.bitcoinsistemi.com/ledger-users-beware-security-alert-regarding-bitcoin-taproot-accounts/"
   },
   {
    "k": [
     "ethereum"
    ],
    "cat": "Ethereum",
-   "h": "Vrsta za izstop iz stakinga ethereuma se hitro daljša",
-   "x": "V vrsti za umik iz stakinga je bilo skoraj 1,4 milijona ETH, kar je skoraj dvakrat več kot 6. decembra.",
-   "src": "CoinStats",
-   "url": "https://coinstats.app/news/395a74deb6e84eb309803badba34457aa16510b350fba75953eec45cbd2574e7_Crypto-market-December-11-2026-Bitcoin-at-46700-after-Fed-hike-Ether-exit-queue-swells/"
+   "h": "Po 11 letih premaknjenih 87.293 ETH",
+   "x": "Velik imetnik je premaknil ethereum, ki je miroval okoli 11 let, vreden približno 127 milijonov $.",
+   "src": "Gate",
+   "url": "https://www.gate.com/news/detail/gate-crypto-daily-market-report-december-11-2026-26206415"
   },
   {
    "k": [
-    "ripple",
+    "bitcoin",
+    "ethereum"
+   ],
+   "cat": "Regulacija",
+   "h": "Končno pravilo za stabilne kovance v ZDA",
+   "x": "Ameriška agencija FDIC je potrdila končno pravilo za izvajanje zakona GENIUS o stabilnih kovancih, ki začne veljati 18. januarja 2027.",
+   "src": "Gate",
+   "url": "https://www.gate.com/news/detail/gate-crypto-daily-market-report-december-11-2026-26206415"
+  },
+  {
+   "k": [
+    "ethereum",
     "solana"
    ],
-   "cat": "Trg",
-   "h": "XRP in Solana nižje skupaj s celotnim trgom",
-   "x": "XRP je zjutraj izgubil 3,9 % na okoli 0,78 $, Solana pa 4,9 % na okoli 57,9 $, kar je bil nov dnevni najnižji tečaj.",
-   "src": "CoinStats",
-   "url": "https://coinstats.app/news/395a74deb6e84eb309803badba34457aa16510b350fba75953eec45cbd2574e7_Crypto-market-December-11-2026-Bitcoin-at-46700-after-Fed-hike-Ether-exit-queue-swells/"
+   "cat": "Regulacija",
+   "h": "Sodnik: staking pri Coinbase ni vrednostni papir",
+   "x": "Upravni sodnik v zvezni državi Washington je odločil, da Coinbasova storitev stakinga po državnem pravu ni ponudba vrednostnih papirjev.",
+   "src": "Bitcoin Sistemi",
+   "url": "https://en.bitcoinsistemi.com/a-judge-in-washington-rules-coinbase-s-staking-service-is-not-a-security/"
+  },
+  {
+   "k": [
+    "nvidia"
+   ],
+   "cat": "Delnice",
+   "h": "NVIDIA testira dolgoročno podporo",
+   "x": "Delnica je v petek zjutraj zdrsnila pod novembrsko dno in je blizu 200-tedenskega povprečja pri okoli 126 $, razmerje med ceno in pričakovanim dobičkom pa je okoli 8.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-stock-tests-a-13-year-floor-at-a-valuation-not-seen-since-2008-151522826.html"
+  },
+  {
+   "k": [
+    "nvidia"
+   ],
+   "cat": "Delnice",
+   "h": "Huang na zaprtem zaslišanju v kongresu",
+   "x": "Direktor NVIDIE je bil približno dve uri in pol na zaprtem zaslišanju obveščevalnega odbora predstavniškega doma, kar je njegov tretji obisk v kongresu v desetih dneh.",
+   "src": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262345635-nvidia-stock-nears-2026-low-nvda-124-50-house-hearing-december-11-2026-tradingkey"
   },
   {
    "k": [
@@ -244,41 +289,29 @@
    "x": "Februarske terminske pogodbe za zlato so se odprle pri 3.704,90 $ za unčo; v zadnjem mesecu je zlato izgubilo 8,4 %.",
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-friday-december-11-2026-gold-prices-fall-hard-at-open-as-rate-increase-makes-presence-felt-across-markets-122426100.html"
-  },
-  {
-   "k": [
-    "nvidia"
-   ],
-   "cat": "Delnice",
-   "h": "NVIDIA na najnižji ravni v zadnjem letu",
-   "x": "Delnica je v četrtek padla na 124,50 $; od začetka četrtega četrtletja je nižja za okoli 45 %, tržna vrednost pa se je od oktobra znižala za več kot 2.700 milijard $.",
-   "src": "Oninvest",
-   "url": "https://en.oninvest.com/article/morning-highlights-new-nvidia-restrictions-ecb-rate-forecast-and-stock-tokenization"
-  },
-  {
-   "k": [
-    "nvidia",
-    "bitcoin"
-   ],
-   "cat": "Makro",
-   "h": "S&P 500 z najslabšim začetkom decembra po letu 1980",
-   "x": "Po osmih trgovalnih dneh decembra je indeks nižji za okoli 4 %, zgodaj v četrtek pa je izgubil skoraj 3 %.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-friday-december-11-2026-gold-prices-fall-hard-at-open-as-rate-increase-makes-presence-felt-across-markets-122426100.html"
-  },
-  {
-   "k": [
-    "bitcoin",
-    "pax-gold"
-   ],
-   "cat": "Makro",
-   "h": "Azijske borze v rdečem, ECB naj bi dvignila obresti",
-   "x": "Japonski Nikkei je izgubil 3,4 %, korejski KOSPI 5 %, ekonomisti pa za 17. december pričakujejo dvig obresti tudi pri ECB.",
-   "src": "Oninvest",
-   "url": "https://en.oninvest.com/article/morning-highlights-new-nvidia-restrictions-ecb-rate-forecast-and-stock-tokenization"
   }
  ],
  "posts": [
+  {
+   "t": "20:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "nvidia"
+   ],
+   "h": "Večer: umirjen dan po četrtkovem padcu",
+   "o": [
+    "Bitcoin je kljub dnevnemu padcu na poti do prvega tedenskega dviga po desetih tednih",
+    "ZDA dobivajo jasnejša pravila za stabilne kovance, ki začnejo veljati 18. januarja",
+    "NVIDIA se je zjutraj gibala skoraj nespremenjeno in ni nadaljevala četrtkovega padca"
+   ],
+   "p": [
+    "Bitcoin je čez dan izgubil okoli 3 %, indeks strahu in pohlepa ostaja pri 5",
+    "Ledger opozarja na možno ogroženost Taproot računov",
+    "NVIDIA je blizu letnega dna, skrbi pa povečuje ustavljena gradnja podatkovnega centra"
+   ],
+   "m": "Po dvigu obresti in velikem padcu borz trg ostaja negotov. Novice o varnosti denarnic so dober opomnik, da je pomembno redno posodabljati programsko opremo."
+  },
   {
    "t": "15:00",
    "k": [
