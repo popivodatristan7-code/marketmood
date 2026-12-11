@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:50:00+01:00",
+ "updated": "2026-12-11T14:55:00+01:00",
  "snapshot": "10. 12. 2026 ob 06:37 (zlato ob 19:41) · vir: CoinPaprika",
  "assets": [
   {
@@ -85,9 +85,9 @@
   5
  ],
  "event": {
-  "label": "Danes",
-  "title": "Govor Austana Goolsbeeja (Fed)",
-  "text": "Po dvigu obrestne mere bo trg pozorno poslušal, kaj predsednik čikaške centralne banke pove o nadaljnjih korakih Feda."
+  "label": "Četrtek, 17. 12.",
+  "title": "Odločitev ECB o obrestnih merah",
+  "text": "Ekonomisti Bloomberga pričakujejo, da bo ECB dvignila depozitno obrestno mero za 0,25 odstotne točke na 2,75 %; danes v ZDA ni večjih gospodarskih podatkov."
  },
  "nvidia": {
   "title": "Delnica ob zaprtju 5,5 % nižje zaradi možnih kazni za izvoz čipov",
@@ -206,44 +206,65 @@
  "news": [
   {
    "k": [
+    "bitcoin"
+   ],
+   "cat": "Trg",
+   "h": "Bitcoin pri okoli 46.700 $ po dvigu obresti",
+   "x": "Zjutraj je bil bitcoin v 24 urah za 4,3 % nižje, od dviga obrestne mere Feda 9. decembra pa je izgubil nekaj več kot 8 %.",
+   "src": "CoinStats",
+   "url": "https://coinstats.app/news/395a74deb6e84eb309803badba34457aa16510b350fba75953eec45cbd2574e7_Crypto-market-December-11-2026-Bitcoin-at-46700-after-Fed-hike-Ether-exit-queue-swells/"
+  },
+  {
+   "k": [
+    "ethereum"
+   ],
+   "cat": "Ethereum",
+   "h": "Vrsta za izstop iz stakinga ethereuma se hitro daljša",
+   "x": "V vrsti za umik iz stakinga je bilo skoraj 1,4 milijona ETH, kar je skoraj dvakrat več kot 6. decembra.",
+   "src": "CoinStats",
+   "url": "https://coinstats.app/news/395a74deb6e84eb309803badba34457aa16510b350fba75953eec45cbd2574e7_Crypto-market-December-11-2026-Bitcoin-at-46700-after-Fed-hike-Ether-exit-queue-swells/"
+  },
+  {
+   "k": [
+    "ripple",
+    "solana"
+   ],
+   "cat": "Trg",
+   "h": "XRP in Solana nižje skupaj s celotnim trgom",
+   "x": "XRP je zjutraj izgubil 3,9 % na okoli 0,78 $, Solana pa 4,9 % na okoli 57,9 $, kar je bil nov dnevni najnižji tečaj.",
+   "src": "CoinStats",
+   "url": "https://coinstats.app/news/395a74deb6e84eb309803badba34457aa16510b350fba75953eec45cbd2574e7_Crypto-market-December-11-2026-Bitcoin-at-46700-after-Fed-hike-Ether-exit-queue-swells/"
+  },
+  {
+   "k": [
+    "pax-gold"
+   ],
+   "cat": "Zlato",
+   "h": "Zlato ob odprtju močno nižje",
+   "x": "Februarske terminske pogodbe za zlato so se odprle pri 3.704,90 $ za unčo; v zadnjem mesecu je zlato izgubilo 8,4 %.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-friday-december-11-2026-gold-prices-fall-hard-at-open-as-rate-increase-makes-presence-felt-across-markets-122426100.html"
+  },
+  {
+   "k": [
     "nvidia"
    ],
    "cat": "Delnice",
-   "h": "NVIDIA zaradi možnih kazni izgubila 5,5 %",
-   "x": "Delnica je zaprla pri 125,57 $, ker poročilo omenja možne kazni zaradi kršenja pravil o izvozu čipov.",
-   "src": "Motley Fool",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-nvidia-slides-on-possible-fines-and-export-control-risks-in-late-10-q/"
+   "h": "NVIDIA na najnižji ravni v zadnjem letu",
+   "x": "Delnica je v četrtek padla na 124,50 $; od začetka četrtega četrtletja je nižja za okoli 45 %, tržna vrednost pa se je od oktobra znižala za več kot 2.700 milijard $.",
+   "src": "Oninvest",
+   "url": "https://en.oninvest.com/article/morning-highlights-new-nvidia-restrictions-ecb-rate-forecast-and-stock-tokenization"
   },
   {
    "k": [
     "nvidia",
     "bitcoin"
    ],
-   "cat": "Delnice",
-   "h": "Ameriške borze v četrtek izgubile okoli 3 %",
-   "x": "S&P 500 je padel za 2,91 %, Nasdaq za 3,03 %; močno so izgubile tudi delnice kripto podjetij, kot sta Coinbase in Strategy.",
-   "src": "KuCoin",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026"
-  },
-  {
-   "k": [
-    "bitcoin"
-   ],
-   "cat": "Trg",
-   "h": "Bitcoin spet pod 47.000 $",
-   "x": "Po odboju z 40.700 $ na več kot 51.000 $ v tem tednu je bitcoin v četrtek izgubil dobrih 4 % in se ni obdržal nad 50.000 $.",
-   "src": "The Crypto Basic",
-   "url": "https://thecryptobasic.com/2026/12/11/crypto-price-analysis-btc-xrp-vvv-near-and-zec-dec-11-bitcoin-gives-up-50000-as-xrp-ends-a-five-day-winning-streak-and-venice-token-reverses-from-27/"
-  },
-  {
-   "k": [
-    "ripple"
-   ],
-   "cat": "ETF",
-   "h": "XRP po petih dneh rasti nižje, iz ETF-jev odlivi",
-   "x": "XRP je padel na okoli 0,78 $, iz skladov XRP pa je ta teden odteklo 31,7 milijona $, največ od marca.",
-   "src": "FXStreet",
-   "url": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-riple-bitcoin-pi-asian-wrap-11-december-202612110612"
+   "cat": "Makro",
+   "h": "S&P 500 z najslabšim začetkom decembra po letu 1980",
+   "x": "Po osmih trgovalnih dneh decembra je indeks nižji za okoli 4 %, zgodaj v četrtek pa je izgubil skoraj 3 %.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-friday-december-11-2026-gold-prices-fall-hard-at-open-as-rate-increase-makes-presence-felt-across-markets-122426100.html"
   },
   {
    "k": [
@@ -251,34 +272,34 @@
     "pax-gold"
    ],
    "cat": "Makro",
-   "h": "Indeks strahu ostaja pri 5, zlato in srebro nižje",
-   "x": "Razpoloženje na kripto trgu ostaja v skrajnem strahu, po podatkih o inflaciji in dvigu obresti sta izrazito padla tudi zlato in srebro.",
-   "src": "KuCoin",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026"
-  },
-  {
-   "k": [
-    "bitcoin",
-    "ethereum"
-   ],
-   "cat": "Regulacija",
-   "h": "FDIC sprejela končna pravila za izdajatelje stabilnih kovancev",
-   "x": "Ameriška agencija za zavarovanje vlog je potrdila pravila po zakonu GENIUS, nigerijska SEC pa je izdala prve licence kripto borzam.",
-   "src": "KuCoin",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026"
-  },
-  {
-   "k": [
-    "bitcoin"
-   ],
-   "cat": "Varnost",
-   "h": "Več bitcoinov na naslovih, varnejših pred kvantnimi računalniki",
-   "x": "Po podatkih Galaxy Research je vsaj 600.000 BTC prešlo na varnejše naslove, delež izpostavljenih bitcoinov pa je padel s 36 na 33 %.",
-   "src": "KuCoin",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026"
+   "h": "Azijske borze v rdečem, ECB naj bi dvignila obresti",
+   "x": "Japonski Nikkei je izgubil 3,4 %, korejski KOSPI 5 %, ekonomisti pa za 17. december pričakujejo dvig obresti tudi pri ECB.",
+   "src": "Oninvest",
+   "url": "https://en.oninvest.com/article/morning-highlights-new-nvidia-restrictions-ecb-rate-forecast-and-stock-tokenization"
   }
  ],
  "posts": [
+  {
+   "t": "15:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "nvidia",
+    "pax-gold"
+   ],
+   "h": "Popoldne: trgi še pod vplivom dviga obresti",
+   "o": [
+    "Bitcoin se drži nad tedenskim dnem pri okoli 40.700 $",
+    "Danes v ZDA ni večjih gospodarskih podatkov, ki bi lahko dodatno zatresli trg",
+    "Zlato se je po šibkem odprtju delno popravilo"
+   ],
+   "p": [
+    "Bitcoin je od dviga obresti Feda izgubil več kot 8 %, indeks strahu je pri 5",
+    "Vrsta za izstop iz stakinga ethereuma se je v tednu dni skoraj podvojila",
+    "NVIDIA je na najnižji ravni v zadnjem letu, S&P 500 ima najslabši začetek decembra po letu 1980"
+   ],
+   "m": "Višje obresti v ZDA in pričakovan dvig pri ECB pritiskajo na tvegana in tudi varnejša sredstva. Nihanja ostajajo velika, zato je pomembno razumeti tveganje vsake naložbe."
+  },
   {
    "t": "08:00",
    "k": [
