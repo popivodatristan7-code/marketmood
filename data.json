@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:55:00+01:00",
+ "updated": "2026-12-12T07:55:00+01:00",
  "snapshot": "10. 12. 2026 ob 06:37 (zlato ob 19:41) · vir: CoinPaprika",
  "assets": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "id": "nvidia",
-   "p": 125.74,
-   "d": 0.1,
-   "w": -9.4
+   "p": 127.53,
+   "d": 1.56,
+   "w": -8.1
   },
   {
    "id": "ripple",
@@ -53,7 +53,6 @@
   "note": "Posnetek: 10. 12. 2026, 13:47 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
-  28,
   20,
   13,
   10,
@@ -82,7 +81,8 @@
   7,
   5,
   5,
-  5
+  5,
+  7
  ],
  "event": {
   "label": "Četrtek, 17. 12.",
@@ -90,8 +90,8 @@
   "text": "Ekonomisti pričakujejo dvig obresti pri ECB, isti dan objavi rezultate Micron, ameriški minister za trgovino Lutnick pa pričanje pred senatnim odborom za bančništvo."
  },
  "nvidia": {
-  "title": "Delnica se drži blizu letnega dna po padcu za 5,5 %",
-  "note": "Zadnji podatek: 11. 12. 2026 ob 9.32 po newyorškem času (med trgovanjem), vir: Motley Fool. Premakni miško ali prst po grafu.",
+  "title": "Petek z dvigom za 1,6 %, teden kljub temu močno v minusu",
+  "note": "Zaključni tečaj: petek, 11. 12. 2026, vir: MarketAlleys. Borza je čez vikend zaprta. Premakni miško ali prst po grafu.",
   "history": [
    [
     "11. 11.",
@@ -179,180 +179,130 @@
    ],
    [
     "11. 12.",
-    125.74
+    127.53
    ]
   ],
   "range": [
    124.5,
    243.37
   ],
-  "cap": "okoli 3,0 bilijona $",
+  "cap": "okoli 3,1 bilijona $",
   "why": [
-   "Po četrtkovem padcu za 5,5 % se je delnica v petek zjutraj gibala okoli 125–126 $, blizu 52-tedenskega dna pri 124,50 $. Vlagatelje skrbijo možne kazni zaradi izvoza čipov, ki jih omenja zamujeno četrtletno poročilo, ter šibkosti notranjih kontrol.",
-   "Pritisk povečujejo tudi skrbi glede financiranja podatkovnih centrov: podjetje Nscale, ki ga podpira NVIDIA, je ustavilo gradnjo velikega centra v Zahodni Virginiji. Direktor Jensen Huang je bil v tednu dni že tretjič pred ameriškimi kongresniki, tokrat na zaprtem zaslišanju obveščevalnega odbora."
+   "Delnica je v petek zaprla pri 127,53 $, kar je 1,6 % več kot dan prej. Čez dan je padla do okoli 124,65 $, blizu letošnjega dna pri 124,50 $. V zadnjih petih trgovalnih dneh je izgubila okoli 8 %, od oktobrskega vrha pa skoraj polovico vrednosti.",
+   "Vlagatelje skrbijo preiskave ameriških organov zaradi izvoza čipov na Kitajsko, možne kazni in slabosti notranjih kontrol, o katerih piše zamujeno četrtletno poročilo. Več analitskih hiš je znižalo ciljne cene, nekatere pa ocene za nakup ohranjajo, saj podjetje še vedno hitro povečuje prihodke."
   ],
   "sources": [
    {
-    "name": "Motley Fool",
-    "url": "https://www.fool.com/investing/2026/12/11/nvidia-stock-is-down-near-usd130-here-s-why-i-m-not-buying-more-yet/"
-   },
-   {
-    "name": "TradingKey",
-    "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262345635-nvidia-stock-nears-2026-low-nvda-124-50-house-hearing-december-11-2026-tradingkey"
+    "name": "MarketAlleys",
+    "url": "https://www.marketalleys.com/post/nvidia-closes-at-127-53-after-1-56-rise-on-dec-11-2026-12-12"
    },
    {
     "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/article/nvidia-stock-tests-a-13-year-floor-at-a-valuation-not-seen-since-2008-151522826.html"
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-hits-2026-low-190000488.html"
+   },
+   {
+    "name": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/11/nvidia-stock-is-now-back-where-it-was-before-huang-returned/"
    }
   ]
  },
- "newsDate": "Današnje novice, 11. decembra, z viri.",
+ "newsDate": "Današnje novice, 12. decembra, z viri.",
  "news": [
+  {
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "solana"
+   ],
+   "cat": "Trg",
+   "h": "Bitcoin spet nad 47.000 $",
+   "x": "Bitcoin se je v soboto zjutraj dvignil za okoli 2 % na približno 47.500 $, ethereum in solana sta pridobila manj, XRP je ostal skoraj nespremenjen.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rebounds-above-47k-as-miner-distress-and-capital-outflows-weigh-5083282"
+  },
   {
    "k": [
     "bitcoin"
    ],
-   "cat": "Trg",
-   "h": "Bitcoin popoldne pri okoli 46.500 $",
-   "x": "Bitcoin je bil v petek popoldne čez dan nižje za okoli 3 %, kljub temu pa je na poti do prvega tedenskega dviga po desetih tednih.",
-   "src": "Archyde",
-   "url": "https://www.archyde.com/bitcoin-falls-to-46k-but-secures-first-weekly-gain-in-10-weeks/"
+   "cat": "Rudarji",
+   "h": "Prihodki rudarjev na rekordnem dnu",
+   "x": "Povprečni prihodek rudarjev na enoto računske moči je po podatkih Glassnoda padel na najnižjo raven doslej, MARA pa je prodala več kot 13.000 BTC.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rebounds-above-47k-as-miner-distress-and-capital-outflows-weigh-5083282"
+  },
+  {
+   "k": [
+    "bitcoin"
+   ],
+   "cat": "ETF",
+   "h": "Iz bitcoin ETF-jev odteklo 197 milijonov $",
+   "x": "Ameriški bitcoin skladi ETF so v četrtek zabeležili neto odliv okoli 197 milijonov $, največ iz Fidelityjevega sklada FBTC.",
+   "src": "Finwire",
+   "url": "https://finwire.io/news/crypto-news/spot-bitcoin-etfs-see-197m-net-outflows-led-by-fidelity-fbtc"
   },
   {
    "k": [
     "bitcoin"
    ],
    "cat": "Varnost",
-   "h": "Ledger opozarja uporabnike Taproot naslovov",
-   "x": "Kdor je BTC pošiljal s Taproot naslova s starejšo aplikacijo Bitcoin (pred 2.6.0), ima lahko ogrožen račun; po oceni Galaxy Research gre za okoli 1.211 BTC.",
-   "src": "Bitcoin Sistemi",
-   "url": "https://en.bitcoinsistemi.com/ledger-users-beware-security-alert-regarding-bitcoin-taproot-accounts/"
-  },
-  {
-   "k": [
-    "ethereum"
-   ],
-   "cat": "Ethereum",
-   "h": "Po 11 letih premaknjenih 87.293 ETH",
-   "x": "Velik imetnik je premaknil ethereum, ki je miroval okoli 11 let, vreden približno 127 milijonov $.",
-   "src": "Gate",
-   "url": "https://www.gate.com/news/detail/gate-crypto-daily-market-report-december-11-2026-26206415"
+   "h": "Ledger potrdil napako v aplikaciji Bitcoin",
+   "x": "Kdor je pošiljal BTC s Taproot naslova s starejšo aplikacijo (pred 2.6.0), naj sredstva čim prej premakne; obnovitvene fraze niso ogrožene.",
+   "src": "The Block",
+   "url": "https://theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016"
   },
   {
    "k": [
     "bitcoin",
     "ethereum"
    ],
-   "cat": "Regulacija",
-   "h": "Končno pravilo za stabilne kovance v ZDA",
-   "x": "Ameriška agencija FDIC je potrdila končno pravilo za izvajanje zakona GENIUS o stabilnih kovancih, ki začne veljati 18. januarja 2027.",
-   "src": "Gate",
-   "url": "https://www.gate.com/news/detail/gate-crypto-daily-market-report-december-11-2026-26206415"
+   "cat": "Analize",
+   "h": "TD Cowen znižal dolgoročne ocene",
+   "x": "Banka je ocenjeno ceno bitcoina za konec leta 2027 znižala za okoli 35 %, ocene za ethereum pa za okoli 19 %.",
+   "src": "The Block",
+   "url": "https://theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016"
   },
   {
    "k": [
-    "ethereum",
-    "solana"
+    "bitcoin",
+    "ethereum"
    ],
-   "cat": "Regulacija",
-   "h": "Sodnik: staking pri Coinbase ni vrednostni papir",
-   "x": "Upravni sodnik v zvezni državi Washington je odločil, da Coinbasova storitev stakinga po državnem pravu ni ponudba vrednostnih papirjev.",
-   "src": "Bitcoin Sistemi",
-   "url": "https://en.bitcoinsistemi.com/a-judge-in-washington-rules-coinbase-s-staking-service-is-not-a-security/"
-  },
-  {
-   "k": [
-    "nvidia"
-   ],
-   "cat": "Delnice",
-   "h": "NVIDIA testira dolgoročno podporo",
-   "x": "Delnica je v petek zjutraj zdrsnila pod novembrsko dno in je blizu 200-tedenskega povprečja pri okoli 126 $, razmerje med ceno in pričakovanim dobičkom pa je okoli 8.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/article/nvidia-stock-tests-a-13-year-floor-at-a-valuation-not-seen-since-2008-151522826.html"
+   "cat": "Razpoloženje",
+   "h": "Indeks strahu in pohlepa se je dvignil na 7",
+   "x": "Indeks je s 5 zrasel na 7, a ostaja globoko v območju skrajnega strahu.",
+   "src": "TokenPost",
+   "url": "https://www.tokenpost.com/news/investing/73541"
   },
   {
    "k": [
     "nvidia"
    ],
    "cat": "Delnice",
-   "h": "Huang na zaprtem zaslišanju v kongresu",
-   "x": "Direktor NVIDIE je bil približno dve uri in pol na zaprtem zaslišanju obveščevalnega odbora predstavniškega doma, kar je njegov tretji obisk v kongresu v desetih dneh.",
-   "src": "TradingKey",
-   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262345635-nvidia-stock-nears-2026-low-nvda-124-50-house-hearing-december-11-2026-tradingkey"
-  },
-  {
-   "k": [
-    "pax-gold"
-   ],
-   "cat": "Zlato",
-   "h": "Zlato ob odprtju močno nižje",
-   "x": "Februarske terminske pogodbe za zlato so se odprle pri 3.704,90 $ za unčo; v zadnjem mesecu je zlato izgubilo 8,4 %.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-friday-december-11-2026-gold-prices-fall-hard-at-open-as-rate-increase-makes-presence-felt-across-markets-122426100.html"
+   "h": "NVIDIA v petek zaprla višje",
+   "x": "Delnica je pridobila 1,6 % na 127,53 $, v petih dneh pa je še vedno izgubila okoli 8 %.",
+   "src": "MarketAlleys",
+   "url": "https://www.marketalleys.com/post/nvidia-closes-at-127-53-after-1-56-rise-on-dec-11-2026-12-12"
   }
  ],
  "posts": [
   {
-   "t": "20:00",
+   "t": "08:00",
    "k": [
     "bitcoin",
     "ethereum",
     "nvidia"
    ],
-   "h": "Večer: umirjen dan po četrtkovem padcu",
+   "h": "Jutro: kripto se je čez noč nekoliko popravil",
    "o": [
-    "Bitcoin je kljub dnevnemu padcu na poti do prvega tedenskega dviga po desetih tednih",
-    "ZDA dobivajo jasnejša pravila za stabilne kovance, ki začnejo veljati 18. januarja",
-    "NVIDIA se je zjutraj gibala skoraj nespremenjeno in ni nadaljevala četrtkovega padca"
+    "Bitcoin je spet nad 47.000 $ in je pridobil okoli 2 %",
+    "Indeks strahu in pohlepa se je dvignil s 5 na 7",
+    "NVIDIA je petek končala z dvigom za 1,6 %"
    ],
    "p": [
-    "Bitcoin je čez dan izgubil okoli 3 %, indeks strahu in pohlepa ostaja pri 5",
-    "Ledger opozarja na možno ogroženost Taproot računov",
-    "NVIDIA je blizu letnega dna, skrbi pa povečuje ustavljena gradnja podatkovnega centra"
+    "Iz bitcoin ETF-jev je v četrtek odteklo okoli 197 milijonov $",
+    "Rudarji imajo rekordno nizke prihodke, nekateri prodajajo bitcoine",
+    "TD Cowen je močno znižal dolgoročne ocene za bitcoin in ethereum"
    ],
-   "m": "Po dvigu obresti in velikem padcu borz trg ostaja negotov. Novice o varnosti denarnic so dober opomnik, da je pomembno redno posodabljati programsko opremo."
-  },
-  {
-   "t": "15:00",
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "nvidia",
-    "pax-gold"
-   ],
-   "h": "Popoldne: trgi še pod vplivom dviga obresti",
-   "o": [
-    "Bitcoin se drži nad tedenskim dnem pri okoli 40.700 $",
-    "Danes v ZDA ni večjih gospodarskih podatkov, ki bi lahko dodatno zatresli trg",
-    "Zlato se je po šibkem odprtju delno popravilo"
-   ],
-   "p": [
-    "Bitcoin je od dviga obresti Feda izgubil več kot 8 %, indeks strahu je pri 5",
-    "Vrsta za izstop iz stakinga ethereuma se je v tednu dni skoraj podvojila",
-    "NVIDIA je na najnižji ravni v zadnjem letu, S&P 500 ima najslabši začetek decembra po letu 1980"
-   ],
-   "m": "Višje obresti v ZDA in pričakovan dvig pri ECB pritiskajo na tvegana in tudi varnejša sredstva. Nihanja ostajajo velika, zato je pomembno razumeti tveganje vsake naložbe."
-  },
-  {
-   "t": "08:00",
-   "k": [
-    "bitcoin",
-    "ripple",
-    "nvidia",
-    "pax-gold"
-   ],
-   "h": "Jutro: po padcu borz kripto in NVIDIA pod pritiskom",
-   "o": [
-    "Bitcoin je še vedno precej nad tedenskim dnem pri okoli 40.700 $",
-    "Več bitcoinov je na naslovih, ki so bolje zaščiteni pred kvantnimi grožnjami",
-    "ZDA so dobile končna pravila za stabilne kovance, kar prinaša več jasnosti"
-   ],
-   "p": [
-    "Bitcoin je izgubil 50.000 $ in je spet pod 47.000 $",
-    "NVIDIA je padla za 5,5 % in je tik nad 52-tedenskim dnem",
-    "Indeks strahu in pohlepa je pri 5, iz XRP skladov odtekajo sredstva"
-   ],
-   "m": "Po dvigu obresti trg ostaja zelo previden, nihanja so velika pri kriptu in pri NVIDII. Danes bodo pozornost pritegnile besede predstavnikov Feda."
+   "m": "Po padcih tega tedna je trg čez noč nekoliko umirjen, razpoloženje pa ostaja zelo previdno. Lastniki Ledger denarnic s Taproot naslovi naj preverijo opozorilo proizvajalca."
   }
  ]
 }
