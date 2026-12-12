@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-12T07:55:00+01:00",
- "snapshot": "10. 12. 2026 ob 06:37 (zlato ob 19:41) · vir: CoinPaprika",
+ "updated": "2026-12-12T13:57:31+01:00",
+ "snapshot": "12. 12. 2026 ob 08:13 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 44623,
-   "d": 2.3,
-   "w": -15.9
+   "p": 44112,
+   "d": 2.9,
+   "w": 6.7
   },
   {
    "id": "ethereum",
-   "p": 1356.35,
-   "d": 4.2,
-   "w": -8.6
+   "p": 1355.78,
+   "d": 2.1,
+   "w": 4.6
   },
   {
    "id": "solana",
-   "p": 55.83,
-   "d": 2.3,
-   "w": -11.6
+   "p": 53.8,
+   "d": 2.2,
+   "w": 1.5
   },
   {
    "id": "nvidia",
@@ -28,29 +28,29 @@
   },
   {
    "id": "ripple",
-   "p": 0.7463,
-   "d": 3.5,
-   "w": -11
+   "p": 0.7235,
+   "d": 0.8,
+   "w": 4.8
   },
   {
    "id": "pepe",
-   "p": 3.29e-06,
-   "d": -1.9,
-   "w": 6.6
+   "p": 3.38e-06,
+   "d": 1.7,
+   "w": 30.0
   },
   {
    "id": "pax-gold",
-   "p": 110.14,
-   "d": -0.3,
-   "w": -0.9
+   "p": 110.54,
+   "d": 1.0,
+   "w": -0.7
   }
  ],
  "market": {
-  "cap": 1835700000000,
-  "chg": -1.36,
-  "dom": 53.03,
-  "vol": 112700000000,
-  "note": "Posnetek: 10. 12. 2026, 13:47 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1812616199597,
+  "chg": 1.06,
+  "dom": 52.84,
+  "vol": 63491133237,
+  "note": "Posnetek: 12. 12. 2026 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   20,
