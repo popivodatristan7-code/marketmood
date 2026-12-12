@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:57:31+01:00",
+ "updated": "2026-12-12T14:58:00+01:00",
  "snapshot": "12. 12. 2026 ob 08:13 · vir: CoinPaprika",
  "assets": [
   {
@@ -90,7 +90,7 @@
   "text": "Ekonomisti pričakujejo dvig obresti pri ECB, isti dan objavi rezultate Micron, ameriški minister za trgovino Lutnick pa pričanje pred senatnim odborom za bančništvo."
  },
  "nvidia": {
-  "title": "Petek z dvigom za 1,6 %, teden kljub temu močno v minusu",
+  "title": "Vikend: nova pozornost Washingtona, delnica blizu letošnjega dna",
   "note": "Zaključni tečaj: petek, 11. 12. 2026, vir: MarketAlleys. Borza je čez vikend zaprta. Premakni miško ali prst po grafu.",
   "history": [
    [
@@ -183,26 +183,26 @@
    ]
   ],
   "range": [
-   124.5,
+   123.88,
    243.37
   ],
-  "cap": "okoli 3,1 bilijona $",
+  "cap": "okoli 3,07 bilijona $",
   "why": [
-   "Delnica je v petek zaprla pri 127,53 $, kar je 1,6 % več kot dan prej. Čez dan je padla do okoli 124,65 $, blizu letošnjega dna pri 124,50 $. V zadnjih petih trgovalnih dneh je izgubila okoli 8 %, od oktobrskega vrha pa skoraj polovico vrednosti.",
-   "Vlagatelje skrbijo preiskave ameriških organov zaradi izvoza čipov na Kitajsko, možne kazni in slabosti notranjih kontrol, o katerih piše zamujeno četrtletno poročilo. Več analitskih hiš je znižalo ciljne cene, nekatere pa ocene za nakup ohranjajo, saj podjetje še vedno hitro povečuje prihodke."
+   "Delnica je v petek zaprla pri 127,53 $, kar je 1,6 % več kot dan prej, čez dan pa je padla pod 124 $, na najnižjo raven v zadnjem letu. V tednu je izgubila okoli 8 %, od oktobrskega rekorda pa skoraj polovico vrednosti.",
+   "Po zaprtju borze je kongresnica Maxine Waters pisala ameriški komisiji za vrednostne papirje (SEC) in vprašala, ali preiskuje vrnitev Jensena Huanga na čelo podjetja. Preiskava ni potrjena. Vlagatelji spremljajo tudi zaslišanje ministra Lutnicka v četrtek, 17. 12., medtem ko podjetje še vedno hitro povečuje prihodke."
   ],
   "sources": [
+   {
+    "name": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/12/nvidia-stock-faces-a-new-headache-from-washington-over-jensen-huang/"
+   },
    {
     "name": "MarketAlleys",
     "url": "https://www.marketalleys.com/post/nvidia-closes-at-127-53-after-1-56-rise-on-dec-11-2026-12-12"
    },
    {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-hits-2026-low-190000488.html"
-   },
-   {
-    "name": "24/7 Wall St.",
-    "url": "https://247wallst.com/investing/2026/12/11/nvidia-stock-is-now-back-where-it-was-before-huang-returned/"
+    "name": "Financial Markets",
+    "url": "https://www.financialmarkets.com/article/financial-market-news-saturday-review-0194"
    }
   ]
  },
@@ -222,13 +222,23 @@
   },
   {
    "k": [
-    "bitcoin"
+    "ethereum"
    ],
-   "cat": "Rudarji",
-   "h": "Prihodki rudarjev na rekordnem dnu",
-   "x": "Povprečni prihodek rudarjev na enoto računske moči je po podatkih Glassnoda padel na najnižjo raven doslej, MARA pa je prodala več kot 13.000 BTC.",
-   "src": "Investing.com",
-   "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rebounds-above-47k-as-miner-distress-and-capital-outflows-weigh-5083282"
+   "cat": "Trg",
+   "h": "Ethereum se drži okoli 1.460 $",
+   "x": "Ethereum je v soboto pridobil okoli 1 % in se giblje tik pod 1.470 $, kjer se je dvig v zadnjih dneh že ustavljal.",
+   "src": "LiveBitcoinNews",
+   "url": "https://www.livebitcoinnews.com/ethereum-price-holds-1460-weekend-1463-1469-cap-1450-floor/"
+  },
+  {
+   "k": [
+    "solana"
+   ],
+   "cat": "Varnost",
+   "h": "Vdor v protokol Hylo na Solani",
+   "x": "Napadalec je iz protokola Hylo v nekaj sekundah odnesel okoli 5 milijonov $, protokol je delovanje začasno ustavil.",
+   "src": "KuCoin",
+   "url": "https://www.kucoin.com/news/insight/BTC/6b1d41cdfe7b0a0007ed0d9e"
   },
   {
    "k": [
@@ -252,38 +262,59 @@
   },
   {
    "k": [
-    "bitcoin",
-    "ethereum"
-   ],
-   "cat": "Analize",
-   "h": "TD Cowen znižal dolgoročne ocene",
-   "x": "Banka je ocenjeno ceno bitcoina za konec leta 2027 znižala za okoli 35 %, ocene za ethereum pa za okoli 19 %.",
-   "src": "The Block",
-   "url": "https://theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016"
-  },
-  {
-   "k": [
-    "bitcoin",
-    "ethereum"
-   ],
-   "cat": "Razpoloženje",
-   "h": "Indeks strahu in pohlepa se je dvignil na 7",
-   "x": "Indeks je s 5 zrasel na 7, a ostaja globoko v območju skrajnega strahu.",
-   "src": "TokenPost",
-   "url": "https://www.tokenpost.com/news/investing/73541"
-  },
-  {
-   "k": [
     "nvidia"
    ],
    "cat": "Delnice",
-   "h": "NVIDIA v petek zaprla višje",
-   "x": "Delnica je pridobila 1,6 % na 127,53 $, v petih dneh pa je še vedno izgubila okoli 8 %.",
-   "src": "MarketAlleys",
-   "url": "https://www.marketalleys.com/post/nvidia-closes-at-127-53-after-1-56-rise-on-dec-11-2026-12-12"
+   "h": "Kongresnica sprašuje SEC o NVIDII",
+   "x": "Maxine Waters želi vedeti, ali SEC preiskuje vrnitev Jensena Huanga na čelo podjetja; preiskava ni potrjena.",
+   "src": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/12/nvidia-stock-faces-a-new-headache-from-washington-over-jensen-huang/"
+  },
+  {
+   "k": [
+    "bitcoin",
+    "pax-gold",
+    "nvidia"
+   ],
+   "cat": "Makro",
+   "h": "Pregled tedna: Fed dvignil obresti",
+   "x": "Fed je v sredo dvignil obrestno mero na 4,00–4,25 %, cene v ZDA so novembra rahlo padle, borzni indeks S&P 500 pa je v četrtek izgubil 2,9 %.",
+   "src": "Financial Markets",
+   "url": "https://www.financialmarkets.com/article/financial-market-news-saturday-review-0194"
+  },
+  {
+   "k": [
+    "bitcoin"
+   ],
+   "cat": "Razpoloženje",
+   "h": "Strah ostaja, trgovanje se umirja",
+   "x": "Indeks strahu in pohlepa je pri 7, obseg trgovanja z bitcoinom pa je čez dan padel za okoli petino.",
+   "src": "TokenPost",
+   "url": "https://www.tokenpost.com/news/investing/73799"
   }
  ],
  "posts": [
+  {
+   "t": "15:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "solana",
+    "nvidia"
+   ],
+   "h": "Sobota: miren dvig, a previdnost ostaja",
+   "o": [
+    "Bitcoin se drži nad 47.000 $, ethereum okoli 1.460 $",
+    "V celem tednu so bitcoin ETF-ji kljub četrtkovemu odlivu zabeležili neto priliv",
+    "NVIDIA še vedno hitro povečuje prihodke"
+   ],
+   "p": [
+    "Indeks strahu in pohlepa je le pri 7, obseg trgovanja pada",
+    "Vdor v protokol Hylo na Solani znova opozarja na tveganja v DeFi",
+    "Fed je dvignil obresti, okoli NVIDIE pa se v Washingtonu odpirajo nova vprašanja"
+   ],
+   "m": "Vikend je za zdaj miren, a razpoloženje ostaja zelo previdno. Pri majhnem obsegu trgovanja so lahko nihanja čez vikend večja kot običajno."
+  },
   {
    "t": "08:00",
    "k": [
