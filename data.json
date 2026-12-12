@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:58:00+01:00",
+ "updated": "2026-12-12T19:50:00+01:00",
  "snapshot": "12. 12. 2026 ob 08:13 · vir: CoinPaprika",
  "assets": [
   {
@@ -210,25 +210,35 @@
  "news": [
   {
    "k": [
-    "bitcoin",
-    "ethereum",
-    "solana"
+    "bitcoin"
    ],
    "cat": "Trg",
-   "h": "Bitcoin spet nad 47.000 $",
-   "x": "Bitcoin se je v soboto zjutraj dvignil za okoli 2 % na približno 47.500 $, ethereum in solana sta pridobila manj, XRP je ostal skoraj nespremenjen.",
-   "src": "Investing.com",
-   "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rebounds-above-47k-as-miner-distress-and-capital-outflows-weigh-5083282"
+   "h": "Bitcoin spet nad 48.000 $",
+   "x": "Bitcoin je v soboto popoldne pridobil okoli 3 % in se dvignil na približno 48.100 $, kar je okoli 12 % več kot pred tednom; indeks strahu in pohlepa je pri 7.",
+   "src": "CryptoTicker",
+   "url": "https://cryptoticker.io/en/bitcoin-rebound-crypto-news-48000-dollars/"
   },
   {
    "k": [
-    "ethereum"
+    "ethereum",
+    "solana",
+    "ripple"
    ],
    "cat": "Trg",
-   "h": "Ethereum se drži okoli 1.460 $",
-   "x": "Ethereum je v soboto pridobil okoli 1 % in se giblje tik pod 1.470 $, kjer se je dvig v zadnjih dneh že ustavljal.",
-   "src": "LiveBitcoinNews",
-   "url": "https://www.livebitcoinnews.com/ethereum-price-holds-1460-weekend-1463-1469-cap-1450-floor/"
+   "h": "Rast tudi pri ethereumu, solani in XRP",
+   "x": "Ethereum je dosegel okoli 1.465 $, solana približno 58 $, XRP pa okoli 0,78 $; v soboto je zrasla večina velikih kriptovalut.",
+   "src": "Business Upturn",
+   "url": "https://businessupturn.com/usa/money/cryptocurrency/crypto-morning-round-up-bitcoin-and-avalanche-lead-broad-gains-on-saturday/"
+  },
+  {
+   "k": [
+    "bitcoin"
+   ],
+   "cat": "ETF",
+   "h": "Bitcoin ETF-ji: teden v plusu, konec tedna odlivi",
+   "x": "Ameriški bitcoin skladi so imeli v tednu neto priliv okoli 571 milijonov $, a so v četrtek in petek izgubili skupaj okoli 238 milijonov $.",
+   "src": "CryptoTicker",
+   "url": "https://cryptoticker.io/en/bitcoin-price-prediction-etf-outflow-weekend-48000/"
   },
   {
    "k": [
@@ -244,21 +254,21 @@
    "k": [
     "bitcoin"
    ],
-   "cat": "ETF",
-   "h": "Iz bitcoin ETF-jev odteklo 197 milijonov $",
-   "x": "Ameriški bitcoin skladi ETF so v četrtek zabeležili neto odliv okoli 197 milijonov $, največ iz Fidelityjevega sklada FBTC.",
-   "src": "Finwire",
-   "url": "https://finwire.io/news/crypto-news/spot-bitcoin-etfs-see-197m-net-outflows-led-by-fidelity-fbtc"
-  },
-  {
-   "k": [
-    "bitcoin"
-   ],
    "cat": "Varnost",
    "h": "Ledger potrdil napako v aplikaciji Bitcoin",
    "x": "Kdor je pošiljal BTC s Taproot naslova s starejšo aplikacijo (pred 2.6.0), naj sredstva čim prej premakne; obnovitvene fraze niso ogrožene.",
    "src": "The Block",
    "url": "https://theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016"
+  },
+  {
+   "k": [
+    "bitcoin"
+   ],
+   "cat": "Rudarjenje",
+   "h": "Težavnost rudarjenja padla za 7 %",
+   "x": "Zahtevnost rudarjenja bitcoina se je v soboto znižala za okoli 7,2 %, kar rudarjem z nizkimi prihodki nekoliko olajša delo.",
+   "src": "CryptoTicker",
+   "url": "https://cryptoticker.io/en/bitcoin-price-prediction-etf-outflow-weekend-48000/"
   },
   {
    "k": [
@@ -281,19 +291,30 @@
    "x": "Fed je v sredo dvignil obrestno mero na 4,00–4,25 %, cene v ZDA so novembra rahlo padle, borzni indeks S&P 500 pa je v četrtek izgubil 2,9 %.",
    "src": "Financial Markets",
    "url": "https://www.financialmarkets.com/article/financial-market-news-saturday-review-0194"
-  },
-  {
-   "k": [
-    "bitcoin"
-   ],
-   "cat": "Razpoloženje",
-   "h": "Strah ostaja, trgovanje se umirja",
-   "x": "Indeks strahu in pohlepa je pri 7, obseg trgovanja z bitcoinom pa je čez dan padel za okoli petino.",
-   "src": "TokenPost",
-   "url": "https://www.tokenpost.com/news/investing/73799"
   }
  ],
  "posts": [
+  {
+   "t": "20:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "solana",
+    "ripple"
+   ],
+   "h": "Večer: bitcoin nad 48.000 $, strah ostaja",
+   "o": [
+    "Bitcoin je čez dan pridobil okoli 3 % in je v tednu višji za okoli 12 %",
+    "Rastejo tudi ethereum, solana in XRP",
+    "Nižja težavnost rudarjenja rudarjem nekoliko olajša položaj"
+   ],
+   "p": [
+    "Indeks strahu in pohlepa je še vedno le pri 7",
+    "Iz bitcoin ETF-jev je ob koncu tedna odteklo okoli 238 milijonov $",
+    "Vikend dvigi pri majhnem obsegu trgovanja so lahko kratkotrajni"
+   ],
+   "m": "Sobota je prinesla rast, a razpoloženje ostaja zelo previdno. Ob tanjšem vikend trgovanju so lahko nihanja v obe smeri večja."
+  },
   {
    "t": "15:00",
    "k": [
