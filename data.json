@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:50:00+01:00",
+ "updated": "2026-12-13T07:55:00+01:00",
  "snapshot": "12. 12. 2026 ob 08:13 · vir: CoinPaprika",
  "assets": [
   {
@@ -34,14 +34,14 @@
   },
   {
    "id": "pepe",
-   "p": 3.38e-06,
+   "p": 0.00000338,
    "d": 1.7,
-   "w": 30.0
+   "w": 30
   },
   {
    "id": "pax-gold",
    "p": 110.54,
-   "d": 1.0,
+   "d": 1,
    "w": -0.7
   }
  ],
@@ -85,9 +85,9 @@
   7
  ],
  "event": {
-  "label": "Četrtek, 17. 12.",
-  "title": "ECB, Micron in zaslišanje ministra Lutnicka",
-  "text": "Ekonomisti pričakujejo dvig obresti pri ECB, isti dan objavi rezultate Micron, ameriški minister za trgovino Lutnick pa pričanje pred senatnim odborom za bančništvo."
+  "label": "Ta teden",
+  "title": "Teden centralnih bank: ECB in Japonska",
+  "text": "Po dvigu obresti pri Fedu bosta o obrestnih merah odločali še ECB v četrtek, 17. 12., in japonska centralna banka v petek, 18. 12., kar lahko premakne zlato, delnice in kripto."
  },
  "nvidia": {
   "title": "Vikend: nova pozornost Washingtona, delnica blizu letošnjega dna",
@@ -206,79 +206,61 @@
    }
   ]
  },
- "newsDate": "Današnje novice, 12. decembra, z viri.",
+ "newsDate": "Današnje novice, 13. decembra, z viri.",
  "news": [
   {
    "k": [
-    "bitcoin"
-   ],
-   "cat": "Trg",
-   "h": "Bitcoin spet nad 48.000 $",
-   "x": "Bitcoin je v soboto popoldne pridobil okoli 3 % in se dvignil na približno 48.100 $, kar je okoli 12 % več kot pred tednom; indeks strahu in pohlepa je pri 7.",
-   "src": "CryptoTicker",
-   "url": "https://cryptoticker.io/en/bitcoin-rebound-crypto-news-48000-dollars/"
-  },
-  {
-   "k": [
+    "bitcoin",
     "ethereum",
     "solana",
     "ripple"
    ],
    "cat": "Trg",
-   "h": "Rast tudi pri ethereumu, solani in XRP",
-   "x": "Ethereum je dosegel okoli 1.465 $, solana približno 58 $, XRP pa okoli 0,78 $; v soboto je zrasla večina velikih kriptovalut.",
-   "src": "Business Upturn",
-   "url": "https://businessupturn.com/usa/money/cryptocurrency/crypto-morning-round-up-bitcoin-and-avalanche-lead-broad-gains-on-saturday/"
-  },
-  {
-   "k": [
-    "bitcoin"
-   ],
-   "cat": "ETF",
-   "h": "Bitcoin ETF-ji: teden v plusu, konec tedna odlivi",
-   "x": "Ameriški bitcoin skladi so imeli v tednu neto priliv okoli 571 milijonov $, a so v četrtek in petek izgubili skupaj okoli 238 milijonov $.",
-   "src": "CryptoTicker",
-   "url": "https://cryptoticker.io/en/bitcoin-price-prediction-etf-outflow-weekend-48000/"
-  },
-  {
-   "k": [
-    "solana"
-   ],
-   "cat": "Varnost",
-   "h": "Vdor v protokol Hylo na Solani",
-   "x": "Napadalec je iz protokola Hylo v nekaj sekundah odnesel okoli 5 milijonov $, protokol je delovanje začasno ustavil.",
-   "src": "KuCoin",
-   "url": "https://www.kucoin.com/news/insight/BTC/6b1d41cdfe7b0a0007ed0d9e"
+   "h": "Bitcoin se drži nad 48.000 $",
+   "x": "V nedeljo zjutraj je bitcoin okoli 48.400 $ (+2 % v 24 urah), ethereum okoli 1.490 $, solana okoli 58 $ in XRP okoli 0,79 $, a bitcoin je v decembru še vedno nižji za več kot 19 %.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-48k-as-30bn-wallet-migration-reshapes-crypto-holdings-5083830"
   },
   {
    "k": [
     "bitcoin"
    ],
    "cat": "Varnost",
-   "h": "Ledger potrdil napako v aplikaciji Bitcoin",
-   "x": "Kdor je pošiljal BTC s Taproot naslova s starejšo aplikacijo (pred 2.6.0), naj sredstva čim prej premakne; obnovitvene fraze niso ogrožene.",
-   "src": "The Block",
-   "url": "https://theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016"
+   "h": "Za več kot 30 milijard $ BTC premaknjenih zaradi kvantnih skrbi",
+   "x": "Po podatkih Chainalysis so imetniki v enem tednu premaknili več kot 30 milijard $ bitcoinov z naslovov, ki bi bili lahko ranljivi za kvantne računalnike; delež takih bitcoinov je padel s 35,9 % na 33 %.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-48k-as-30bn-wallet-migration-reshapes-crypto-holdings-5083830"
+  },
+  {
+   "k": [
+    "bitcoin",
+    "ethereum"
+   ],
+   "cat": "Trg",
+   "h": "Skoraj vse večje kriptovalute v plusu",
+   "x": "Skupna vrednost kripto trga je okoli 1,73 bilijona $, v zadnjih 24 urah je zraslo 93 % od 200 največjih kovancev, obseg trgovanja pa je bil ob vikendu skoraj pol manjši.",
+   "src": "CoinCodex",
+   "url": "https://coincodex.com/article/96883/daily-market-update-for-december-13-2026"
   },
   {
    "k": [
     "bitcoin"
    ],
-   "cat": "Rudarjenje",
-   "h": "Težavnost rudarjenja padla za 7 %",
-   "x": "Zahtevnost rudarjenja bitcoina se je v soboto znižala za okoli 7,2 %, kar rudarjem z nizkimi prihodki nekoliko olajša delo.",
-   "src": "CryptoTicker",
-   "url": "https://cryptoticker.io/en/bitcoin-price-prediction-etf-outflow-weekend-48000/"
+   "cat": "Razpoloženje",
+   "h": "Indeks strahu in pohlepa ostaja pri skrajnem strahu",
+   "x": "Kljub vikend rasti je indeks pri 7 od 100, kar pomeni skrajni strah.",
+   "src": "TokenPost",
+   "url": "https://www.tokenpost.com/news/investing/73977"
   },
   {
    "k": [
-    "nvidia"
+    "bitcoin"
    ],
-   "cat": "Delnice",
-   "h": "Kongresnica sprašuje SEC o NVIDII",
-   "x": "Maxine Waters želi vedeti, ali SEC preiskuje vrnitev Jensena Huanga na čelo podjetja; preiskava ni potrjena.",
-   "src": "24/7 Wall St.",
-   "url": "https://247wallst.com/investing/2026/12/12/nvidia-stock-faces-a-new-headache-from-washington-over-jensen-huang/"
+   "cat": "Borze",
+   "h": "Binance premaknil bitcoine v nove hladne denarnice",
+   "x": "Binance je okoli 185.900 BTC prenesel na dva nova naslova, kar je sprožilo kritiko vodje borze OKX in razpravo o varnosti velikih denarnic.",
+   "src": "ChainCatcher",
+   "url": "https://www.chaincatcher.com/en/article/2312524"
   },
   {
    "k": [
@@ -287,74 +269,53 @@
     "nvidia"
    ],
    "cat": "Makro",
-   "h": "Pregled tedna: Fed dvignil obresti",
-   "x": "Fed je v sredo dvignil obrestno mero na 4,00–4,25 %, cene v ZDA so novembra rahlo padle, borzni indeks S&P 500 pa je v četrtek izgubil 2,9 %.",
-   "src": "Financial Markets",
-   "url": "https://www.financialmarkets.com/article/financial-market-news-saturday-review-0194"
+   "h": "Newyorški Fed od ponedeljka znova kupuje",
+   "x": "Newyorški Fed bo od 14. 12. do 14. 1. znova izvajal nakupe za uravnavanje rezerv bank, kar lahko nekoliko poveča likvidnost na trgu.",
+   "src": "ChainCatcher",
+   "url": "https://www.chaincatcher.com/en/article/2312524"
+  },
+  {
+   "k": [
+    "pax-gold"
+   ],
+   "cat": "Zlato",
+   "h": "Zlato pred tednom centralnih bank",
+   "x": "Zlato je teden končalo pri okoli 3.730 $ za unčo; v petek je pridobilo 1,3 %, v tednu pa izgubilo skoraj 2 %.",
+   "src": "FX Leaders",
+   "url": "https://www.fxleaders.com/news/2026/12/12/gold-price-forecast-xau-usd-rebounds-to-3730-ahead-of-central-bank-week/"
+  },
+  {
+   "k": [
+    "nvidia"
+   ],
+   "cat": "Delnice",
+   "h": "Analitiki: NVIDIA je po padcu poceni glede na dobiček",
+   "x": "Komentar na Motley Fool opozarja, da je delnica po padcu na 127,53 $ vredna le okoli 8-kratnik pričakovanega dobička, kar pa je mnenje avtorja in ne napoved.",
+   "src": "The Motley Fool",
+   "url": "https://fool.com/investing/2026/12/12/could-nvidia-be-the-most-undervalued-stock-in-ai-right-now-and-ready-to-surge-in-2027"
   }
  ],
  "posts": [
-  {
-   "t": "20:00",
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "solana",
-    "ripple"
-   ],
-   "h": "Večer: bitcoin nad 48.000 $, strah ostaja",
-   "o": [
-    "Bitcoin je čez dan pridobil okoli 3 % in je v tednu višji za okoli 12 %",
-    "Rastejo tudi ethereum, solana in XRP",
-    "Nižja težavnost rudarjenja rudarjem nekoliko olajša položaj"
-   ],
-   "p": [
-    "Indeks strahu in pohlepa je še vedno le pri 7",
-    "Iz bitcoin ETF-jev je ob koncu tedna odteklo okoli 238 milijonov $",
-    "Vikend dvigi pri majhnem obsegu trgovanja so lahko kratkotrajni"
-   ],
-   "m": "Sobota je prinesla rast, a razpoloženje ostaja zelo previdno. Ob tanjšem vikend trgovanju so lahko nihanja v obe smeri večja."
-  },
-  {
-   "t": "15:00",
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "solana",
-    "nvidia"
-   ],
-   "h": "Sobota: miren dvig, a previdnost ostaja",
-   "o": [
-    "Bitcoin se drži nad 47.000 $, ethereum okoli 1.460 $",
-    "V celem tednu so bitcoin ETF-ji kljub četrtkovemu odlivu zabeležili neto priliv",
-    "NVIDIA še vedno hitro povečuje prihodke"
-   ],
-   "p": [
-    "Indeks strahu in pohlepa je le pri 7, obseg trgovanja pada",
-    "Vdor v protokol Hylo na Solani znova opozarja na tveganja v DeFi",
-    "Fed je dvignil obresti, okoli NVIDIE pa se v Washingtonu odpirajo nova vprašanja"
-   ],
-   "m": "Vikend je za zdaj miren, a razpoloženje ostaja zelo previdno. Pri majhnem obsegu trgovanja so lahko nihanja čez vikend večja kot običajno."
-  },
   {
    "t": "08:00",
    "k": [
     "bitcoin",
     "ethereum",
+    "pax-gold",
     "nvidia"
    ],
-   "h": "Jutro: kripto se je čez noč nekoliko popravil",
+   "h": "Nedelja: rast se nadaljuje, strah ostaja",
    "o": [
-    "Bitcoin je spet nad 47.000 $ in je pridobil okoli 2 %",
-    "Indeks strahu in pohlepa se je dvignil s 5 na 7",
-    "NVIDIA je petek končala z dvigom za 1,6 %"
+    "Bitcoin se drži nad 48.000 $ in je v 24 urah pridobil okoli 2 %",
+    "Večina kriptovalut je v plusu, ethereum je blizu 1.490 $",
+    "Newyorški Fed od ponedeljka znova kupuje, kar lahko pomaga likvidnosti"
    ],
    "p": [
-    "Iz bitcoin ETF-jev je v četrtek odteklo okoli 197 milijonov $",
-    "Rudarji imajo rekordno nizke prihodke, nekateri prodajajo bitcoine",
-    "TD Cowen je močno znižal dolgoročne ocene za bitcoin in ethereum"
+    "Indeks strahu in pohlepa je še vedno le pri 7",
+    "Vikend obseg trgovanja je skoraj pol manjši, zato je rast lahko krhka",
+    "Ta teden odločata ECB in japonska centralna banka, kar lahko prinese nova nihanja"
    ],
-   "m": "Po padcih tega tedna je trg čez noč nekoliko umirjen, razpoloženje pa ostaja zelo previdno. Lastniki Ledger denarnic s Taproot naslovi naj preverijo opozorilo proizvajalca."
+   "m": "Trg je čez vikend umirjeno rasel, a razpoloženje ostaja zelo previdno. Teden centralnih bank lahko prinese večja nihanja pri kriptu, zlatu in delnicah."
   }
  ]
 }
