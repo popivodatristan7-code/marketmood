@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:55:00+01:00",
+ "updated": "2026-12-13T14:55:00+01:00",
  "snapshot": "12. 12. 2026 ob 08:13 · vir: CoinPaprika",
  "assets": [
   {
@@ -216,10 +216,43 @@
     "ripple"
    ],
    "cat": "Trg",
-   "h": "Bitcoin se drži nad 48.000 $",
-   "x": "V nedeljo zjutraj je bitcoin okoli 48.400 $ (+2 % v 24 urah), ethereum okoli 1.490 $, solana okoli 58 $ in XRP okoli 0,79 $, a bitcoin je v decembru še vedno nižji za več kot 19 %.",
-   "src": "Investing.com",
-   "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-48k-as-30bn-wallet-migration-reshapes-crypto-holdings-5083830"
+   "h": "Bitcoin okoli 48.400 $, padlo predvsem stavam na padec",
+   "x": "V nedeljo zgodaj je bitcoin pridobil okoli 1,5 % na približno 48.400 $, ethereum je pri 1.486 $, XRP pri 0,79 $ in solana pri 58 $; v 24 urah je bilo zaprtih za 84 milijonov $ pozicij, večinoma stav na padec.",
+   "src": "TokenPost",
+   "url": "https://tokenpost.com/news/investing/74059"
+  },
+  {
+   "k": [
+    "bitcoin",
+    "ethereum"
+   ],
+   "cat": "ETF",
+   "h": "Bitcoin ETF-ji po šestih tednih spet s prilivi",
+   "x": "Ameriški bitcoin ETF-ji so v tednu dobili okoli 571 milijonov $ novega denarja in prekinili šest tednov odlivov, pri ethereum ETF-jih pa se odlivi nadaljujejo že 11. teden.",
+   "src": "Koin Bülteni",
+   "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-13-2026-294848.html"
+  },
+  {
+   "k": [
+    "bitcoin",
+    "pax-gold",
+    "nvidia"
+   ],
+   "cat": "Makro",
+   "h": "Bitcoin v tednu +9,8 % kljub dvigu obresti pri Fedu",
+   "x": "Fed je 9. 12. dvignil obrestno mero za 0,25 odstotne točke na 4,00–4,25 %; bitcoin je v četrtek padel za okoli 7 %, a teden vseeno končal skoraj 10 % višje, indeks strahu in pohlepa pa je pri 7.",
+   "src": "CryptoTicker",
+   "url": "https://cryptoticker.io/en/crypto-market-week-50-2026-bitcoin-fed/"
+  },
+  {
+   "k": [
+    "solana"
+   ],
+   "cat": "Varnost",
+   "h": "Napad na protokol Hylo na Solani",
+   "x": "Napadalec je iz protokola Hylo, ki deluje na omrežju Solana, v nekaj sekundah odnesel okoli 5,2 milijona $; solana je v tednu izgubila okoli 2,5 %.",
+   "src": "CryptoTicker",
+   "url": "https://cryptoticker.io/en/crypto-market-week-50-2026-bitcoin-fed/"
   },
   {
    "k": [
@@ -230,37 +263,6 @@
    "x": "Po podatkih Chainalysis so imetniki v enem tednu premaknili več kot 30 milijard $ bitcoinov z naslovov, ki bi bili lahko ranljivi za kvantne računalnike; delež takih bitcoinov je padel s 35,9 % na 33 %.",
    "src": "Investing.com",
    "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-48k-as-30bn-wallet-migration-reshapes-crypto-holdings-5083830"
-  },
-  {
-   "k": [
-    "bitcoin",
-    "ethereum"
-   ],
-   "cat": "Trg",
-   "h": "Skoraj vse večje kriptovalute v plusu",
-   "x": "Skupna vrednost kripto trga je okoli 1,73 bilijona $, v zadnjih 24 urah je zraslo 93 % od 200 največjih kovancev, obseg trgovanja pa je bil ob vikendu skoraj pol manjši.",
-   "src": "CoinCodex",
-   "url": "https://coincodex.com/article/96883/daily-market-update-for-december-13-2026"
-  },
-  {
-   "k": [
-    "bitcoin"
-   ],
-   "cat": "Razpoloženje",
-   "h": "Indeks strahu in pohlepa ostaja pri skrajnem strahu",
-   "x": "Kljub vikend rasti je indeks pri 7 od 100, kar pomeni skrajni strah.",
-   "src": "TokenPost",
-   "url": "https://www.tokenpost.com/news/investing/73977"
-  },
-  {
-   "k": [
-    "bitcoin"
-   ],
-   "cat": "Borze",
-   "h": "Binance premaknil bitcoine v nove hladne denarnice",
-   "x": "Binance je okoli 185.900 BTC prenesel na dva nova naslova, kar je sprožilo kritiko vodje borze OKX in razpravo o varnosti velikih denarnic.",
-   "src": "ChainCatcher",
-   "url": "https://www.chaincatcher.com/en/article/2312524"
   },
   {
    "k": [
@@ -296,6 +298,26 @@
   }
  ],
  "posts": [
+  {
+   "t": "15:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "solana"
+   ],
+   "h": "Prilivi v ETF-je se vračajo, razpoloženje še vedno v strahu",
+   "o": [
+    "Bitcoin ETF-ji so po šestih tednih odlivov v tednu dobili okoli 571 milijonov $",
+    "Bitcoin je teden končal skoraj 10 % višje kljub dvigu obresti pri Fedu",
+    "Zadnje zaprte pozicije so bile večinoma stave na padec, kar je potisnilo ceno navzgor"
+   ],
+   "p": [
+    "Indeks strahu in pohlepa je pri 7, torej skrajni strah",
+    "Ethereum ETF-ji imajo že 11. teden zapored odlive",
+    "Napad na protokol Hylo na Solani znova opozarja na varnostna tveganja"
+   ],
+   "m": "Denar se v bitcoin ETF-je počasi vrača, a razpoloženje ostaja zelo previdno. Pred odločitvami ECB in japonske centralne banke ta teden so lahko nihanja še velika."
+  },
   {
    "t": "08:00",
    "k": [
