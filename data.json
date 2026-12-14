@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-14T07:50:00+01:00",
- "snapshot": "14. 12. 2026 ob 07:40 · vir: CoinPaprika",
+ "updated": "2026-12-14T14:55:00+01:00",
+ "snapshot": "14. 12. 2026 ob 14:45 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 44051,
-   "d": -2.1,
-   "w": -0.6
+   "p": 43608,
+   "d": -1.8,
+   "w": 1.8
   },
   {
    "id": "ethereum",
-   "p": 1376.23,
-   "d": -0.5,
-   "w": 0.3
+   "p": 1350.64,
+   "d": -1.7,
+   "w": 0.9
   },
   {
    "id": "solana",
-   "p": 53.88,
-   "d": -0.2,
-   "w": -5.3
+   "p": 53.47,
+   "d": 0.3,
+   "w": -4.5
   },
   {
    "id": "nvidia",
@@ -28,29 +28,29 @@
   },
   {
    "id": "ripple",
-   "p": 0.7299,
+   "p": 0.7225,
    "d": -0.6,
-   "w": 0.1
+   "w": 0.5
   },
   {
    "id": "pepe",
-   "p": 0.0000034,
-   "d": -0.1,
-   "w": -0.4
+   "p": 0.00000333,
+   "d": -1,
+   "w": -0.3
   },
   {
    "id": "pax-gold",
-   "p": 109.91,
-   "d": -0.5,
-   "w": -0.7
+   "p": 110.12,
+   "d": -0.3,
+   "w": -0.5
   }
  ],
  "market": {
-  "cap": 1817326959352,
-  "chg": -1.23,
-  "dom": 52.62,
-  "vol": 47548813331,
-  "note": "Posnetek: 14. 12. 2026 ob 07:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1800115835384,
+  "chg": -1.43,
+  "dom": 52.43,
+  "vol": 50540312310,
+  "note": "Posnetek: 14. 12. 2026 ob 14:45 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   10,
@@ -85,13 +85,13 @@
   6
  ],
  "event": {
-  "label": "Ta teden",
-  "title": "Inflacija v ZDA in odločitve centralnih bank",
-  "text": "V torek bodo objavljeni ameriški podatki o cenah pri proizvajalcih (PPI), v četrtek, 17. 12., o obrestih odloča ECB, v petek, 18. 12., pa japonska centralna banka, kar lahko premakne kripto, zlato in delnice."
+  "label": "Jutri ob 14:30",
+  "title": "Ameriške cene pri proizvajalcih (PPI)",
+  "text": "V torek ob 14:30 po našem času pridejo novembrski podatki o cenah pri proizvajalcih v ZDA, ki lahko vplivajo na pričakovanja o novem dvigu obresti Feda in s tem na kripto, zlato in delnice."
  },
  "nvidia": {
-  "title": "Vikend: nova pozornost Washingtona, delnica blizu letošnjega dna",
-  "note": "Zaključni tečaj: petek, 11. 12. 2026, vir: MarketAlleys. Ameriška borza se danes odpre ob 15:30 po našem času. Premakni miško ali prst po grafu.",
+  "title": "Ponedeljek: rahlo višje pred odprtjem, a dvomi ostajajo",
+  "note": "Zaključni tečaj: petek, 11. 12. 2026, vir: MarketAlleys. Pred odprtjem v ponedeljek okoli 128,10 $ (Benzinga). Ameriška borza se odpre ob 15:30 po našem času. Premakni miško ali prst po grafu.",
   "history": [
    [
     "11. 11.",
@@ -188,21 +188,21 @@
   ],
   "cap": "okoli 3,07 bilijona $",
   "why": [
-   "Delnica je v petek zaprla pri 127,53 $, kar je 1,6 % več kot dan prej, čez dan pa je padla pod 124 $, na najnižjo raven v zadnjem letu. V tednu je izgubila okoli 8 %, od oktobrskega rekorda pa skoraj polovico vrednosti.",
-   "Po zaprtju borze je kongresnica Maxine Waters pisala ameriški komisiji za vrednostne papirje (SEC) in vprašala, ali preiskuje vrnitev Jensena Huanga na čelo podjetja. Preiskava ni potrjena. Vlagatelji spremljajo tudi zaslišanje ministra Lutnicka v četrtek, 17. 12., medtem ko podjetje še vedno hitro povečuje prihodke."
+   "Delnica je v petek zaprla pri 127,53 $, v ponedeljek pa je pred odprtjem borze trgovala okoli 0,5 % višje, pri približno 128 $. Od oktobrskega rekorda je še vedno nižja za skoraj polovico.",
+   "Vlagatelje skrbijo financiranje velikih podatkovnih centrov za UI, ameriške omejitve izvoza čipov in preverjanje vodstva podjetja. En analitik je na CNBC ocenil, da bo NVIDIA morda morala znižati pričakovano rast prihodkov za leto 2027, kar je njegovo mnenje, ne napoved podjetja."
   ],
   "sources": [
    {
-    "name": "24/7 Wall St.",
-    "url": "https://247wallst.com/investing/2026/12/12/nvidia-stock-faces-a-new-headache-from-washington-over-jensen-huang/"
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/markets/tech/26/12/64111265/nvidia-may-need-to-deliver-bad-news-before-chip-stocks-can-rally-again"
+   },
+   {
+    "name": "Reuters (prek WIMZ)",
+    "url": "https://wimz.com/2026/12/14/us-stock-futures-muted-as-ai-stocks-steady-after-selloff/"
    },
    {
     "name": "MarketAlleys",
     "url": "https://www.marketalleys.com/post/nvidia-closes-at-127-53-after-1-56-rise-on-dec-11-2026-12-12"
-   },
-   {
-    "name": "Financial Markets",
-    "url": "https://www.financialmarkets.com/article/financial-market-news-saturday-review-0194"
    }
   ]
  },
@@ -210,83 +210,99 @@
  "news": [
   {
    "k": [
-    "bitcoin",
-    "ethereum"
+    "bitcoin"
    ],
    "cat": "Trg",
-   "h": "Bitcoin v ponedeljek zjutraj pod 48.000 $",
-   "x": "Bitcoin je zgodaj zjutraj trgoval okoli 47.200–47.600 $, kar je 1–2 % manj kot dan prej, ethereum pa se drži pri okoli 1.470 $; indeks strahu in pohlepa je padel na 6.",
-   "src": "Analytics Insight",
-   "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-slips-below-us48000-as-extreme-fear-weighs-on-sentiment"
-  },
-  {
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "ripple",
-    "solana"
-   ],
-   "cat": "Trg",
-   "h": "Ob zaprtju tedna za 88 milijonov $ likvidacij",
-   "x": "V zadnjih 24 urah so borze prisilno zaprle za okoli 88 milijonov $ pozicij, večinoma stav na rast; XRP in solana sta izgubila manj kot 1 %.",
+   "h": "Bitcoin popoldne pod 47.000 $",
+   "x": "Bitcoin je v 24 urah izgubil okoli 2 % in je padel na približno 46.750 $, obseg trgovanja je zrasel, indeks strahu in pohlepa pa je pri 6.",
    "src": "TokenPost",
-   "url": "https://tokenpost.com/news/investing/74455"
+   "url": "https://www.tokenpost.com/news/investing/74549"
   },
   {
    "k": [
     "bitcoin",
-    "ethereum"
-   ],
-   "cat": "ETF",
-   "h": "Bitcoin ETF-ji: petek z odlivi, teden vseeno v plusu",
-   "x": "V petek je iz ameriških bitcoin ETF-jev odteklo okoli 197 milijonov $, a je tedenski seštevek ostal pri okoli +571 milijonov $; ethereum ETF-ji so v tednu izgubili okoli 22 milijonov $.",
-   "src": "CoinGabbar",
-   "url": "https://www.coingabbar.com/en/crypto-news-dec-14-bitcoin-ethereum-institutional-money-watch"
-  },
-  {
-   "k": [
-    "bitcoin"
-   ],
-   "cat": "Podjetja",
-   "h": "Strategy ima zdaj 853.000 bitcoinov",
-   "x": "Podjetje Michaela Saylorja je v zadnjem razkritem nakupu kupilo 500 BTC po povprečno okoli 48.270 $; njegova povprečna nakupna cena je okoli 75.400 $, kar je precej nad današnjo ceno.",
-   "src": "CoinGabbar",
-   "url": "https://www.coingabbar.com/en/crypto-news-dec-14-bitcoin-ethereum-institutional-money-watch"
-  },
-  {
-   "k": [
-    "ethereum"
-   ],
-   "cat": "Varnost",
-   "h": "Vitalik Buterin opozarja na kibernetske napade z UI",
-   "x": "Soustanovitelj ethereuma je opozoril, da bi napadi s pomočjo umetne inteligence lahko resno ogrozili omrežje, a dodal, da svojih ETH ne prodaja.",
-   "src": "CoinGabbar",
-   "url": "https://www.coingabbar.com/en/crypto-news-dec-14-bitcoin-ethereum-institutional-money-watch"
-  },
-  {
-   "k": [
-    "bitcoin"
-   ],
-   "cat": "Trg",
-   "h": "Bitcoin po skoku nad 51.000 $ spet nižje",
-   "x": "Bitcoin je v zadnjih 24 urah nihal med okoli 47.100 in 48.700 $, potem ko je bil 9. 12. še nad 51.000 $.",
-   "src": "Phemex",
-   "url": "https://phemex.com/blogs/bitcoin-price-analysis-dec-14-2026-etf-flows"
-  },
-  {
-   "k": [
-    "bitcoin",
-    "pax-gold",
-    "nvidia"
+    "nvidia",
+    "pax-gold"
    ],
    "cat": "Makro",
-   "h": "Pred trgi teden podatkov in centralnih bank",
-   "x": "V torek pridejo ameriški podatki o cenah pri proizvajalcih, ta teden pa o obrestih odločajo še ECB, britanska in japonska centralna banka.",
-   "src": "Analytics Insight",
-   "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-slips-below-us48000-as-extreme-fear-weighs-on-sentiment"
+   "h": "Trgi računajo na nov dvig obresti v ZDA",
+   "x": "Po decembrskem dvigu obresti trgi ocenjujejo, da je verjetnost še enega dviga Feda januarja več kot 80-odstotna, kar pritiska na tvegane naložbe.",
+   "src": "Crypto Economy",
+   "url": "https://crypto-economy.com/bitcoin-slides-below-47k-as-rate-hike-fears/"
+  },
+  {
+   "k": [
+    "bitcoin"
+   ],
+   "cat": "ETF",
+   "h": "Bitcoin ETF-ji v 30 dneh z manj bitcoini",
+   "x": "V petek je iz ameriških bitcoin ETF-jev odteklo okoli 197 milijonov $, skupaj pa imajo v 30 dneh za okoli 83.000 BTC manj.",
+   "src": "Crypto Economy",
+   "url": "https://crypto-economy.com/bitcoin-slides-below-47k-as-rate-hike-fears/"
+  },
+  {
+   "k": [
+    "bitcoin"
+   ],
+   "cat": "Trg",
+   "h": "Bitcoin prekinil devet tednov padcev",
+   "x": "Pretekli teden je bitcoin zaključil pri okoli 47.570 $, kar je 2,5 % nad začetkom tedna, a je od rekorda še vedno nižje za več kot 60 %.",
+   "src": "CryptoTicker",
+   "url": "https://cryptoticker.io/en/losing-streak-ends-bitcoin-price-47200/"
+  },
+  {
+   "k": [
+    "pax-gold"
+   ],
+   "cat": "Zlato",
+   "h": "Zlato pred odločitvami centralnih bank nižje",
+   "x": "Terminske pogodbe za zlato so padle za okoli 0,8 % na približno 3.713 $ za unčo, ker se je dolar okrepil pred odločitvami ECB, britanske in japonske centralne banke.",
+   "src": "Invezz",
+   "url": "https://invezz.com/news/2026/12/14/gold-price-today-slips-0-8-as-key-central-banks-decisions-loom/"
+  },
+  {
+   "k": [
+    "pax-gold"
+   ],
+   "cat": "Zlato",
+   "h": "Močnejši dolar pritiska na zlato",
+   "x": "Promptna cena zlata je zjutraj padla za okoli 0,6 % na približno 3.706 $, vlagatelji pa čakajo torkove ameriške podatke o cenah pri proizvajalcih.",
+   "src": "ANC",
+   "url": "https://ancstockinvestments.com/blog/2026/12/14/gold-ahead-of-ppi/"
+  },
+  {
+   "k": [
+    "nvidia"
+   ],
+   "cat": "Delnice",
+   "h": "NVIDIA pred odprtjem borze rahlo višje",
+   "x": "Delnica je pred odprtjem trgovala okoli 0,5 % višje pri približno 128 $, analitiki pa razpravljajo, ali bo podjetje moralo znižati pričakovanja rasti.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64111265/nvidia-may-need-to-deliver-bad-news-before-chip-stocks-can-rally-again"
   }
  ],
  "posts": [
+  {
+   "t": "15:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "pax-gold",
+    "nvidia"
+   ],
+   "h": "Popoldne: bitcoin pod 47.000 $, zlato šibkejše",
+   "o": [
+    "Bitcoin je pretekli teden prvič po devetih tednih zaključil višje",
+    "Solana je v 24 urah ostala skoraj nespremenjena",
+    "Delnica NVIDIE je pred odprtjem borze rahlo v plusu"
+   ],
+   "p": [
+    "Bitcoin in ethereum sta v 24 urah izgubila skoraj 2 %",
+    "Trgi pričakujejo nov dvig obresti v ZDA že januarja",
+    "Indeks strahu in pohlepa ostaja pri 6, zlato pa je pod pritiskom močnejšega dolarja"
+   ],
+   "m": "Razpoloženje ostaja zelo previdno. Jutrišnji ameriški podatki o cenah in odločitve centralnih bank ta teden lahko prinesejo večja nihanja na vseh trgih."
+  },
   {
    "t": "08:00",
    "k": [
