@@ -1,56 +1,56 @@
 {
- "updated": "2026-12-14T14:55:00+01:00",
- "snapshot": "14. 12. 2026 ob 14:45 · vir: CoinPaprika",
+ "updated": "2026-12-14T19:45:00+01:00",
+ "snapshot": "14. 12. 2026 ob 19:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 43608,
-   "d": -1.8,
-   "w": 1.8
+   "p": 43480,
+   "d": -2.1,
+   "w": -0.8
   },
   {
    "id": "ethereum",
-   "p": 1350.64,
+   "p": 1346.27,
    "d": -1.7,
-   "w": 0.9
+   "w": 0.4
   },
   {
    "id": "solana",
-   "p": 53.47,
-   "d": 0.3,
-   "w": -4.5
+   "p": 53.11,
+   "d": -1,
+   "w": -3.1
   },
   {
    "id": "nvidia",
-   "p": 127.53,
-   "d": 1.56,
-   "w": -8.1
+   "p": 126.14,
+   "d": -1.09,
+   "w": -3.6
   },
   {
    "id": "ripple",
-   "p": 0.7225,
-   "d": -0.6,
-   "w": 0.5
+   "p": 0.714,
+   "d": -2.4,
+   "w": -2
   },
   {
    "id": "pepe",
-   "p": 0.00000333,
-   "d": -1,
-   "w": -0.3
+   "p": 0.00000332,
+   "d": -1.4,
+   "w": -1
   },
   {
    "id": "pax-gold",
-   "p": 110.12,
-   "d": -0.3,
-   "w": -0.5
+   "p": 109.33,
+   "d": -1.1,
+   "w": -1.2
   }
  ],
  "market": {
-  "cap": 1800115835384,
-  "chg": -1.43,
-  "dom": 52.43,
-  "vol": 50540312310,
-  "note": "Posnetek: 14. 12. 2026 ob 14:45 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1792411409399,
+  "chg": -1.91,
+  "dom": 52.36,
+  "vol": 57526594936,
+  "note": "Posnetek: 14. 12. 2026 ob 19:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   10,
@@ -90,13 +90,9 @@
   "text": "V torek ob 14:30 po našem času pridejo novembrski podatki o cenah pri proizvajalcih v ZDA, ki lahko vplivajo na pričakovanja o novem dvigu obresti Feda in s tem na kripto, zlato in delnice."
  },
  "nvidia": {
-  "title": "Ponedeljek: rahlo višje pred odprtjem, a dvomi ostajajo",
-  "note": "Zaključni tečaj: petek, 11. 12. 2026, vir: MarketAlleys. Pred odprtjem v ponedeljek okoli 128,10 $ (Benzinga). Ameriška borza se odpre ob 15:30 po našem času. Premakni miško ali prst po grafu.",
+  "title": "Ponedeljek: delnica spet blizu letnega dna",
+  "note": "Cena med trgovanjem: ponedeljek, 14. 12. 2026, ob 18:05 po našem času, vir: The Motley Fool. Zaključni tečaj v petek: 127,53 $. Premakni miško ali prst po grafu.",
   "history": [
-   [
-    "11. 11.",
-    173.73
-   ],
    [
     "12. 11.",
     166.19
@@ -180,6 +176,10 @@
    [
     "11. 12.",
     127.53
+   ],
+   [
+    "14. 12.",
+    126.14
    ]
   ],
   "range": [
@@ -188,21 +188,21 @@
   ],
   "cap": "okoli 3,07 bilijona $",
   "why": [
-   "Delnica je v petek zaprla pri 127,53 $, v ponedeljek pa je pred odprtjem borze trgovala okoli 0,5 % višje, pri približno 128 $. Od oktobrskega rekorda je še vedno nižja za skoraj polovico.",
-   "Vlagatelje skrbijo financiranje velikih podatkovnih centrov za UI, ameriške omejitve izvoza čipov in preverjanje vodstva podjetja. En analitik je na CNBC ocenil, da bo NVIDIA morda morala znižati pričakovano rast prihodkov za leto 2027, kar je njegovo mnenje, ne napoved podjetja."
+   "V ponedeljek je delnica med trgovanjem izgubila okoli 1 % in je bila pri približno 126 $, blizu petkovega najnižjega tečaja v zadnjem letu (123,88 $). Od oktobrskega rekorda je nižja za skoraj polovico.",
+   "Vlagatelje skrbijo močnejša konkurenca pri čipih za UI (Broadcom je zvišal svojo napoved prihodkov od UI), nižja pričakovana marža v tem četrtletju ter preiskava glede vodstva in spoštovanja ameriških pravil o izvozu čipov."
   ],
   "sources": [
    {
+    "name": "The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/14/is-nvidia-stock-a-buy-after-hitting-its-lowest-price-since-may-2025/"
+   },
+   {
+    "name": "Gotrade",
+    "url": "https://www.heygotrade.com/en/us-stock/nvda/"
+   },
+   {
     "name": "Benzinga",
     "url": "https://www.benzinga.com/markets/tech/26/12/64111265/nvidia-may-need-to-deliver-bad-news-before-chip-stocks-can-rally-again"
-   },
-   {
-    "name": "Reuters (prek WIMZ)",
-    "url": "https://wimz.com/2026/12/14/us-stock-futures-muted-as-ai-stocks-steady-after-selloff/"
-   },
-   {
-    "name": "MarketAlleys",
-    "url": "https://www.marketalleys.com/post/nvidia-closes-at-127-53-after-1-56-rise-on-dec-11-2026-12-12"
    }
   ]
  },
@@ -213,10 +213,10 @@
     "bitcoin"
    ],
    "cat": "Trg",
-   "h": "Bitcoin popoldne pod 47.000 $",
-   "x": "Bitcoin je v 24 urah izgubil okoli 2 % in je padel na približno 46.750 $, obseg trgovanja je zrasel, indeks strahu in pohlepa pa je pri 6.",
-   "src": "TokenPost",
-   "url": "https://www.tokenpost.com/news/investing/74549"
+   "h": "Bitcoin v 24 urah izgubil okoli 2 %",
+   "x": "Bitcoin je padel na približno 46.750 $, na borze pa je v enem dnevu priteklo več bitcoinov, kot jih je odteklo, kar včasih pomeni pripravo na prodajo.",
+   "src": "Wisevoter",
+   "url": "https://wisevoter.com/world/2026/12/14/bitcoin-falls-46749-rising-volume"
   },
   {
    "k": [
@@ -242,13 +242,24 @@
   },
   {
    "k": [
-    "bitcoin"
+    "ripple",
+    "solana"
    ],
-   "cat": "Trg",
-   "h": "Bitcoin prekinil devet tednov padcev",
-   "x": "Pretekli teden je bitcoin zaključil pri okoli 47.570 $, kar je 2,5 % nad začetkom tedna, a je od rekorda še vedno nižje za več kot 60 %.",
-   "src": "CryptoTicker",
-   "url": "https://cryptoticker.io/en/losing-streak-ends-bitcoin-price-47200/"
+   "cat": "ETF",
+   "h": "XRP in Solana ETF-ji z odlivi",
+   "x": "Iz XRP ETF-jev je odteklo največ denarja po januarju, tudi skladi za solano še naprej izgubljajo sredstva.",
+   "src": "Daily Crypto News (prek Newslocker)",
+   "url": "https://www.newslocker.com/en-us/news/cryptocurrency/xrp-etfs-suffer-largest-outflows-solana-etfs-continue-decline/"
+  },
+  {
+   "k": [
+    "nvidia"
+   ],
+   "cat": "Delnice",
+   "h": "NVIDIA med trgovanjem okoli 1 % nižje",
+   "x": "Delnica je bila sredi dneva pri približno 126 $, blizu najnižje ravni po maju 2025, ker vlagatelje skrbita konkurenca in preiskava glede izvoza čipov.",
+   "src": "The Motley Fool",
+   "url": "https://www.fool.com/investing/2026/12/14/is-nvidia-stock-a-buy-after-hitting-its-lowest-price-since-may-2025/"
   },
   {
    "k": [
@@ -272,16 +283,37 @@
   },
   {
    "k": [
-    "nvidia"
+    "bitcoin"
    ],
-   "cat": "Delnice",
-   "h": "NVIDIA pred odprtjem borze rahlo višje",
-   "x": "Delnica je pred odprtjem trgovala okoli 0,5 % višje pri približno 128 $, analitiki pa razpravljajo, ali bo podjetje moralo znižati pričakovanja rasti.",
-   "src": "Benzinga",
-   "url": "https://www.benzinga.com/markets/tech/26/12/64111265/nvidia-may-need-to-deliver-bad-news-before-chip-stocks-can-rally-again"
+   "cat": "Trg",
+   "h": "Bitcoin prekinil devet tednov padcev",
+   "x": "Pretekli teden je bitcoin zaključil pri okoli 47.570 $, kar je 2,5 % nad začetkom tedna, a je od rekorda še vedno nižje za več kot 60 %.",
+   "src": "CryptoTicker",
+   "url": "https://cryptoticker.io/en/losing-streak-ends-bitcoin-price-47200/"
   }
  ],
  "posts": [
+  {
+   "t": "20:00",
+   "k": [
+    "bitcoin",
+    "ripple",
+    "pax-gold",
+    "nvidia"
+   ],
+   "h": "Večer: kripto v rdečem, NVIDIA blizu letnega dna",
+   "o": [
+    "Solana je v 24 urah izgubila le okoli 1 %, manj kot večina trga",
+    "Bitcoin ETF-ji so prejšnji teden skupaj še vedno dobili okoli 571 milijonov $",
+    "Ethereum je na tedenski ravni ostal skoraj nespremenjen"
+   ],
+   "p": [
+    "Bitcoin in XRP sta v 24 urah izgubila več kot 2 %, celoten kripto trg skoraj 2 %",
+    "Indeks strahu in pohlepa je pri 6, zlato pa je v 24 urah padlo za okoli 1 %",
+    "Delnica NVIDIE je med trgovanjem nižja in blizu najnižje ravni v zadnjem letu"
+   ],
+   "m": "Dan se končuje v previdnem razpoloženju na vseh trgih. Jutrišnji ameriški podatki o cenah pri proizvajalcih lahko prinesejo nova nihanja."
+  },
   {
    "t": "15:00",
    "k": [
