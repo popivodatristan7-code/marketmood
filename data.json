@@ -1,56 +1,56 @@
 {
- "updated": "2026-12-15T14:45:00+01:00",
- "snapshot": "15. 12. 2026 ob 14:40 · vir: CoinPaprika",
+ "updated": "2026-12-15T19:45:00+01:00",
+ "snapshot": "15. 12. 2026 ob 19:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 42623,
-   "d": -2.2,
-   "w": -2.3
+   "p": 42071,
+   "d": -3.2,
+   "w": -4
   },
   {
    "id": "ethereum",
-   "p": 1302.5,
-   "d": -3.9,
-   "w": -2.2
+   "p": 1301.7,
+   "d": -3.3,
+   "w": -1.7
   },
   {
    "id": "solana",
-   "p": 52.37,
+   "p": 51.82,
    "d": -2.3,
-   "w": -4.9
+   "w": -6.4
   },
   {
    "id": "nvidia",
-   "p": 123.62,
-   "d": -3.1,
-   "w": -4.8
+   "p": 121.51,
+   "d": -1.7,
+   "w": -6.4
   },
   {
    "id": "ripple",
-   "p": 0.704,
-   "d": -2.4,
-   "w": -4.4
+   "p": 0.697,
+   "d": -2.5,
+   "w": -4.8
   },
   {
    "id": "pepe",
-   "p": 0.0000033,
-   "d": -1.3,
-   "w": -3.5
+   "p": 0.0000032,
+   "d": -3.3,
+   "w": -6.5
   },
   {
    "id": "pax-gold",
-   "p": 110.15,
-   "d": 0.4,
-   "w": -1.1
+   "p": 110.32,
+   "d": 1.1,
+   "w": -0.5
   }
  ],
  "market": {
-  "cap": 1759243841865,
-  "chg": -2.29,
-  "dom": 52.25,
-  "vol": 86749943831,
-  "note": "Posnetek: 15. 12. 2026 ob 14:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1754286386981,
+  "chg": -2.3,
+  "dom": 52.06,
+  "vol": 93252056964,
+  "note": "Posnetek: 15. 12. 2026 ob 19:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   10,
@@ -90,13 +90,9 @@
   "text": "Ameriški minister za trgovino Lutnick bo v četrtek ob 15:00 po našem času pričal pred senatnim odborom, kjer bo verjetno govor tudi o izvozu čipov NVIDIE na Kitajsko, isti dan pa o obrestih odločata še ECB in britanska centralna banka."
  },
  "nvidia": {
-  "title": "Ponedeljek: −3,1 % in najnižje zaprtje od maja 2025",
-  "note": "Zaključni tečaj: ponedeljek, 14. 12. 2026, ob zaprtju borze (22:00 po našem času), vir: Gotrade in TradingKey. Ameriška borza danes odpre ob 15:30. Premakni miško ali prst po grafu.",
+  "title": "Torek: pod 125 $ in nov najnižji tečaj letos",
+  "note": "Cena med trgovanjem: torek, 15. 12. 2026, ob 17:30 po našem času, vir: Yahoo Finance. Borza je še odprta, končni tečaj bo znan po 22:00. Premakni miško ali prst po grafu.",
   "history": [
-   [
-    "12. 11.",
-    166.19
-   ],
    [
     "13. 11.",
     162.85
@@ -180,21 +176,25 @@
    [
     "14. 12.",
     123.62
+   ],
+   [
+    "15. 12.",
+    121.51
    ]
   ],
   "range": [
-   123.54,
+   121.51,
    243.37
   ],
-  "cap": "okoli 2,97 bilijona $",
+  "cap": "okoli 2,9 bilijona $",
   "why": [
-   "V ponedeljek je delnica izgubila 3,1 % in zaprla pri 123,62 $, kar je najnižji zaključni tečaj od maja 2025. Od oktobrskega vrha je nižje za skoraj polovico, padla pa je bolj kot celoten trg čipov.",
-   "Štirje ameriški senatorji iz obeh strank so ministrstvo za trgovino pozvali, naj ustavi izvozna dovoljenja za NVIDIINE čipe za Kitajsko in posrednike v jugovzhodni Aziji. Vlagatelje skrbijo tudi slabosti v notranjih kontrolah, ki jih je podjetje razkrilo v zadnjem poročilu, in težje financiranje manjših ponudnikov oblaka za UI."
+   "Delnica je v torek med trgovanjem izgubila okoli 2 % in zdrsnila na približno 121,5 $, kar je najnižje letos. Prebila je raven 125 $, ki so jo analitiki šteli za pomembno oporo, od konca oktobra pa je izgubila skoraj polovico vrednosti.",
+   "Vlagatelje skrbijo negotovost glede vodenja po vrnitvi Jensena Huanga na čelo podjetja in preiskave kongresa zaradi čipov, ki so prišli na Kitajsko. V četrtek bo minister za trgovino Lutnick pred senatom govoril o izvoznih omejitvah."
   ],
   "sources": [
    {
-    "name": "Gotrade",
-    "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-15-2026/"
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html"
    },
    {
     "name": "TradingKey",
@@ -210,6 +210,42 @@
     "pax-gold",
     "nvidia"
    ],
+   "cat": "Fed",
+   "h": "Williams iz Feda: obresti bodo verjetno še rasle",
+   "x": "Predsednik newyorškega Feda John Williams pričakuje nove dvige obresti prihodnje leto, inflacija pa naj bi se na 2 % vrnila šele leta 2029.",
+   "src": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain"
+  },
+  {
+   "k": [
+    "bitcoin",
+    "ethereum"
+   ],
+   "cat": "Trg",
+   "h": "Bitcoin popoldne spet pod 45.000 $",
+   "x": "Ob močnem dolarju in šibkejših delnicah je bitcoin znova zdrsnil pod 45.000 $, ether pa pod 1.400 $.",
+   "src": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain"
+  },
+  {
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "ripple",
+    "solana"
+   ],
+   "cat": "ETF",
+   "h": "Iz kripto ETF-jev v ponedeljek 339 milijonov $",
+   "x": "Največ je odteklo iz bitcoin skladov (289 milijonov $), iz ether skladov 46,5 milijona $, v solana sklade pa je priteklo pol milijona $.",
+   "src": "Coin Alert News",
+   "url": "https://coinalertnews.com/news/2026/12/15/blackrock-btc-transfer-etf-outflows"
+  },
+  {
+   "k": [
+    "bitcoin",
+    "pax-gold",
+    "nvidia"
+   ],
    "cat": "Makro",
    "h": "Cene pri proizvajalcih v ZDA rastejo počasneje od pričakovanj",
    "x": "Letna rast cen pri proizvajalcih se je novembra umirila na 5,7 % (pričakovanih 5,9 %), osnovne cene brez hrane in energije pa so v mesecu zrasle hitreje od napovedi.",
@@ -218,44 +254,13 @@
   },
   {
    "k": [
-    "bitcoin",
-    "ethereum"
-   ],
-   "cat": "Trg",
-   "h": "Bitcoin ponoči na najnižji ravni po 5. decembru",
-   "x": "Bitcoin je čez noč padel na okoli 44.000 $, ether na okoli 1.370 $, dopoldne pa sta se oba deloma pobrala.",
-   "src": "The Block",
-   "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411"
-  },
-  {
-   "k": [
-    "bitcoin"
-   ],
-   "cat": "ETF",
-   "h": "Iz bitcoin ETF-jev tretji dan zapored odliv",
-   "x": "V ponedeljek je iz ameriških bitcoin skladov odteklo 289 milijonov $, največ iz skladov BlackRocka in Fidelityja.",
-   "src": "Coin Alert News",
-   "url": "https://coinalertnews.com/news/2026/12/15/bitcoin-etfs-289m-outflows"
-  },
-  {
-   "k": [
-    "pax-gold"
-   ],
-   "cat": "Zlato",
-   "h": "Zlato se je dvignilo za skoraj 1 %",
-   "x": "Po ponedeljkovem padcu za okoli 2 % se je unča zlata dopoldne podražila na okoli 3.696 $.",
-   "src": "WiseVoter",
-   "url": "https://wisevoter.com/world/2026/12/15/gold-rises-to-3695-95-an-ounce"
-  },
-  {
-   "k": [
     "nvidia"
    ],
    "cat": "Delnice",
-   "h": "NVIDIA zaprla 3,1 % nižje, najniže od maja 2025",
-   "x": "Delnica je v ponedeljek končala pri 123,62 $ in izgubila več kot indeks čipov in širši trg.",
-   "src": "Gotrade",
-   "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-15-2026/"
+   "h": "NVIDIA na najnižji ravni letos",
+   "x": "Delnica je med trgovanjem izgubila okoli 2 % in padla na približno 121,5 $, pod raven 125 $, ki je veljala za oporo.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html"
   },
   {
    "k": [
@@ -272,23 +277,44 @@
     "ripple"
    ],
    "cat": "ETF",
-   "h": "XRP zdrsnil na najnižjo raven po 6. decembru",
-   "x": "XRP je čez noč izgubil okoli 5 %, iz ameriških XRP skladov pa je v tednu do 11. decembra odteklo okoli 32 milijonov $.",
-   "src": "CryptoTicker",
-   "url": "https://cryptoticker.io/en/xrp-crash-etf-outflows-rate-fears-xrp-below-0-70/"
+   "h": "XRP blizu 0,74 $, iz skladov spet odliv",
+   "x": "XRP je v 24 urah izgubil okoli 6 %, iz ameriških XRP skladov pa je v ponedeljek odteklo 5 milijonov $, vse iz Grayscalovega sklada.",
+   "src": "crypto.news",
+   "url": "https://crypto.news/xrp-price-prediction-etf-outflows-selling-pressure/"
   },
   {
    "k": [
-    "solana"
+    "pax-gold"
    ],
-   "cat": "ETF",
-   "h": "Solana ETF-ji s skromnim prilivom",
-   "x": "V ponedeljek je v ameriške solana ETF-je priteklo le okoli 0,5 milijona $, v zadnjih petih trgovalnih dneh pa je skupaj odteklo okoli 14 milijonov $.",
-   "src": "Pluang (Tokenpost)",
-   "url": "https://pluang.com/en/news-feed/etf-solana-catat-arus-masuk-bersih-500-ribu-dolar-14-desember"
+   "cat": "Zlato",
+   "h": "Zlato se je dvignilo za skoraj 1 %",
+   "x": "Po ponedeljkovem padcu za okoli 2 % se je unča zlata dopoldne podražila na okoli 3.696 $.",
+   "src": "WiseVoter",
+   "url": "https://wisevoter.com/world/2026/12/15/gold-rises-to-3695-95-an-ounce"
   }
  ],
  "posts": [
+  {
+   "t": "20:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "nvidia",
+    "pax-gold"
+   ],
+   "h": "Torek zvečer: Fed napoveduje strožje obresti, kripto in NVIDIA spet nižje",
+   "o": [
+    "Zlato je v 24 urah pridobilo okoli 1 %, kar kaže, da del vlagateljev išče varnejša sredstva",
+    "Ether je v tednu izgubil manj kot bitcoin, solana in XRP (okoli 2 %)",
+    "V solana sklade je v ponedeljek še priteklo nekaj denarja, čeprav malo"
+   ],
+   "p": [
+    "Williams iz Feda pričakuje nove dvige obresti prihodnje leto, dolar pa ostaja močan",
+    "Bitcoin je v 24 urah izgubil okoli 3 % in je spet pod 45.000 $, iz kripto ETF-jev je v ponedeljek odteklo 339 milijonov $",
+    "NVIDIA je med trgovanjem padla na najnižji tečaj letos, indeks strahu in pohlepa pa je pri 5"
+   ],
+   "m": "Napovedi višjih obresti pritiskajo na tvegana sredstva, zato so nihanja še vedno velika. V četrtek odločata ECB in britanska centralna banka, minister Lutnick pa bo govoril o izvozu čipov."
+  },
   {
    "t": "15:00",
    "k": [
