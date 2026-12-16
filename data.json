@@ -1,56 +1,56 @@
 {
- "updated": "2026-12-16T14:50:00+01:00",
- "snapshot": "16. 12. 2026 ob 14:40 · vir: CoinPaprika",
+ "updated": "2026-12-16T19:50:00+01:00",
+ "snapshot": "16. 12. 2026 ob 19:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 40971,
-   "d": -1.9,
-   "w": -10.3
+   "p": 40107,
+   "d": -5.2,
+   "w": -12
   },
   {
    "id": "ethereum",
-   "p": 1279.3,
-   "d": -0.7,
-   "w": -6.4
-  },
-  {
-   "id": "solana",
-   "p": 51.42,
-   "d": -0.8,
-   "w": -9.7
-  },
-  {
-   "id": "nvidia",
-   "p": 119.22,
-   "d": -3.6,
-   "w": -8.2
-  },
-  {
-   "id": "ripple",
-   "p": 0.685,
-   "d": -1.6,
+   "p": 1238.1,
+   "d": -5.5,
    "w": -8.6
   },
   {
+   "id": "solana",
+   "p": 50.06,
+   "d": -4.3,
+   "w": -11.2
+  },
+  {
+   "id": "nvidia",
+   "p": 121.22,
+   "d": 1.7,
+   "w": -8.7
+  },
+  {
+   "id": "ripple",
+   "p": 0.676,
+   "d": -3.6,
+   "w": -8.3
+  },
+  {
    "id": "pepe",
-   "p": 0.00000337,
-   "d": 2.6,
-   "w": 0.3
+   "p": 0.00000332,
+   "d": 2.5,
+   "w": -0.1
   },
   {
    "id": "pax-gold",
-   "p": 108.48,
-   "d": -1,
-   "w": -2.5
+   "p": 108.73,
+   "d": -1.5,
+   "w": -1.7
   }
  ],
  "market": {
-  "cap": 1712263599558,
-  "chg": -2.91,
-  "dom": 51.5,
-  "vol": 77549900053,
-  "note": "Posnetek: 16. 12. 2026 ob 14:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1673851107368,
+  "chg": -4.44,
+  "dom": 51.2,
+  "vol": 77866215245,
+  "note": "Posnetek: 16. 12. 2026 ob 19:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   12,
@@ -86,17 +86,13 @@
  ],
  "event": {
   "label": "Jutri, 17. 12.",
-  "title": "Odločitvi ECB in Bank of England",
-  "text": "V četrtek o obrestnih merah odločata Evropska centralna banka in britanska centralna banka, kar lahko po današnjih podatkih iz ZDA še dodatno razgiba trge."
+  "title": "ECB, Bank of England in zaslišanje Lutnicka",
+  "text": "V četrtek o obrestnih merah odločata ECB in britanska centralna banka, ob 15:00 po našem času pa ameriški minister za trgovino Lutnick pred senatnim odborom odgovarja o izvozu NVIDIINIH čipov."
  },
  "nvidia": {
-  "title": "Sreda pred odprtjem: delnica se po padcu na 119 $ pobira",
-  "note": "Zadnji zaključni tečaj: torek, 15. 12. 2026, vir: TipRanks. Ameriška borza se danes odpre ob 15:30 po našem času. Premakni miško ali prst po grafu.",
+  "title": "Sreda: po padcu na 119 $ delnica okoli 1,7 % višje zaradi upanja glede Kitajske",
+  "note": "Cena med trgovanjem v sredo, 16. 12. 2026, okoli 18:00 po našem času, vir: GuruFocus. Ameriška borza se zapre ob 22:00 po našem času. Premakni miško ali prst po grafu.",
   "history": [
-   [
-    "13. 11.",
-    162.85
-   ],
    [
     "16. 11.",
     156.14
@@ -180,29 +176,33 @@
    [
     "15. 12.",
     119.22
+   ],
+   [
+    "16. 12.",
+    121.22
    ]
   ],
   "range": [
-   119.11,
+   118.75,
    243.37
   ],
-  "cap": "okoli 2,9 bilijona $",
+  "cap": "okoli 2,95 bilijona $",
   "why": [
-   "Po torkovem padcu za okoli 3,6 % na 119,22 $, najnižji zaključni tečaj od maja 2025, je delnica v sredo pred odprtjem borze višje. Viri navajajo različne vrednosti, od okoli 1,5 % do okoli 6 %, terminske pogodbe na indeks Nasdaq-100 pa so bile okoli 1 % višje.",
-   "Kot razlog viri omenjajo poročila, da se podjetje Nscale z NVIDIO pogovarja o finančnem jamstvu za posojila za podatkovni center, in podporo predsednika Trumpa direktorju Jensenu Huangu. Ostajajo pa skrbi zaradi ustavljenih pošiljk čipov na Kitajsko; od oktobrskega vrha je delnica izgubila okoli polovico vrednosti."
+   "Po torkovem zaprtju pri 119,22 $, najnižjem od maja 2025, je delnica v sredo okoli 1,7 % višje. Kitajski državni mediji so po srečanju Trumpa in Xija poročali, da je ameriški predsednik pripravljen izvoziti več čipov na Kitajsko; Bela hiša tega še ni potrdila. Ob tem so zrasle tudi druge delnice čipov, AMD na primer okoli 5 %.",
+   "Ostajajo pa negotovosti: v četrtek bo minister za trgovino Lutnick pred senatnim odborom odgovarjal o podjetju Megaspeed iz Singapurja, ki je osumljeno preusmerjanja čipov na Kitajsko, mediji pa poročajo tudi o preiskavi newyorške državne tožilke. Delnica je od oktobrskega vrha izgubila okoli polovico vrednosti."
   ],
   "sources": [
    {
-    "name": "Premarket Daily",
-    "url": "https://premarketdaily.com/2026/12/16/nvidia-rebounds-6-premarket-as-nscale-deal-talks-offset-chip-ban-fears/"
+    "name": "GuruFocus",
+    "url": "https://www.gurufocus.com/news/9259773/nvidia-stocks-rise-168-after-beijing-says-trump-is-willing-to-export-more-chips"
    },
    {
-    "name": "TipRanks",
-    "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales"
+    "name": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/16/lutnick-hearing-is-key-for-the-future-of-jensen-and-nvidia-says-dan-ives-nvda-is-gaining-2-after-its-lowest-close-since-may-2025/"
    },
    {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+    "name": "Finwire",
+    "url": "https://finwire.io/news/stock-markets-news/why-nvidia-stock-is-rising-despite-mounting-troubles-for-jensen-huang"
    }
   ]
  },
@@ -210,71 +210,114 @@
  "news": [
   {
    "k": [
-    "nvidia"
+    "bitcoin",
+    "ethereum",
+    "ripple",
+    "solana"
    ],
-   "cat": "Delnice",
-   "h": "NVIDIA pred odprtjem borze višje po torkovem padcu",
-   "x": "Delnica se v sredo pred začetkom trgovanja pobira, viri pa kot razlog navajajo pogovore s podjetjem Nscale o jamstvu za posojila in Trumpovo podporo direktorju Huangu.",
-   "src": "Premarket Daily",
-   "url": "https://premarketdaily.com/2026/12/16/nvidia-rebounds-6-premarket-as-nscale-deal-talks-offset-chip-ban-fears/"
+   "cat": "Trg",
+   "h": "Bitcoin popoldne padel pod 43.000 $",
+   "x": "Bitcoin je izbrisal okrevanje prejšnjega tedna, ether je padel pod 1.400 $, solana pod 54 $, v 24 urah pa so bile prisilno zaprte pozicije vredne okoli 350 milijonov $, večinoma stave na rast.",
+   "src": "The Crypto Basic",
+   "url": "https://thecryptobasic.com/2026/12/16/bitcoin-crashes-below-43000-as-ethereum-loses-1320-xrp-falls-toward-0-72-and-solana-drops-below-54/"
   },
   {
    "k": [
-    "bitcoin",
-    "nvidia",
-    "pax-gold"
+    "bitcoin"
    ],
-   "cat": "Makro",
-   "h": "Prodaja na drobno v ZDA novembra brez rasti",
-   "x": "Prodaja na drobno v ZDA se je novembra glede na oktober ohranila na isti ravni, kar je bilo v skladu s pričakovanji analitikov.",
-   "src": "ChainCatcher",
-   "url": "https://chaincatcher.com/en/article/2313460"
+   "cat": "ETF",
+   "h": "Iz bitcoinovih ETF-jev v torek še 251 milijonov $",
+   "x": "Ameriški skladi ETF za bitcoin so imeli 15. decembra okoli 251 milijonov $ neto odlivov, največ iz sklada IBIT.",
+   "src": "The Crypto Times",
+   "url": "https://www.cryptotimes.io/2026/12/16/bitcoin-price-falls-below-43k-as-etfs-shed-251m-and-liquidations-top-202m/"
+  },
+  {
+   "k": [
+    "nvidia"
+   ],
+   "cat": "Delnice",
+   "h": "NVIDIA višje po poročilih o večjem izvozu čipov na Kitajsko",
+   "x": "Po kitajskih navedbah je Trump na srečanju z Xijem izrazil pripravljenost za večji izvoz čipov, zato je delnica NVIDIE zrasla za okoli 1,7 %.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9259773/nvidia-stocks-rise-168-after-beijing-says-trump-is-willing-to-export-more-chips"
+  },
+  {
+   "k": [
+    "nvidia"
+   ],
+   "cat": "Delnice",
+   "h": "Delnice čipov rastejo, AMD okoli 5 % višje",
+   "x": "Ob upanju na sodelovanje ZDA in Kitajske pri čipih so se dvignile tudi delnice AMD, Broadcoma, Intela in Microna.",
+   "src": "Grafa",
+   "url": "https://grafa.com/en/news/united-states/semiconductor-stocks-rally-us-china-chip-export-cooperation"
+  },
+  {
+   "k": [
+    "nvidia"
+   ],
+   "cat": "Regulacija",
+   "h": "V četrtek zaslišanje ministra Lutnicka o izvozu čipov",
+   "x": "Minister za trgovino bo pred senatnim odborom odgovarjal o podjetju Megaspeed, osumljenem preusmerjanja NVIDIINIH čipov na Kitajsko.",
+   "src": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/16/lutnick-hearing-is-key-for-the-future-of-jensen-and-nvidia-says-dan-ives-nvda-is-gaining-2-after-its-lowest-close-since-may-2025/"
   },
   {
    "k": [
     "pax-gold"
    ],
    "cat": "Zlato",
-   "h": "Zlato pod pritiskom močnega dolarja",
-   "x": "Zlato je dopoldne izgubilo okoli 1,4 % na približno 3.650 $ za unčo, indeks dolarja pa je dosegel najvišjo raven v 21 mesecih, saj trgi z okoli 80-odstotno verjetnostjo pričakujejo dvig obresti v ZDA januarja.",
-   "src": "FinScans",
-   "url": "https://finscans.com/news/2026/12/16/gold-slips-136-to-3652-as-us-dollar-hits-21-month-high-of"
+   "h": "Zlato nižje zaradi pričakovanj dviga obresti",
+   "x": "Dolar je blizu najvišje ravni v 21 mesecih, trgi pa z okoli 82-odstotno verjetnostjo pričakujejo, da bo ameriška centralna banka januarja znova dvignila obresti.",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40453872/gold-slips-on-fed-rate-hike-bets"
   },
   {
    "k": [
-    "bitcoin"
+    "solana"
    ],
    "cat": "Trg",
-   "h": "Z borz odteklo največ bitcoinov v enem letu",
-   "x": "Med 9. in 15. decembrom so vlagatelji z menjalnic dvignili okoli 46.600 BTC, vrednih približno 2,1 milijarde $, odprte pozicije na terminskih pogodbah pa so na enoletnem dnu.",
-   "src": "Bitcoin.com",
-   "url": "https://news.bitcoin.com/market-updates/2-1b-in-bitcoin-leaves-exchanges-in-biggest-weekly-exodus-in-a-year"
+   "h": "Vrednost solane v podjetniških zakladnicah padla za 73 %",
+   "x": "Podjetja, ki hranijo solano, imajo zdaj skupaj za okoli 882 milijonov $ teh kovancev, čeprav jih imajo za petino več kot oktobra 2025.",
+   "src": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/report-solana-treasury-companies-sol-holdings-value-drops-728-to-882m"
   },
   {
    "k": [
     "bitcoin",
     "ethereum"
    ],
-   "cat": "ETF",
-   "h": "Iz bitcoinovih ETF-jev se denar še naprej umika",
-   "x": "Iz ameriških skladov ETF za bitcoin je v ponedeljek odteklo okoli 293 milijonov $, njihova skupna vrednost pa je od začetka decembra padla za približno četrtino.",
-   "src": "CoinGabbar",
-   "url": "https://www.coingabbar.com/en/crypto-news-dec-16-market-update-big-money-moves-today"
-  },
-  {
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "ripple"
-   ],
-   "cat": "Trg",
-   "h": "Bitcoin, ether in XRP ta teden okoli 6–7 % nižje",
-   "x": "Bitcoin se giblje okoli 44.000 $, ether pod 1.400 $, XRP pa se približuje decembrskemu dnu pri okoli 0,65 $.",
-   "src": "FXStreet",
-   "url": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-bitcoin-hyperliquid-crypto-european-wrap-16-december-202612161251"
+   "cat": "Regulacija",
+   "h": "Ameriški regulator razpravljal o trgovanju 24 ur na dan",
+   "x": "Komisija CFTC je s predstavniki borz in podjetij razpravljala o neprekinjenem trgovanju z izvedenimi finančnimi instrumenti, a pravil še ni sprejela.",
+   "src": "News Today World",
+   "url": "https://newstodayworld.org/breaking-news/2026/12/16/daily-crypto-news-december-16-2026/"
   }
  ],
  "posts": [
+  {
+   "t": "20:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "solana",
+    "ripple",
+    "pepe",
+    "nvidia",
+    "pax-gold"
+   ],
+   "h": "Sreda zvečer: bitcoin pod 43.000 $, NVIDIA in čipi v plusu",
+   "o": [
+    "NVIDIA je okoli 1,7 % višje, AMD okoli 5 %, po kitajskih navedbah o večjem izvozu čipov",
+    "PEPE je v 24 urah edini v plusu, okoli 2,5 %",
+    "Podjetja kljub padcu cen kupujejo solano: imajo je okoli petino več kot oktobra 2025"
+   ],
+   "p": [
+    "Bitcoin in ether sta v 24 urah izgubila okoli 5 %, bitcoin v tednu že okoli 12 %",
+    "Prisilno zaprte pozicije so presegle 350 milijonov $, iz bitcoinovih ETF-jev pa denar odteka že več dni",
+    "Zlato je okoli 1,5 % nižje, ker trgi pričakujejo januarski dvig obresti v ZDA"
+   ],
+   "m": "Razpoloženje ostaja v skrajnem strahu (indeks 6), zato so možna velika nihanja v obe smeri. Jutri trge lahko premaknejo odločitve ECB in britanske centralne banke ter zaslišanje o izvozu čipov."
+  },
   {
    "t": "15:00",
    "k": [
