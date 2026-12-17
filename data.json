@@ -1,56 +1,56 @@
 {
- "updated": "2026-12-17T14:50:00+01:00",
- "snapshot": "17. 12. 2026 ob 14:40 · vir: CoinPaprika",
+ "updated": "2026-12-17T19:50:00+01:00",
+ "snapshot": "17. 12. 2026 ob 19:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 42434,
-   "d": 4.2,
-   "w": -5.1
+   "p": 43163,
+   "d": 5.9,
+   "w": -2
   },
   {
    "id": "ethereum",
-   "p": 1339.9,
+   "p": 1392.3,
+   "d": 10.5,
+   "w": 2
+  },
+  {
+   "id": "solana",
+   "p": 54.24,
+   "d": 7.8,
+   "w": -1.4
+  },
+  {
+   "id": "nvidia",
+   "p": 136.4,
+   "d": 10.6,
+   "w": 8.6
+  },
+  {
+   "id": "ripple",
+   "p": 0.725,
    "d": 6.4,
    "w": -2
   },
   {
-   "id": "solana",
-   "p": 53.07,
-   "d": 3.6,
-   "w": -5.4
-  },
-  {
-   "id": "nvidia",
-   "p": 123.28,
-   "d": 3.4,
-   "w": -7.2
-  },
-  {
-   "id": "ripple",
-   "p": 0.712,
-   "d": 4.3,
-   "w": -5.1
-  },
-  {
    "id": "pepe",
-   "p": 0.00000358,
-   "d": 7.3,
-   "w": 4.9
+   "p": 0.00000363,
+   "d": 7.8,
+   "w": 7.5
   },
   {
    "id": "pax-gold",
-   "p": 109.89,
-   "d": 0.6,
-   "w": -1.9
+   "p": 110.54,
+   "d": 1.3,
+   "w": 0.3
   }
  ],
  "market": {
-  "cap": 1766558097562,
-  "chg": 3.27,
+  "cap": 1795841134895,
+  "chg": 6.75,
   "dom": 51.8,
-  "vol": 83036449832,
-  "note": "Posnetek: 17. 12. 2026 ob 14:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "vol": 82934955321,
+  "note": "Posnetek: 17. 12. 2026 ob 19:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   11,
@@ -86,12 +86,12 @@
  ],
  "event": {
   "label": "Danes po 22:00",
-  "title": "Rezultati Microna in zaslišanje Lutnicka",
-  "text": "Ameriški proizvajalec pomnilnikov Micron po zaprtju borze objavi četrtletne rezultate, minister Lutnick pa pred senatnim odborom odgovarja o nadzoru izvoza čipov za umetno inteligenco."
+  "title": "Rezultati Microna",
+  "text": "Ameriški proizvajalec pomnilnikov Micron po zaprtju borze objavi četrtletne rezultate, ki bodo pokazali, kako močno je povpraševanje po čipih za umetno inteligenco."
  },
  "nvidia": {
-  "title": "Četrtek: NVIDIA pred odprtjem borze okoli 5 % višje",
-  "note": "Zaključni tečaj v sredo, 16. 12. 2026 (22:00 po našem času), vir: Crypto Briefing. Današnje trgovanje se začne ob 15:30. Premakni miško ali prst po grafu.",
+  "title": "Četrtek: NVIDIA med trgovanjem več kot 10 % višje",
+  "note": "Cena med trgovanjem v četrtek, 17. 12. 2026, ob 17:57 po našem času, vir: Yahoo Finance. Borza se zapre ob 22:00, zato se lahko zaključni tečaj razlikuje. Premakni miško ali prst po grafu.",
   "history": [
    [
     "17. 11.",
@@ -176,30 +176,100 @@
    [
     "16. 12.",
     123.28
+   ],
+   [
+    "17. 12.",
+    136.4
    ]
   ],
   "range": [
    118.25,
    243.37
   ],
-  "cap": "okoli 2,86 bilijona $",
+  "cap": "okoli 3,3 bilijona $ (ocena po današnji ceni)",
   "why": [
-   "Delnica je v sredo zaprla pri 123,28 $, 3,4 % višje, v četrtek zjutraj pa je bila pred odprtjem borze več kot 5 % nad tem. Podpira jo upanje, da bodo ZDA dovolile večji izvoz čipov na Kitajsko, terminske pogodbe na indeks Nasdaq 100 so bile okoli 1,9 % višje.",
-   "Danes pred senatnim odborom nastopi minister za trgovino Lutnick, ki bo odgovarjal o nadzoru izvoza čipov, med drugim o singapurskem podjetju, obtoženem preusmerjanja čipov NVIDIA na Kitajsko. Delnica ima še vedno okoli polovico manjšo vrednost kot ob oktobrskem vrhu."
+   "Delnica je bila v četrtek med trgovanjem pri 136,40 $, kar je okoli 10,6 % nad sredinim zaprtjem. Vlagatelje so spodbudila poročila, da se podjetje Anthropic z bankami pogovarja o okoli 17 milijardah $ posojil za nakup čipov NVIDIA, a dogovor še ni potrjen.",
+   "Hkrati je pred senatnim odborom nastopil minister za trgovino Lutnick. Povedal je, da je NVIDIA kitajskim kupcem z dovoljenjem ministrstva prodala okoli 127.000 čipov H200 in da direktor Jensen Huang po njegovem ni ogrozil nacionalne varnosti. Delnica je še vedno skoraj za polovico nižje kot ob oktobrskem vrhu."
   ],
   "sources": [
    {
-    "name": "Crypto Briefing",
-    "url": "https://cryptobriefing.com/nvidia-premarket-gain-lutnick-senate-testimony/"
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html"
    },
    {
-    "name": "The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/before-the-bell-december-17-2026"
+    "name": "FinanceFeeds",
+    "url": "https://financefeeds.com/nvda-stock-surges-10-as-anthropic-seeks-17b-loan/"
+   },
+   {
+    "name": "Nacionale",
+    "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-up-today-december-17-nvidia-lutnick-hearing-chip-rally"
    }
   ]
  },
  "newsDate": "Današnje novice, 17. decembra, z viri.",
  "news": [
+  {
+   "k": [
+    "nvidia"
+   ],
+   "cat": "Delnice",
+   "h": "NVIDIA več kot 10 % višje zaradi poročil o Anthropicu",
+   "x": "Anthropic naj bi se z bankami pogovarjal o okoli 17 milijardah $ posojil za nakup čipov NVIDIA, a dogovor še ni bil objavljen.",
+   "src": "FinanceFeeds",
+   "url": "https://financefeeds.com/nvda-stock-surges-10-as-anthropic-seeks-17b-loan/"
+  },
+  {
+   "k": [
+    "nvidia"
+   ],
+   "cat": "Regulacija",
+   "h": "Lutnick v senatu o izvozu čipov na Kitajsko",
+   "x": "Minister je dejal, da je NVIDIA z dovoljenjem prodala okoli 127.000 čipov H200 kitajskim kupcem in da Huang ni ogrozil nacionalne varnosti.",
+   "src": "Nacionale",
+   "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-up-today-december-17-nvidia-lutnick-hearing-chip-rally"
+  },
+  {
+   "k": [
+    "nvidia"
+   ],
+   "cat": "Delnice",
+   "h": "Wall Street močno navzgor, Nasdaq več kot 3 %",
+   "x": "Rast so vodila podjetja s čipi, pomagali pa so tudi manj zahtevkov za nadomestilo za brezposelnost od pričakovanj.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html"
+  },
+  {
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "ripple"
+   ],
+   "cat": "Trg",
+   "h": "Kripto odboj: ether nad 1.400 $, XRP nad 0,75 $",
+   "x": "Trg se je pobral po štirih dneh padcev, čeprav iz ameriških bitcoinovih ETF-jev še naprej odteka denar.",
+   "src": "FXStreet",
+   "url": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rebound-despite-capital-outflows-202612171022"
+  },
+  {
+   "k": [
+    "ethereum"
+   ],
+   "cat": "Regulacija",
+   "h": "SEC: nekateri decentralizirani posojilni bazeni niso vrednostni papirji",
+   "x": "Oddelek ameriške komisije SEC meni, da posojanje prek nespremenljivih pametnih pogodb brez osrednjega upravljavca ni ponudba vrednostnih papirjev.",
+   "src": "KuCoin",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
+  },
+  {
+   "k": [
+    "solana"
+   ],
+   "cat": "Varnost",
+   "h": "Solana razmišlja o zaščiti pred kvantnimi računalniki",
+   "x": "Razvijalci so predlagali dodatno preverjanje v protokolu Alpenglow, odporno na prihodnje kvantne napade.",
+   "src": "KuCoin",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
+  },
   {
    "k": [
     "bitcoin",
@@ -223,52 +293,30 @@
    "x": "Odločitev je padla tesno, s petimi glasovi proti štirim, saj so štirje člani želeli dvig na 4,25 %.",
    "src": "The Company Chronicle",
    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-17-2026"
-  },
-  {
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "solana",
-    "ripple"
-   ],
-   "cat": "Trg",
-   "h": "Kripto se pobira: bitcoin okoli 4 % višje, ether več kot 5 %",
-   "x": "Po sredinem padcu na najnižjo raven od februarja 2024 se je bitcoin vrnil nad 45.000 $, čeprav je iz bitcoinovih ETF-jev v štirih dneh odteklo okoli 778 milijonov $.",
-   "src": "The Company Chronicle",
-   "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-17-2026"
-  },
-  {
-   "k": [
-    "bitcoin"
-   ],
-   "cat": "Analiza",
-   "h": "Bitcoin kljub odboju ostaja v padajočem trendu",
-   "x": "Cena je še vedno precej pod 20-, 50- in 200-dnevnim povprečjem, dnevni kazalnik RSI pa kaže na pretirano razprodanost.",
-   "src": "The Cryptonomist",
-   "url": "https://en.cryptonomist.ch/2026/12/17/bitcoin-price-rebounds-daily-downtrend-holds-december-17-2026/"
-  },
-  {
-   "k": [
-    "nvidia"
-   ],
-   "cat": "Delnice",
-   "h": "NVIDIA pred odprtjem več kot 5 % višje",
-   "x": "Rast spremlja današnje zaslišanje ministra Lutnicka v senatu o tem, kako ZDA nadzirajo izvoz čipov za umetno inteligenco.",
-   "src": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/nvidia-premarket-gain-lutnick-senate-testimony/"
-  },
-  {
-   "k": [
-    "nvidia"
-   ],
-   "cat": "Delnice",
-   "h": "Terminske pogodbe na Nasdaq okoli 1,9 % višje pred rezultati Microna",
-   "x": "Micron bo rezultate objavil po zaprtju borze, donos 10-letne ameriške obveznice pa se je dvignil na 4,90 %.",
-   "src": "The Company Chronicle",
-   "url": "https://thecompanychronicle.com/story/before-the-bell-december-17-2026"
   }
  ],
  "posts": [
+  {
+   "t": "20:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "nvidia",
+    "pepe"
+   ],
+   "h": "Četrtek zvečer: NVIDIA skoči 10 %, ether več kot 10 %",
+   "o": [
+    "NVIDIA je bila med trgovanjem okoli 10,6 % višje ob poročilih o morebitnem velikem nakupu čipov podjetja Anthropic",
+    "Ether je v 24 urah okoli 10 % višje in znova nad 1.400 $, bitcoin okoli 6 %",
+    "Indeks Nasdaq je bil več kot 3 % višje, kar kaže boljše razpoloženje na borzah"
+   ],
+   "p": [
+    "Dogovor z Anthropicom še ni potrjen, zato je del rasti zgrajen na pričakovanjih",
+    "Iz bitcoinovih ETF-jev še naprej odteka denar, bitcoin je v tednu še vedno okoli 2 % nižje",
+    "Indeks strahu in pohlepa ostaja pri 8, v skrajnem strahu"
+   ],
+   "m": "Velik dnevni odboj po dolgem padanju še ne pomeni, da se je trend obrnil, zato so nihanja v obe smeri še vedno možna. Po 22:00 bodo pozornost pritegnili rezultati Microna."
+  },
   {
    "t": "15:00",
    "k": [
