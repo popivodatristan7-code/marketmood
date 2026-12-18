@@ -1,56 +1,56 @@
 {
- "updated": "2026-12-17T19:50:00+01:00",
- "snapshot": "17. 12. 2026 ob 19:40 · vir: CoinPaprika",
+ "updated": "2026-12-18T07:50:00+01:00",
+ "snapshot": "18. 12. 2026 ob 07:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 43163,
-   "d": 5.9,
-   "w": -2
+   "p": 41684,
+   "d": -1.0,
+   "w": -3.6
   },
   {
    "id": "ethereum",
-   "p": 1392.3,
-   "d": 10.5,
-   "w": 2
+   "p": 1330.1,
+   "d": 1.5,
+   "w": -0.5
   },
   {
    "id": "solana",
-   "p": 54.24,
-   "d": 7.8,
-   "w": -1.4
+   "p": 51.83,
+   "d": -1.0,
+   "w": -2.3
   },
   {
    "id": "nvidia",
-   "p": 136.4,
-   "d": 10.6,
-   "w": 8.6
+   "p": 137.77,
+   "d": 11.8,
+   "w": 9.7
   },
   {
    "id": "ripple",
-   "p": 0.725,
-   "d": 6.4,
-   "w": -2
+   "p": 0.709,
+   "d": 0.6,
+   "w": -1.8
   },
   {
    "id": "pepe",
-   "p": 0.00000363,
-   "d": 7.8,
-   "w": 7.5
+   "p": 3.49e-06,
+   "d": 0.1,
+   "w": 5.0
   },
   {
    "id": "pax-gold",
-   "p": 110.54,
-   "d": 1.3,
-   "w": 0.3
+   "p": 109.33,
+   "d": -0.4,
+   "w": 0.1
   }
  ],
  "market": {
-  "cap": 1795841134895,
-  "chg": 6.75,
-  "dom": 51.8,
-  "vol": 82934955321,
-  "note": "Posnetek: 17. 12. 2026 ob 19:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1747552471849,
+  "chg": -0.18,
+  "dom": 51.5,
+  "vol": 82187613318,
+  "note": "Posnetek: 18. 12. 2026 ob 07:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   11,
@@ -85,13 +85,13 @@
   8
  ],
  "event": {
-  "label": "Danes po 22:00",
-  "title": "Rezultati Microna",
-  "text": "Ameriški proizvajalec pomnilnikov Micron po zaprtju borze objavi četrtletne rezultate, ki bodo pokazali, kako močno je povpraševanje po čipih za umetno inteligenco."
+  "label": "Danes ob 15:30",
+  "title": "Odprtje Wall Streeta po rezultatih Microna",
+  "text": "Ameriška borza se odpre po tem, ko je delnica Microna kljub rekordnim prihodkom po zaprtju padla, kar bo pokazalo, ali se četrtkov skok čipov nadaljuje."
  },
  "nvidia": {
-  "title": "Četrtek: NVIDIA med trgovanjem več kot 10 % višje",
-  "note": "Cena med trgovanjem v četrtek, 17. 12. 2026, ob 17:57 po našem času, vir: Yahoo Finance. Borza se zapre ob 22:00, zato se lahko zaključni tečaj razlikuje. Premakni miško ali prst po grafu.",
+  "title": "Četrtek: NVIDIA zaprla skoraj 12 % višje",
+  "note": "Zaključni tečaj v četrtek, 17. 12. 2026, vir: Motley Fool. Današnje trgovanje se začne ob 15:30 po našem času. Premakni miško ali prst po grafu.",
   "history": [
    [
     "17. 11.",
@@ -179,186 +179,125 @@
    ],
    [
     "17. 12.",
-    136.4
+    137.77
    ]
   ],
   "range": [
    118.25,
    243.37
   ],
-  "cap": "okoli 3,3 bilijona $ (ocena po današnji ceni)",
+  "cap": "okoli 2,96 bilijona $ (vir: Motley Fool)",
   "why": [
-   "Delnica je bila v četrtek med trgovanjem pri 136,40 $, kar je okoli 10,6 % nad sredinim zaprtjem. Vlagatelje so spodbudila poročila, da se podjetje Anthropic z bankami pogovarja o okoli 17 milijardah $ posojil za nakup čipov NVIDIA, a dogovor še ni potrjen.",
-   "Hkrati je pred senatnim odborom nastopil minister za trgovino Lutnick. Povedal je, da je NVIDIA kitajskim kupcem z dovoljenjem ministrstva prodala okoli 127.000 čipov H200 in da direktor Jensen Huang po njegovem ni ogrozil nacionalne varnosti. Delnica je še vedno skoraj za polovico nižje kot ob oktobrskem vrhu."
+   "Delnica je v četrtek zaprla pri 137,77 $, kar je 11,75 % višje kot dan prej, in tako doživela enega največjih dnevnih skokov v zadnjih mesecih. Spodbudila so jo poročila, da se Anthropic z bankami pogovarja o okoli 17 milijardah $ posojil za nakup čipov NVIDIA, in splošen skok delnic podjetij s čipi.",
+   "Po zaprtju borze je Micron objavil rekordne prihodke in višjo napoved, a je njegova delnica po zaprtju padla za okoli 4 %, kar bi lahko danes vplivalo na celoten sektor čipov. NVIDIA je še vedno skoraj za polovico nižje kot ob oktobrskem vrhu."
   ],
   "sources": [
    {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html"
+    "name": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/"
    },
    {
-    "name": "FinanceFeeds",
-    "url": "https://financefeeds.com/nvda-stock-surges-10-as-anthropic-seeks-17b-loan/"
-   },
-   {
-    "name": "Nacionale",
-    "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-up-today-december-17-nvidia-lutnick-hearing-chip-rally"
+    "name": "Stock Analysis",
+    "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
    }
   ]
  },
- "newsDate": "Današnje novice, 17. decembra, z viri.",
+ "newsDate": "Današnje novice, 18. decembra, z viri.",
  "news": [
   {
    "k": [
     "nvidia"
    ],
    "cat": "Delnice",
-   "h": "NVIDIA več kot 10 % višje zaradi poročil o Anthropicu",
-   "x": "Anthropic naj bi se z bankami pogovarjal o okoli 17 milijardah $ posojil za nakup čipov NVIDIA, a dogovor še ni bil objavljen.",
-   "src": "FinanceFeeds",
-   "url": "https://financefeeds.com/nvda-stock-surges-10-as-anthropic-seeks-17b-loan/"
-  },
-  {
-   "k": [
-    "nvidia"
-   ],
-   "cat": "Regulacija",
-   "h": "Lutnick v senatu o izvozu čipov na Kitajsko",
-   "x": "Minister je dejal, da je NVIDIA z dovoljenjem prodala okoli 127.000 čipov H200 kitajskim kupcem in da Huang ni ogrozil nacionalne varnosti.",
-   "src": "Nacionale",
-   "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-up-today-december-17-nvidia-lutnick-hearing-chip-rally"
+   "h": "NVIDIA zaprla 11,75 % višje, pri 137,77 $",
+   "x": "Skok so poganjala poročila o morebitnem velikem nakupu čipov podjetja Anthropic in boljše razpoloženje do umetne inteligence.",
+   "src": "Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/"
   },
   {
    "k": [
     "nvidia"
    ],
    "cat": "Delnice",
-   "h": "Wall Street močno navzgor, Nasdaq več kot 3 %",
-   "x": "Rast so vodila podjetja s čipi, pomagali pa so tudi manj zahtevkov za nadomestilo za brezposelnost od pričakovanj.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html"
+   "h": "Micron: rekordni prihodki, a delnica po zaprtju nižje",
+   "x": "Prihodki so dosegli 63,6 milijarde $ in napoved za naslednje četrtletje 68 milijard $, vendar je delnica po zaprtju izgubila okoli 4 %.",
+   "src": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
   },
   {
    "k": [
     "bitcoin",
     "ethereum",
-    "ripple"
+    "pax-gold"
    ],
-   "cat": "Trg",
-   "h": "Kripto odboj: ether nad 1.400 $, XRP nad 0,75 $",
-   "x": "Trg se je pobral po štirih dneh padcev, čeprav iz ameriških bitcoinovih ETF-jev še naprej odteka denar.",
-   "src": "FXStreet",
-   "url": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rebound-despite-capital-outflows-202612171022"
+   "cat": "Makro",
+   "h": "Japonska centralna banka dvignila obresti na 1,5 %",
+   "x": "To je najvišja raven v okoli 31 letih, banka pa je nakazala, da bo obresti še dvigovala.",
+   "src": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
+  },
+  {
+   "k": [
+    "pax-gold"
+   ],
+   "cat": "Zlato",
+   "h": "Zlato blizu 3.700 $ za unčo",
+   "x": "Zlato se je v četrtek pobralo, višje donosnosti obveznic in odločitve centralnih bank pa so omejile rast.",
+   "src": "Markets.com",
+   "url": "https://www.markets.com/news/gold-price-today-december-18-2026"
   },
   {
    "k": [
     "ethereum"
    ],
+   "cat": "Varnost",
+   "h": "Opozorilo uporabnikom storitve Tornado Cash",
+   "x": "Raziskovalec Ethereuma Justin Drake uporabnikom svetuje, naj sredstva v prihodnjih dneh umaknejo, ker je resen napad na kriptografijo storitve po njegovem mogoč.",
+   "src": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days"
+  },
+  {
+   "k": [
+    "bitcoin"
+   ],
    "cat": "Regulacija",
-   "h": "SEC: nekateri decentralizirani posojilni bazeni niso vrednostni papirji",
-   "x": "Oddelek ameriške komisije SEC meni, da posojanje prek nespremenljivih pametnih pogodb brez osrednjega upravljavca ni ponudba vrednostnih papirjev.",
-   "src": "KuCoin",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
+   "h": "Nove sankcije EU zajemajo tudi kripto platforme",
+   "x": "Novi sveženj sankcij proti Rusiji prepoveduje posle s kripto platformami v Kirgizistanu in cilja na stabilni kovanec A7A5.",
+   "src": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms"
   },
   {
    "k": [
     "solana"
    ],
    "cat": "Varnost",
-   "h": "Solana razmišlja o zaščiti pred kvantnimi računalniki",
-   "x": "Razvijalci so predlagali dodatno preverjanje v protokolu Alpenglow, odporno na prihodnje kvantne napade.",
+   "h": "Solana pospešuje zaščito pred kvantnimi računalniki",
+   "x": "Cilj za postkvantno varnost sredstev in soglasja je premaknjen naprej na februar 2027.",
    "src": "KuCoin",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
-  },
-  {
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "pax-gold"
-   ],
-   "cat": "Makro",
-   "h": "ECB dvignila obrestno mero na 2,75 %",
-   "x": "Evropska centralna banka je depozitno mero po pričakovanjih zvišala za četrt odstotne točke in zvišala napoved inflacije za leto 2027 na 3,1 %.",
-   "src": "Stock Analysis",
-   "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/"
-  },
-  {
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "pax-gold"
-   ],
-   "cat": "Makro",
-   "h": "Britanska centralna banka presenetila in obresti pustila pri 4 %",
-   "x": "Odločitev je padla tesno, s petimi glasovi proti štirim, saj so štirje člani želeli dvig na 4,25 %.",
-   "src": "The Company Chronicle",
-   "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-17-2026"
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
   }
  ],
  "posts": [
-  {
-   "t": "20:00",
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "nvidia",
-    "pepe"
-   ],
-   "h": "Četrtek zvečer: NVIDIA skoči 10 %, ether več kot 10 %",
-   "o": [
-    "NVIDIA je bila med trgovanjem okoli 10,6 % višje ob poročilih o morebitnem velikem nakupu čipov podjetja Anthropic",
-    "Ether je v 24 urah okoli 10 % višje in znova nad 1.400 $, bitcoin okoli 6 %",
-    "Indeks Nasdaq je bil več kot 3 % višje, kar kaže boljše razpoloženje na borzah"
-   ],
-   "p": [
-    "Dogovor z Anthropicom še ni potrjen, zato je del rasti zgrajen na pričakovanjih",
-    "Iz bitcoinovih ETF-jev še naprej odteka denar, bitcoin je v tednu še vedno okoli 2 % nižje",
-    "Indeks strahu in pohlepa ostaja pri 8, v skrajnem strahu"
-   ],
-   "m": "Velik dnevni odboj po dolgem padanju še ne pomeni, da se je trend obrnil, zato so nihanja v obe smeri še vedno možna. Po 22:00 bodo pozornost pritegnili rezultati Microna."
-  },
-  {
-   "t": "15:00",
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "nvidia",
-    "pax-gold"
-   ],
-   "h": "Četrtek popoldne: ECB dvignila obresti, kripto in NVIDIA navzgor",
-   "o": [
-    "Bitcoin je v 24 urah okoli 4 % višje, ether več kot 6 %, PEPE okoli 7 %",
-    "NVIDIA je bila pred odprtjem borze več kot 5 % višje ob upanju na večji izvoz čipov na Kitajsko",
-    "Britanska centralna banka je obresti nepričakovano pustila pri 4 %"
-   ],
-   "p": [
-    "ECB je obresti dvignila na 2,75 % in zvišala napoved inflacije, kar pomeni dražje zadolževanje",
-    "Bitcoin je še vedno v padajočem trendu, iz ETF-jev pa je v štirih dneh odteklo okoli 778 milijonov $",
-    "Indeks strahu in pohlepa je pri 8, torej v skrajnem strahu"
-   ],
-   "m": "Odboj po velikem padcu še ne pomeni obrata trenda, zato so nihanja v obe smeri še vedno možna. Zvečer bodo pozornost pritegnili rezultati Microna in zaslišanje o izvozu čipov."
-  },
   {
    "t": "08:00",
    "k": [
     "bitcoin",
     "ethereum",
-    "pepe",
     "nvidia",
     "pax-gold"
    ],
-   "h": "Četrtek zjutraj: kripto se pobira, NVIDIA po minimumu zaprla 3,4 % višje",
+   "h": "Petek zjutraj: NVIDIA zaprla 12 % višje, kripto se ohlaja",
    "o": [
-    "Bitcoin je v 24 urah okoli 2 % višje in znova blizu 45.000 $, PEPE okoli 9 %",
-    "NVIDIA je v sredo zaprla pri 123,28 $, 3,4 % višje, ob upanju na večji izvoz čipov na Kitajsko",
-    "Indeks strahu in pohlepa se je s 6 dvignil na 8"
+    "NVIDIA je v četrtek zaprla 11,75 % višje, indeks Nasdaq pa okoli 4 %",
+    "Micron je poročal o rekordnih prihodkih in zvišal napoved za naslednje četrtletje",
+    "Ether je v 24 urah okoli 1,5 % višje, PEPE pa v tednu okoli 5 %"
    ],
    "p": [
-    "Bitcoin, solana in XRP so v tednu še vedno 6–7 % nižje",
-    "Iz bitcoinovih ETF-jev je v zadnjih dneh odteklo več kot milijarda dolarjev",
-    "Banki Standard Chartered in TD Cowen sta znižali pričakovanja za bitcoin, zlato pa je v sredo izgubilo okoli 2 %"
+    "Bitcoin je v 24 urah okoli 1 % nižje in v tednu skoraj 4 % nižje",
+    "Delnica Microna je po zaprtju padla za okoli 4 %, kar lahko danes obteži podjetja s čipi",
+    "Japonska centralna banka je dvignila obresti na 1,5 %, indeks strahu in pohlepa pa ostaja pri 8"
    ],
-   "m": "Razpoloženje je še vedno v skrajnem strahu, zato so velika nihanja v obe smeri možna. Danes ob 13:00 in 14:15 o obrestih odločata britanska centralna banka in ECB."
+   "m": "Po velikem četrtkovem skoku delnic so nihanja v obe smeri še vedno verjetna, kripto razpoloženje pa ostaja v skrajnem strahu. Pozornost bo ob 15:30 na odprtju ameriške borze."
   }
  ]
 }
