@@ -1,56 +1,56 @@
 {
- "updated": "2026-12-18T14:50:00+01:00",
- "snapshot": "18. 12. 2026 ob 14:40 · vir: CoinPaprika",
+ "updated": "2026-12-18T19:50:00+01:00",
+ "snapshot": "18. 12. 2026 ob 19:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 40988,
-   "d": -2.9,
-   "w": -4.2
+   "p": 42927,
+   "d": 0.3,
+   "w": -0.7
   },
   {
    "id": "ethereum",
-   "p": 1331.1,
-   "d": -0.7,
-   "w": 0.4
+   "p": 1403.52,
+   "d": 1.2,
+   "w": 5.1
   },
   {
    "id": "solana",
-   "p": 51.07,
-   "d": -3.5,
-   "w": -2.3
+   "p": 53.93,
+   "d": 0.3,
+   "w": 3.5
   },
   {
    "id": "nvidia",
-   "p": 137.77,
-   "d": 11.8,
-   "w": 9.7
+   "p": 135.91,
+   "d": -1.3,
+   "w": 6.6
   },
   {
    "id": "ripple",
-   "p": 0.7,
-   "d": -0.7,
-   "w": -1.6
+   "p": 0.7212,
+   "d": -0.9,
+   "w": 1.3
   },
   {
    "id": "pepe",
-   "p": 0.00000348,
-   "d": -2.3,
-   "w": 8.1
+   "p": 0.000003564,
+   "d": -2.4,
+   "w": 6.7
   },
   {
    "id": "pax-gold",
-   "p": 108.58,
-   "d": -0.8,
-   "w": -1.4
+   "p": 109.33,
+   "d": -1.1,
+   "w": -0.7
   }
  ],
  "market": {
-  "cap": 1726883877107,
-  "chg": -2.28,
-  "dom": 51.16,
-  "vol": 75565464212,
-  "note": "Posnetek: 18. 12. 2026 ob 14:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1790977099716,
+  "chg": -0.14,
+  "dom": 51.57,
+  "vol": 76496772059,
+  "note": "Posnetek: 18. 12. 2026 ob 19:35 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   10,
@@ -85,18 +85,14 @@
   10
  ],
  "event": {
-  "label": "Danes ob 15:30",
-  "title": "Odprtje Wall Streeta: ali čipi zadržijo četrtkov skok",
-  "text": "NVIDIA je bila pred odprtjem borze okoli 1,5 % nižje, ker so rezultati Microna vlagatelje naredili bolj previdne do sektorja čipov."
+  "label": "Sreda, 23. 12.",
+  "title": "Ameriška inflacija PCE",
+  "text": "To je najpomembnejši podatek pred januarsko sejo Feda, ki ga trg spremlja zaradi možnosti novega dviga obresti."
  },
  "nvidia": {
-  "title": "Petek pred odprtjem: NVIDIA okoli 1,5 % nižje",
-  "note": "Zadnji zaključni tečaj je s četrtka, 17. 12. 2026 (vir: Motley Fool). V petkovem predtrgovanju je bila delnica okoli 1,5 % nižje (vir: CMEG). Trgovanje se začne ob 15:30 po našem času. Premakni miško ali prst po grafu.",
+  "title": "Petek: NVIDIA po četrtkovem skoku okoli 1,3 % nižje",
+  "note": "Zadnja cena je s petka, 18. 12. 2026, ob 16:40 po našem času, ko je trgovanje še potekalo (vir: Tickeron). Zaključni tečaj bo znan po 22:00. Premakni miško ali prst po grafu.",
   "history": [
-   [
-    "17. 11.",
-    155.46
-   ],
    [
     "18. 11.",
     150.96
@@ -180,29 +176,33 @@
    [
     "17. 12.",
     137.77
+   ],
+   [
+    "18. 12.",
+    135.91
    ]
   ],
   "range": [
    118.25,
    243.37
   ],
-  "cap": "okoli 2,96 bilijona $ (vir: Motley Fool)",
+  "cap": "okoli 3,3 bilijona $ ob četrtkovem zaprtju (vir: FinanceFeeds)",
   "why": [
-   "Delnica je v četrtek zaprla pri 137,77 $, skoraj 12 % višje kot dan prej. Poganjala so jo poročila, da se Anthropic dogovarja za okoli 17 milijard $ financiranja za nakup čipov NVIDIA, in pričanje ministra za trgovino Lutnicka pred senatom.",
-   "V petek zjutraj je bila delnica pred odprtjem borze okoli 1,5 % nižje. Micron je sicer presegel pričakovanja, a so vlagatelji postali previdnejši glede tega, kako dolgo bo trajalo veliko vlaganje v umetno inteligenco. NVIDIA je še vedno več kot 40 % pod oktobrskim vrhom."
+   "V četrtek je delnica zaprla pri 137,77 $, skoraj 12 % višje. Poganjala so jo poročila, da se Anthropic dogovarja za posojilo okoli 17 milijard $ za nakup čipov NVIDIA, in upanje na bolj sproščena pravila za prodajo čipov na Kitajsko.",
+   "V petek je delnica okoli 1–2 % nižje, čeprav so ameriški borzni indeksi višje. Micron je napovedal nižje prihodke od pričakovanj in opozoril, da bi omejitve pri gradnji podatkovnih centrov lahko zmanjšale povpraševanje po pomnilniku, zato so padale tudi druge delnice čipov."
   ],
   "sources": [
    {
-    "name": "CMEG",
-    "url": "https://www.cmelitegroup.com/trends-and-insights/nvidia-falls-premarket-after-11-8-rally-as-micron-results-weigh-on-chip-stocks/"
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-shares-fall-micron-131553244.html"
    },
    {
-    "name": "Motley Fool",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/"
+    "name": "Tickeron",
+    "url": "https://tickeron.com/blogs/why-is-nvidia-corporation-nvda-stock-down-1-21-today-68456/"
    },
    {
-    "name": "Kalkine",
-    "url": "https://kalkine.ca/news/technology/is-nvidia-nasdaqnvda-able-to-keep-a-4-to-5-premarket-gain-after-touching-a-usd-11825-52-week-low"
+    "name": "FinanceFeeds",
+    "url": "https://financefeeds.com/nvidia-nvda-stock-138-friday-after-12-percent-jump-trump-china-chip-comments-bull-151-bear-123/"
    }
   ]
  },
@@ -213,30 +213,44 @@
     "nvidia"
    ],
    "cat": "Delnice",
-   "h": "NVIDIA pred odprtjem borze okoli 1,5 % nižje",
-   "x": "Po četrtkovem skoku za skoraj 12 % del dobička izginja, ker so rezultati Microna povečali previdnost do podjetij s čipi.",
-   "src": "CMEG",
-   "url": "https://www.cmelitegroup.com/trends-and-insights/nvidia-falls-premarket-after-11-8-rally-as-micron-results-weigh-on-chip-stocks/"
+   "h": "Micronovo opozorilo potegnilo navzdol delnice čipov",
+   "x": "Micron je napovedal nižje prihodke od pričakovanj in omenil omejitve pri gradnji podatkovnih centrov, zato sta NVIDIA in AMD padli, Micron pa okoli 10 %.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-shares-fall-micron-131553244.html"
   },
   {
    "k": [
     "bitcoin"
    ],
-   "cat": "Trg",
-   "h": "Bitcoin v decembru izgubil več kot 20 %",
-   "x": "Od začetka leta je bitcoin izgubil približno polovico vrednosti, danes pa je v 24 urah še okoli 3 % nižje.",
-   "src": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/bitcoin-slumps-over-20-in-december-loses-half-its-value-in-2026/"
+   "cat": "ETF",
+   "h": "Bitcoinovi ETF-ji pet dni zapored z odlivi",
+   "x": "Iz ameriških skladov ETF za bitcoin je v sredo odteklo okoli 282 milijonov $, od 10. decembra pa skupaj okoli 1,06 milijarde $.",
+   "src": "Eurasia Business News",
+   "url": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
   },
   {
    "k": [
-    "pax-gold"
+    "ethereum",
+    "solana",
+    "ripple"
    ],
-   "cat": "Zlato",
-   "h": "Zlato pod 3.700 $ in na poti do druge tedenske izgube",
-   "x": "Dvig obresti na Japonskem in pričakovanja novih dvigov v ZDA zmanjšujejo privlačnost zlata, ki ne prinaša obresti.",
-   "src": "Invezz",
-   "url": "https://invezz.com/news/2026/12/18/gold-price-today-second-weekly-fall-fed-boj-rate-hikes/"
+   "cat": "Trg",
+   "h": "Ether vodi okrevanje kripto trga",
+   "x": "Ether je v tednu okoli 5 % višje, Solana in XRP sta se prav tako okrepila, bitcoin pa ostaja blizu enoletnega dna.",
+   "src": "Eurasia Business News",
+   "url": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
+  },
+  {
+   "k": [
+    "pax-gold",
+    "bitcoin",
+    "nvidia"
+   ],
+   "cat": "Fed",
+   "h": "Zlato drugi teden zapored nižje, trg stavi na januarski dvig obresti",
+   "x": "Zlato je padlo na okoli 3.655 $ za unčo, verjetnost dviga ameriških obresti januarja pa trg ocenjuje na okoli 84 %.",
+   "src": "Eastern Herald",
+   "url": "https://easternherald.com/market/gold-price-today-december-18-2026/"
   },
   {
    "k": [
@@ -252,26 +266,13 @@
   },
   {
    "k": [
-    "bitcoin",
-    "pax-gold",
-    "nvidia"
+    "ripple"
    ],
-   "cat": "Fed",
-   "h": "Trg pričakuje nov dvig ameriških obresti januarja",
-   "x": "Po decembrskem dvigu na 4–4,25 % trg ocenjuje, da je verjetnost še enega dviga januarja več kot 80 %, naslednji pomemben podatek pa bo inflacija PCE 23. decembra.",
-   "src": "FX Leaders",
-   "url": "https://www.fxleaders.com/news/2026/12/18/gold-price-forecast-xau-usd-stuck-below-3720-as-boj-hike-puts-ueda-in-focus/"
-  },
-  {
-   "k": [
-    "ripple",
-    "bitcoin"
-   ],
-   "cat": "Regulacija",
-   "h": "Največje japonske banke pripravljajo stabilni kovanec v jenih",
-   "x": "Tri največje banke nameravajo izdajo prek skupnega skrbniškega sklada začeti do konca marca 2027, če bo regulator to odobril.",
-   "src": "KuCoin",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
+   "cat": "Varnost",
+   "h": "Opozorilo pri Upholdovem donosnem produktu za XRP",
+   "x": "Pri novem produktu za donos na XRP lahko ob nemirih na trgu dvigi za nekaj dni zastanejo, kar je tveganje, ki ga je dobro poznati.",
+   "src": "Gate",
+   "url": "https://www.gate.com/news/detail/gate-crypto-daily-market-report-dec-18-2026-26344586"
   },
   {
    "k": [
@@ -295,6 +296,27 @@
   }
  ],
  "posts": [
+  {
+   "t": "20:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "nvidia",
+    "pax-gold"
+   ],
+   "h": "Petek zvečer: kripto se umiri, NVIDIA in zlato nižje",
+   "o": [
+    "Ether je v 24 urah okoli 1 % višje in v tednu okoli 5 %, Solana v tednu okoli 3,5 %",
+    "Bitcoin je v 24 urah skoraj nespremenjen, celoten kripto trg pa le okoli 0,1 % nižje",
+    "Ameriški borzni indeksi so bili sredi dneva okoli 1 % višje"
+   ],
+   "p": [
+    "NVIDIA je okoli 1,3 % nižje, ker je Micron opozoril na omejitve pri gradnji podatkovnih centrov",
+    "Iz bitcoinovih ETF-jev denar odteka že pet dni zapored",
+    "Zlato je v 24 urah okoli 1 % nižje, trg pa pričakuje januarski dvig ameriških obresti"
+   ],
+   "m": "Kripto trg se je po jutranjem padcu umiril, a indeks strahu in pohlepa ostaja pri 10, torej v skrajnem strahu. Naslednji pomemben podatek bo ameriška inflacija PCE v sredo."
+  },
   {
    "t": "15:00",
    "k": [
