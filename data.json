@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-19T07:50:00+01:00",
- "snapshot": "19. 12. 2026 ob 07:40 · vir: CoinPaprika",
+ "updated": "2026-12-19T14:45:00+01:00",
+ "snapshot": "19. 12. 2026 ob 14:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 43969,
-   "d": 4.7,
-   "w": -0.3
+   "p": 44183,
+   "d": 6.4,
+   "w": -0.9
   },
   {
    "id": "ethereum",
-   "p": 1466.89,
-   "d": 9.5,
-   "w": 8.2
+   "p": 1460.68,
+   "d": 8.3,
+   "w": 6.9
   },
   {
    "id": "solana",
-   "p": 56.3,
-   "d": 8.1,
-   "w": 4.8
+   "p": 56.27,
+   "d": 8.9,
+   "w": 4.3
   },
   {
    "id": "nvidia",
@@ -28,29 +28,29 @@
   },
   {
    "id": "ripple",
-   "p": 0.7423,
-   "d": 4.1,
-   "w": 2.6
+   "p": 0.7433,
+   "d": 5.4,
+   "w": 1.9
   },
   {
    "id": "pepe",
-   "p": 0.000003912,
-   "d": 10.5,
-   "w": 16.7
+   "p": 3.902e-06,
+   "d": 11.3,
+   "w": 16.3
   },
   {
    "id": "pax-gold",
-   "p": 109.4,
-   "d": -0.5,
-   "w": -1.1
+   "p": 109.5,
+   "d": 0.6,
+   "w": -0.9
   }
  ],
  "market": {
-  "cap": 1827828482717,
-  "chg": 4.54,
-  "dom": 51.7,
-  "vol": 78139365769,
-  "note": "Posnetek: 19. 12. 2026 ob 07:35 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1831576663000,
+  "chg": 6.03,
+  "dom": 51.8,
+  "vol": 73880621065,
+  "note": "Posnetek: 19. 12. 2026 ob 14:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   12,
@@ -213,20 +213,51 @@
     "bitcoin"
    ],
    "cat": "Trg",
-   "h": "Bitcoin v dveh dneh več kot 11 % višje",
-   "x": "K odboju sta prispevala boljše razpoloženje na borzah in zapiranje stav na padec, saj je bilo v 24 urah prisilno zaprtih za okoli 416 milijonov $ takih pozicij.",
-   "src": "KuCoin News",
-   "url": "https://www.kucoin.com/news/flash/bitcoin-rallies-over-11-in-two-days-amid-market-recovery-and-short-squeeze"
+   "h": "Kripto trg v enem dnevu pridobil okoli 100 milijard $",
+   "x": "Bitcoin je prvič po več dneh presegel 47.000 $, v 24 urah pa je bilo prisilno zaprtih za okoli 430 milijonov $ stav na padec.",
+   "src": "Coin Alert News",
+   "url": "https://coinalertnews.com/news/2026/12/19/crypto-market-adds-100b"
   },
   {
    "k": [
     "ethereum"
    ],
    "cat": "Kripto",
-   "h": "Ether spet nad 1.500 $",
-   "x": "Ether je v 24 urah pridobil okoli 9 %, skoraj dvakrat več kot bitcoin, uradnega razloga za skok pa viri ne navajajo.",
-   "src": "Trend & Ticker",
-   "url": "https://trendandticker.com/news/technology/2026-12-19/ethereum-eth-rises-6-percent-back-above-1500"
+   "h": "Ether pri okoli 1.570 $, najvišje od začetka decembra",
+   "x": "Ether je v 24 urah pridobil okoli 10 %, odprte pozicije na terminskih pogodbah so zrasle, konkretnega razloga za skok pa nihče ni navedel.",
+   "src": "CryptoTicker",
+   "url": "https://cryptoticker.io/en/ethereum-rally-crypto-news-1574-dollars/"
+  },
+  {
+   "k": [
+    "ripple"
+   ],
+   "cat": "ETF",
+   "h": "XRP okoli 5 % višje, v ETF-je pa ni novega denarja",
+   "x": "Ameriški skladi XRP v četrtek niso imeli neto prilivov, prav tako ne od 3. decembra, čeprav je tečaj danes zrasel.",
+   "src": "CoinGabbar",
+   "url": "https://coingabbar.com/en/xrp-news-today-xrp-price-rally-zero-etf-inflows-xrpl-upgrade"
+  },
+  {
+   "k": [
+    "ripple"
+   ],
+   "cat": "Tehnologija",
+   "h": "Popravek omrežja XRP Ledger ima podporo večine validatorjev",
+   "x": "Nadgradnjo fixCleanup podpira 32 od 35 validatorjev, če podpora zdrži, bi se lahko vklopila okoli 31. decembra.",
+   "src": "CryptoTicker",
+   "url": "https://cryptoticker.io/en/xrp-price-prediction-fixcleanup-validators-new-years-eve/"
+  },
+  {
+   "k": [
+    "bitcoin",
+    "ethereum"
+   ],
+   "cat": "Trg",
+   "h": "Na božič poteče za okoli 13,8 milijarde $ opcij",
+   "x": "Ob izteku velikih količin opcij na bitcoin in ether so nihanja tečajev v dneh pred tem pogosto večja.",
+   "src": "Coin Alert News",
+   "url": "https://coinalertnews.com/news/2026/12/19/crypto-market-adds-100b"
   },
   {
    "k": [
@@ -241,13 +272,14 @@
   },
   {
    "k": [
-    "nvidia"
+    "pepe",
+    "solana"
    ],
-   "cat": "Delnice",
-   "h": "NVIDIA zaprla pri 141 $, odboj se nadaljuje",
-   "x": "Delnica je v petek pridobila 2,5 % in se v dveh dneh od sredinega dna dvignila za skoraj 20 %.",
-   "src": "TokenPost",
-   "url": "https://www.tokenpost.com/news/investing/78643"
+   "cat": "Kripto",
+   "h": "PEPE in Solana med večjimi dobitniki",
+   "x": "PEPE je v 24 urah pridobil okoli 11 %, Solana okoli 8 %, saj je zrasla velika večina večjih kriptovalut.",
+   "src": "The Crypto Basic",
+   "url": "https://thecryptobasic.com/2026/12/19/crypto-price-analysis-btc-eth-pepe-sol-and-sui-dec-19-ethereum-closes-above-1500-as-bitcoin-rebounds-to-46881/"
   },
   {
    "k": [
@@ -260,40 +292,30 @@
    "x": "Vsi glavni indeksi so v petek zaprli višje, trg pa verjetnost januarskega dviga ameriških obresti še vedno ocenjuje na več kot 80 %.",
    "src": "Closing Look",
    "url": "https://closinglook.substack.com/p/friday-december-18-2026"
-  },
-  {
-   "k": [
-    "pepe",
-    "solana"
-   ],
-   "cat": "Kripto",
-   "h": "PEPE in Solana med večjimi dobitniki",
-   "x": "PEPE je v 24 urah pridobil okoli 11 %, Solana okoli 8 %, saj je zrasla velika večina večjih kriptovalut.",
-   "src": "The Crypto Basic",
-   "url": "https://thecryptobasic.com/2026/12/19/crypto-price-analysis-btc-eth-pepe-sol-and-sui-dec-19-ethereum-closes-above-1500-as-bitcoin-rebounds-to-46881/"
-  },
-  {
-   "k": [
-    "ethereum"
-   ],
-   "cat": "Varnost",
-   "h": "Poročila o vdoru v most igre Gala Games",
-   "x": "Analitiki poročajo o odtujenih žetonih GALA in prenosu okoli 2.975 ETH v Tornado Cash, uradne potrditve podjetja pa še ni.",
-   "src": "CoinGabbar",
-   "url": "https://www.coingabbar.com/en/crypto-news-today-bitcoin-ethereum-rebound-etf-flows-and-risks"
-  },
-  {
-   "k": [
-    "bitcoin"
-   ],
-   "cat": "Regulacija",
-   "h": "Nove sankcije EU zadele tudi kripto ponudnike",
-   "x": "Zaradi 22. paketa sankcij je Binance ustavil prenose na KuCoin Global in nekatere druge subjekte, KuCoin pa odločitev izpodbija.",
-   "src": "CoinGabbar",
-   "url": "https://www.coingabbar.com/en/crypto-news-today-bitcoin-ethereum-rebound-etf-flows-and-risks"
   }
  ],
  "posts": [
+  {
+   "t": "15:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "ripple",
+    "pepe"
+   ],
+   "h": "Sobota popoldne: odboj se nadaljuje, bitcoin nad 47.000 $",
+   "o": [
+    "Celoten kripto trg je v 24 urah pridobil okoli 6 %, bitcoin okoli 6 %, ether okoli 8 % in PEPE okoli 11 %",
+    "Ether je dosegel najvišjo raven od začetka decembra, XRP pa ima pred seboj nadgradnjo omrežja z veliko podporo",
+    "Delež bitcoina na trgu ostaja okoli 52 %, kar kaže, da rast ni omejena le na manjše kovance"
+   ],
+   "p": [
+    "Indeks strahu in pohlepa je še vedno pri 12, torej v skrajnem strahu",
+    "Velik del rasti izvira iz prisilnega zapiranja stav na padec, v ETF-je za XRP pa denar ne priteka",
+    "Na božič poteče za okoli 13,8 milijarde $ opcij, kar lahko poveča nihanja"
+   ],
+   "m": "Odboj je močan, a razpoloženje ostaja previdno, zato so hitri premiki v obe smeri še vedno mogoči. Zlato se je v zadnjih 24 urah komaj premaknilo."
+  },
   {
    "t": "08:00",
    "k": [
