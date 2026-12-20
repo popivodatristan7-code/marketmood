@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-20T07:45:00+01:00",
- "snapshot": "20. 12. 2026 ob 07:40 · vir: CoinPaprika",
+ "updated": "2026-12-20T14:45:00+01:00",
+ "snapshot": "20. 12. 2026 ob 14:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 43684,
-   "d": -1.2,
-   "w": -2.9
+   "p": 44288,
+   "d": -0.1,
+   "w": -0.2
   },
   {
    "id": "ethereum",
-   "p": 1453.8,
-   "d": -1.2,
-   "w": 5.1
+   "p": 1471.47,
+   "d": 0.5,
+   "w": 7.2
   },
   {
    "id": "solana",
-   "p": 55.76,
-   "d": -1.1,
-   "w": 3.3
+   "p": 57.38,
+   "d": 1.6,
+   "w": 7.6
   },
   {
    "id": "nvidia",
@@ -28,29 +28,29 @@
   },
   {
    "id": "ripple",
-   "p": 0.7338,
-   "d": -1.4,
-   "w": -0.1
+   "p": 0.7481,
+   "d": 0,
+   "w": 2.8
   },
   {
    "id": "pepe",
-   "p": 0.000003844,
-   "d": -2.2,
-   "w": 12.9
+   "p": 0.000003882,
+   "d": -0.9,
+   "w": 15.3
   },
   {
    "id": "pax-gold",
-   "p": 109.39,
+   "p": 109.45,
    "d": -0.1,
    "w": -0.9
   }
  ],
  "market": {
-  "cap": 1816898411645,
-  "chg": -0.72,
-  "dom": 51.66,
-  "vol": 42260634377,
-  "note": "Posnetek: 20. 12. 2026 ob 07:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1835499690421,
+  "chg": 0.18,
+  "dom": 51.77,
+  "vol": 39438085216,
+  "note": "Posnetek: 20. 12. 2026 ob 14:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   12,
@@ -210,23 +210,35 @@
  "news": [
   {
    "k": [
-    "bitcoin"
+    "bitcoin",
+    "ethereum",
+    "ripple"
    ],
-   "cat": "Trg",
-   "h": "Bitcoin se v nedeljo zjutraj drži nad 46.000 $",
-   "x": "Po močnem odboju ob koncu tedna je bitcoin v nedeljo zgodaj zjutraj izgubil okoli 1,4 %, še vedno pa je več kot 60 % pod rekordom iz oktobra 2025.",
-   "src": "Investing.com",
-   "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-above-46k-as-etf-outflows-and-bearish-2027-forecasts-weigh-5096846"
+   "cat": "Varnost",
+   "h": "Nedeljski padec ob strahu pred umetno inteligenco",
+   "x": "Bitcoin, ether in XRP so dopoldne izgubili okoli 1,5 %, del vlagateljev je skrbel petkov matematični članek OpenAI, ki pa ne kaže, kako bi lahko kdo razbil bitcoinove ključe.",
+   "src": "crypto.news",
+   "url": "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/"
   },
   {
    "k": [
     "bitcoin"
    ],
    "cat": "ETF",
-   "h": "Iz bitcoinovih ETF-jev letos odteklo okoli 7,5 milijarde $",
-   "x": "Ameriški bitcoinovi skladi so letos skupaj izgubili okoli 7,55 milijarde $, v njih pa je še okoli 52,9 milijarde $ premoženja.",
-   "src": "Investing.com",
-   "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-above-46k-as-etf-outflows-and-bearish-2027-forecasts-weigh-5096846"
+   "h": "Iz bitcoinovih ETF-jev v tednu odteklo 902 milijona $",
+   "x": "Ameriški bitcoinovi skladi so v tednu do 18. decembra izgubili okoli 902 milijona $, odtoki so bili v štirih od petih dni.",
+   "src": "Altcoin Buzz",
+   "url": "https://www.altcoinbuzz.io/why-is-crypto-down-today-bitcoin-etf-outflows"
+  },
+  {
+   "k": [
+    "ethereum"
+   ],
+   "cat": "Tehnologija",
+   "h": "Ethereum pripravlja zaščito denarnic pred kvantnimi računalniki",
+   "x": "Razvijalci so v nadgradnjo Hegotá uvrstili dva predloga, s katerima bi denarnice lahko zamenjale stare ključe, ne da bi premikale sredstva.",
+   "src": "crypto.news",
+   "url": "https://crypto.news/ethereum-quantum-resistant-wallet-upgrades-2027/"
   },
   {
    "k": [
@@ -241,13 +253,13 @@
   },
   {
    "k": [
-    "bitcoin"
+    "nvidia"
    ],
-   "cat": "Varnost",
-   "h": "Dva predloga za zaščito bitcoina pred kvantnimi računalniki",
-   "x": "Predloga Hashcover in Waystone tekmujeta za to, kako bi bitcoin zaščitili pred prihodnjimi kvantnimi računalniki, a nobeden še ni vklopljen.",
-   "src": "Investing.com",
-   "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-above-46k-as-etf-outflows-and-bearish-2027-forecasts-weigh-5096846"
+   "cat": "Regulacija",
+   "h": "SEC odpravila dve pravili o trgovanju z delnicami",
+   "x": "Ameriška borzna komisija je razveljavila pravili 611 in 610(e) iz ureditve Regulation NMS, ki določata, kako se naročila za delnice usmerjajo med borzami.",
+   "src": "MarketAlleys",
+   "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-20"
   },
   {
    "k": [
@@ -270,20 +282,30 @@
    "x": "V sredo bodo objavljeni podatki o inflaciji PCE, ameriška borza pa bo v četrtek zaprla predčasno in bo na božič zaprta.",
    "src": "Open Outcry Trade",
    "url": "https://openoutcrytrade.substack.com/p/weekly-market-wrap-up-and-look-ahead-034"
-  },
-  {
-   "k": [
-    "bitcoin",
-    "ethereum"
-   ],
-   "cat": "Trg",
-   "h": "Kripto premoženje Trumpove družine letos manjše za skoraj 4 milijarde $",
-   "x": "Po analizi, ki jo povzema Bitcoin.com, je vrednost kripto naložb družine ameriškega predsednika letos močno padla.",
-   "src": "Bitcoin.com News",
-   "url": "https://news.bitcoin.com/featured/ethereums-cryptography-warning-bitcoins-upgrade-debate-and-more-weekly-recap"
   }
  ],
  "posts": [
+  {
+   "t": "15:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "solana",
+    "pepe"
+   ],
+   "h": "Nedelja popoldne: jutranji padec se je umiril, ether in Solana v plusu",
+   "o": [
+    "Ether je v 7 dneh okoli 7 % višje, Solana okoli 8 %, PEPE okoli 15 %",
+    "Bitcoin je jutranjo izgubo skoraj izbrisal, celoten kripto trg je v 24 urah okoli 0,2 % višje",
+    "Razvijalci Ethereuma so naredili korak k zaščiti denarnic pred kvantnimi računalniki"
+   ],
+   "p": [
+    "Iz bitcoinovih ETF-jev je v zadnjem tednu odteklo okoli 902 milijona $",
+    "Indeks strahu in pohlepa je pri 13, kar je še vedno skrajni strah",
+    "Dopoldne so trg prestrašile skrbi glede umetne inteligence in varnosti kriptografije"
+   ],
+   "m": "Po nemirnem dopoldnevu se cene popoldne gibljejo blizu včerajšnjih ravni. Nedeljsko trgovanje je običajno tanko, zato so lahko premiki večji kot med tednom."
+  },
   {
    "t": "08:00",
    "k": [
