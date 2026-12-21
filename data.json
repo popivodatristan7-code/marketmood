@@ -1,56 +1,56 @@
 {
- "updated": "2026-12-21T14:45:00+01:00",
- "snapshot": "21. 12. 2026 ob 14:40 · vir: CoinPaprika",
+ "updated": "2026-12-21T19:45:00+01:00",
+ "snapshot": "21. 12. 2026 ob 19:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 41997,
-   "d": -3.1,
-   "w": -3.9
+   "p": 41897,
+   "d": -4.6,
+   "w": -3.6
   },
   {
    "id": "ethereum",
-   "p": 1384.01,
-   "d": -3.4,
-   "w": 2.1
+   "p": 1382.62,
+   "d": -4.9,
+   "w": 2.7
   },
   {
    "id": "solana",
-   "p": 53.78,
-   "d": -4.5,
-   "w": 0.2
+   "p": 53.6,
+   "d": -5.2,
+   "w": 1.0
   },
   {
    "id": "nvidia",
-   "p": 141.22,
-   "d": 2.5,
-   "w": 10.7
+   "p": 142.54,
+   "d": 0.9,
+   "w": 15.3
   },
   {
    "id": "ripple",
-   "p": 0.7032,
-   "d": -4,
-   "w": -2.5
+   "p": 0.7024,
+   "d": -5.0,
+   "w": -1.6
   },
   {
    "id": "pepe",
-   "p": 3.626e-06,
-   "d": -4.4,
-   "w": 8.4
+   "p": 3.612e-06,
+   "d": -5.4,
+   "w": 8.3
   },
   {
    "id": "pax-gold",
-   "p": 108.46,
-   "d": -0.9,
-   "w": -1.2
+   "p": 108.18,
+   "d": -1.1,
+   "w": -0.9
   }
  ],
  "market": {
-  "cap": 1765028779833,
-  "chg": -3.79,
-  "dom": 51.29,
-  "vol": 52338883174,
-  "note": "Posnetek: 21. 12. 2026 ob 14:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1759292493170,
+  "chg": -3.22,
+  "dom": 51.26,
+  "vol": 56392748338,
+  "note": "Posnetek: 21. 12. 2026 ob 19:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   11,
@@ -90,13 +90,9 @@
   "text": "Analitiki pričakujejo, da se bo letna inflacija PCE za november znižala s 3,8 na 3,7 %, kar bo pomembno za pričakovanja glede januarskega dviga obresti."
  },
  "nvidia": {
-  "title": "Ponedeljek: NVIDIA pred odprtjem borze okoli 2,6 % višje",
-  "note": "Zaključni tečaj s petka, 18. 12. 2026; v predtrgovanju v ponedeljek zjutraj okoli 144,93 $ (vir: Yahoo Finance). Ameriška borza se danes odpre ob 15:30 po našem času. Premakni miško ali prst po grafu.",
+  "title": "Ponedeljek: NVIDIA med trgovanjem rahlo višje, okoli 142 $",
+  "note": "Cena med trgovanjem v ponedeljek, 21. 12. 2026, ob 17:09 po našem času (vir: Motley Fool); borza se zapre ob 22:00. Premakni miško ali prst po grafu.",
   "history": [
-   [
-    "18. 11.",
-    150.96
-   ],
    [
     "19. 11.",
     145.98
@@ -180,29 +176,33 @@
    [
     "18. 12.",
     141.22
+   ],
+   [
+    "21. 12.",
+    142.54
    ]
   ],
   "range": [
    118.25,
    243.37
   ],
-  "cap": "okoli 3,39 bilijona $ ob petkovem zaprtju (vir: Motley Fool)",
+  "cap": "okoli 3,39 bilijona $ med ponedeljkovim trgovanjem (vir: Motley Fool)",
   "why": [
-   "V petek je delnica zaprla pri 141,22 $, v ponedeljkovem predtrgovanju pa je bila okoli 2,6 % višje. Od dna pred šestimi dnevi je pridobila okoli 25 %, tržna vrednost pa se je povečala za približno 700 milijard $, a je delnica še vedno daleč pod oktobrskim vrhom.",
-   "Pozornost je pritegnil analitik Bernsteina, ki je predstavil zamisel, da bi NVIDIA svoje sisteme oddajala v najem namesto prodajala, kar bi po njegovem izračunu prineslo več vrednosti. Drugi opozarjajo, da bo zaupanje vlagateljev po zapletih okoli vodstva in preiskavah potrebovalo čas."
+   "Delnica je v ponedeljek po petkovem zaprtju pri 141,22 $ trgovala med 140,68 in 145,93 $, okoli poldneva po newyorškem času pa je bila slab odstotek višje. Od sredinega dna pod 120 $ je pridobila okoli 19 %, a je še vedno približno 40 % pod oktobrskim vrhom.",
+   "Vlagatelji spremljajo napovedi o rasti naložb velikih tehnoloških podjetij v umetno inteligenco in nov procesor Vera. Hkrati je ameriški senat podprl strožja pravila za izvoz čipov, ki zdaj potujejo v predstavniški dom, kar ostaja tveganje za prodajo v tujini."
   ],
   "sources": [
    {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/article/nvidia-stock-just-added-700-billion-in-six-days-and-the-bulls-have-a-new-argument-104554916.html"
-   },
-   {
     "name": "Motley Fool",
-    "url": "https://www.fool.com/investing/2026/12/21/theres-more-to-nvidia-than-just-its-numbers-and-thats-the-real-problem/"
+    "url": "https://www.fool.com/investing/2026/12/21/should-you-wait-until-nvidia-dips-below-120-again-or-buy-now/"
    },
    {
-    "name": "StockAnalysis",
-    "url": "https://stockanalysis.com/stocks/nvda/history/"
+    "name": "Motley Fool (trg opoldne)",
+    "url": "https://fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet"
+   },
+   {
+    "name": "JKN",
+    "url": "https://news.jkn.co.kr/editions/english/post/1184105"
    }
   ]
  },
@@ -212,31 +212,52 @@
    "k": [
     "bitcoin"
    ],
-   "cat": "ETF",
-   "h": "Iz bitcoinovih ETF-jev prejšnji teden odteklo okoli 900 milijonov $",
-   "x": "Ameriški bitcoinovi ETF-ji so od 14. do 18. decembra izgubili neto okoli 902 milijona $, decembra skupaj že okoli 1,7 milijarde $.",
-   "src": "FinanceFeeds",
-   "url": "https://financefeeds.com/bitcoin-price-45900-monday-worst-year-since-2022-etf-outflows-902-million-bull-51000-bear-42500/"
+   "cat": "Trg",
+   "h": "Bitcoin zdrsnil okoli 45.000 $, Strategy kupuje več",
+   "x": "Bitcoin je po vikendnem vrhu pri okoli 47.400 $ padel za približno 3 %, podjetje Strategy pa je prejšnji teden kupilo 1.500 BTC, trikrat več kot teden prej.",
+   "src": "Invezz",
+   "url": "https://invezz.com/news/2026/12/21/bitcoin-price-today-slips-from-weekend-high-strategy-triples-weekly-buy/"
+  },
+  {
+   "k": [
+    "bitcoin",
+    "ethereum"
+   ],
+   "cat": "Trg",
+   "h": "Kripto trg čez dan nižje, likvidiranih za 263 milijonov $ pozicij",
+   "x": "Skupna vrednost kripto trga je padla na okoli 1,73 bilijona $, večino prisilno zaprtih pozicij pa so imeli vlagatelji, ki so stavili na rast.",
+   "src": "The Crypto Times",
+   "url": "https://www.cryptotimes.io/2026/12/21/crypto-market-falls-5-3-to-1-732t-as-bitcoin-drops-2-and-ether-sheds-3/"
+  },
+  {
+   "k": [
+    "nvidia"
+   ],
+   "cat": "Regulacija",
+   "h": "Senat podprl strožji nadzor izvoza čipov",
+   "x": "Predlog zakona o strožjih pravilih za izvoz čipov je prestal glasovanje v senatu in gre zdaj v predstavniški dom, delnica NVIDIE pa je med trgovanjem rahlo višje.",
+   "src": "Motley Fool",
+   "url": "https://fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet"
+  },
+  {
+   "k": [
+    "pax-gold"
+   ],
+   "cat": "Zlato",
+   "h": "Zlato okoli 1 % nižje, donosnost obveznic nad 5 %",
+   "x": "Unča zlata se je opoldne po newyorškem času pocenila na okoli 3.619 $, donosnost 10-letnih ameriških obveznic pa je zrasla na 5,02 %.",
+   "src": "Motley Fool",
+   "url": "https://fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet"
   },
   {
    "k": [
     "bitcoin"
    ],
    "cat": "Trg",
-   "h": "Na božič poteče za več kot 12 milijard $ bitcoinovih opcij",
-   "x": "Na borzi Deribit 25. decembra poteče skoraj 43 % vseh odprtih bitcoinovih opcij, bitcoin pa je v ponedeljek zjutraj okoli 1,5 % nižje pri približno 46.400 $.",
-   "src": "crypto.news",
-   "url": "https://crypto.news/3-major-events-that-could-move-bitcoin-price-this-christmas-week/"
-  },
-  {
-   "k": [
-    "nvidia"
-   ],
-   "cat": "Delnice",
-   "h": "Analitik predlaga, da bi NVIDIA čipe oddajala v najem",
-   "x": "Bernstein ocenjuje, da bi najem računske zmogljivosti prinesel več vrednosti kot prodaja strojne opreme, delnica pa je pred odprtjem borze višje.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/article/nvidia-stock-just-added-700-billion-in-six-days-and-the-bulls-have-a-new-argument-104554916.html"
+   "h": "Bitcoin letos okoli 50 % nižje",
+   "x": "Med 17 največjimi kriptovalutami (brez stabilnih kovancev) sta letos v plusu le Hyperliquid in Zcash, bitcoin pa je izgubil približno polovico vrednosti.",
+   "src": "AktienCheck",
+   "url": "https://aktiencheck.de/en/artikel/bitcoin-kurs-jahresbilanz-2026-hyperliquid-zcash-21-12-2026"
   },
   {
    "k": [
@@ -253,25 +274,13 @@
   },
   {
    "k": [
-    "bitcoin",
-    "nvidia",
-    "pax-gold"
+    "bitcoin"
    ],
-   "cat": "Fed",
-   "h": "Trgi računajo na januarski dvig ameriških obresti",
-   "x": "Vlagatelji pripisujejo okoli 83-odstotno verjetnost, da bo Fed 27. januarja obresti znova dvignil, donosnost 10-letnih obveznic pa je blizu 5 %.",
-   "src": "Reuters (Regional Media News)",
-   "url": "https://www.regionalmedianews.com/news/national/business/shares-climb-in-asia-traders-wary-on-nvidia-inflation/"
-  },
-  {
-   "k": [
-    "pax-gold"
-   ],
-   "cat": "Zlato",
-   "h": "Zlato miruje, dolar osmi teden zapored močnejši",
-   "x": "Unča zlata je v ponedeljek zjutraj nespremenjena pri okoli 3.656 $, dolarski indeks pa je zrasel osem tednov zapored, kar je najdaljši niz od leta 2023.",
-   "src": "Reuters (Regional Media News)",
-   "url": "https://www.regionalmedianews.com/news/national/business/shares-climb-in-asia-traders-wary-on-nvidia-inflation/"
+   "cat": "Trg",
+   "h": "Na božič poteče za več kot 12 milijard $ bitcoinovih opcij",
+   "x": "Na borzi Deribit 25. decembra poteče skoraj 43 % vseh odprtih bitcoinovih opcij, bitcoin pa je v ponedeljek zjutraj okoli 1,5 % nižje pri približno 46.400 $.",
+   "src": "crypto.news",
+   "url": "https://crypto.news/3-major-events-that-could-move-bitcoin-price-this-christmas-week/"
   },
   {
    "k": [
@@ -283,22 +292,32 @@
    "x": "Skladi za Solano so v tednu do 18. decembra pridobili okoli 0,46 milijona $, iz XRP-jevih pa je odteklo okoli 5 milijonov $, decembra že več kot v katerem koli mesecu doslej.",
    "src": "TokenPost",
    "url": "https://www.tokenpost.com/news/investing/79328"
-  },
+  }
+ ],
+ "posts": [
   {
+   "t": "20:00",
    "k": [
     "bitcoin",
     "ethereum",
     "solana",
-    "ripple"
+    "ripple",
+    "nvidia",
+    "pax-gold"
    ],
-   "cat": "Varnost",
-   "h": "Izgube zaradi kripto vdorov letos več kot potrojene",
-   "x": "Po podatkih DefiLlama so napadalci letos ukradli okoli 8,9 milijarde $, od tega večino pri oktobrskem vdoru v Binance.",
-   "src": "The Crypto Basic",
-   "url": "https://thecryptobasic.com/2026/12/21/xrp-fell-about-58-as-crypto-hack-losses-more-than-tripled-in-2026/"
-  }
- ],
- "posts": [
+   "h": "Zvečer: kripto trg v 24 urah okoli 3 % nižje, NVIDIA in delnice rahlo višje",
+   "o": [
+    "Indeks strahu in pohlepa ostaja pri 14, kar je najvišje v zadnjih treh tednih",
+    "Podjetje Strategy je prejšnji teden kupilo trikrat več bitcoinov kot teden prej",
+    "NVIDIA je od sredinega dna pridobila okoli 19 %, ameriški borzni indeksi pa so danes v plusu"
+   ],
+   "p": [
+    "Bitcoin je pod 42.000 €, Solana, XRP in PEPE so v 24 urah izgubili več kot 5 %",
+    "Večina danes likvidiranih pozicij je stavila na rast, bitcoin pa je letos izgubil okoli polovico vrednosti",
+    "Donosnost ameriških obveznic je nad 5 %, zlato je danes okoli 1 % nižje"
+   ],
+   "m": "Kripto trg in delnice se danes gibljejo v različnih smereh, razpoloženje pa ostaja v skrajnem strahu. Do sredinega podatka o inflaciji PCE in božičnega izteka opcij so lahko nihanja večja kot običajno."
+  },
   {
    "t": "15:00",
    "k": [
