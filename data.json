@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-21T07:50:00+01:00",
- "snapshot": "21. 12. 2026 ob 07:40 · vir: CoinPaprika",
+ "updated": "2026-12-21T14:45:00+01:00",
+ "snapshot": "21. 12. 2026 ob 14:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 43058,
-   "d": -1.1,
-   "w": -2.5
+   "p": 41997,
+   "d": -3.1,
+   "w": -3.9
   },
   {
    "id": "ethereum",
-   "p": 1426.95,
-   "d": -1.4,
-   "w": 3.3
+   "p": 1384.01,
+   "d": -3.4,
+   "w": 2.1
   },
   {
    "id": "solana",
-   "p": 55.63,
-   "d": -0.5,
-   "w": 3.2
+   "p": 53.78,
+   "d": -4.5,
+   "w": 0.2
   },
   {
    "id": "nvidia",
@@ -28,29 +28,29 @@
   },
   {
    "id": "ripple",
-   "p": 0.723,
-   "d": -1.3,
-   "w": -1
+   "p": 0.7032,
+   "d": -4,
+   "w": -2.5
   },
   {
    "id": "pepe",
-   "p": 0.000003759,
-   "d": -2.5,
-   "w": 11
+   "p": 3.626e-06,
+   "d": -4.4,
+   "w": 8.4
   },
   {
    "id": "pax-gold",
-   "p": 109.34,
-   "d": 0,
-   "w": -0.8
+   "p": 108.46,
+   "d": -0.9,
+   "w": -1.2
   }
  ],
  "market": {
-  "cap": 1795972119332,
-  "chg": -1.05,
-  "dom": 51.55,
-  "vol": 46991945310,
-  "note": "Posnetek: 21. 12. 2026 ob 07:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1765028779833,
+  "chg": -3.79,
+  "dom": 51.29,
+  "vol": 52338883174,
+  "note": "Posnetek: 21. 12. 2026 ob 14:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   11,
@@ -90,8 +90,8 @@
   "text": "Analitiki pričakujejo, da se bo letna inflacija PCE za november znižala s 3,8 na 3,7 %, kar bo pomembno za pričakovanja glede januarskega dviga obresti."
  },
  "nvidia": {
-  "title": "Petek: NVIDIA zaprla 2,5 % višje, teden končala okoli 11 % v plusu",
-  "note": "Zaključni tečaj s petka, 18. 12. 2026 (vir: TokenPost). Ameriška borza se danes odpre ob 15:30 po našem času. Premakni miško ali prst po grafu.",
+  "title": "Ponedeljek: NVIDIA pred odprtjem borze okoli 2,6 % višje",
+  "note": "Zaključni tečaj s petka, 18. 12. 2026; v predtrgovanju v ponedeljek zjutraj okoli 144,93 $ (vir: Yahoo Finance). Ameriška borza se danes odpre ob 15:30 po našem času. Premakni miško ali prst po grafu.",
   "history": [
    [
     "18. 11.",
@@ -186,23 +186,23 @@
    118.25,
    243.37
   ],
-  "cap": "okoli 3,4 bilijona $ ob petkovem zaprtju (vir: Robinhood)",
+  "cap": "okoli 3,39 bilijona $ ob petkovem zaprtju (vir: Motley Fool)",
   "why": [
-   "V petek je delnica zaprla pri 141,22 $, kar je 2,5 % več kot v četrtek. V dveh dneh se je od sredinega 52-tedenskega dna pri 118,25 $ dvignila za skoraj 20 %, a je še vedno okoli 42 % pod oktobrskim vrhom.",
-   "Rasla je skupaj s širokim trgom: indeks S&P 500 je pridobil okoli 1,5 %, Nasdaq skoraj 2 %, kar so bili najboljši trije dnevi od aprila 2025. Micron je po razočarljivi napovedi padel za okoli 6 %, vendar to NVIDIE ni zaustavilo."
+   "V petek je delnica zaprla pri 141,22 $, v ponedeljkovem predtrgovanju pa je bila okoli 2,6 % višje. Od dna pred šestimi dnevi je pridobila okoli 25 %, tržna vrednost pa se je povečala za približno 700 milijard $, a je delnica še vedno daleč pod oktobrskim vrhom.",
+   "Pozornost je pritegnil analitik Bernsteina, ki je predstavil zamisel, da bi NVIDIA svoje sisteme oddajala v najem namesto prodajala, kar bi po njegovem izračunu prineslo več vrednosti. Drugi opozarjajo, da bo zaupanje vlagateljev po zapletih okoli vodstva in preiskavah potrebovalo čas."
   ],
   "sources": [
    {
-    "name": "TokenPost",
-    "url": "https://www.tokenpost.com/news/investing/78643"
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/article/nvidia-stock-just-added-700-billion-in-six-days-and-the-bulls-have-a-new-argument-104554916.html"
    },
    {
-    "name": "Closing Look",
-    "url": "https://closinglook.substack.com/p/friday-december-18-2026"
+    "name": "Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/21/theres-more-to-nvidia-than-just-its-numbers-and-thats-the-real-problem/"
    },
    {
-    "name": "Robinhood",
-    "url": "https://robinhood.com/us/en/stocks/NVDA/"
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/stocks/nvda/history/"
    }
   ]
  },
@@ -212,11 +212,31 @@
    "k": [
     "bitcoin"
    ],
+   "cat": "ETF",
+   "h": "Iz bitcoinovih ETF-jev prejšnji teden odteklo okoli 900 milijonov $",
+   "x": "Ameriški bitcoinovi ETF-ji so od 14. do 18. decembra izgubili neto okoli 902 milijona $, decembra skupaj že okoli 1,7 milijarde $.",
+   "src": "FinanceFeeds",
+   "url": "https://financefeeds.com/bitcoin-price-45900-monday-worst-year-since-2022-etf-outflows-902-million-bull-51000-bear-42500/"
+  },
+  {
+   "k": [
+    "bitcoin"
+   ],
    "cat": "Trg",
    "h": "Na božič poteče za več kot 12 milijard $ bitcoinovih opcij",
    "x": "Na borzi Deribit 25. decembra poteče skoraj 43 % vseh odprtih bitcoinovih opcij, bitcoin pa je v ponedeljek zjutraj okoli 1,5 % nižje pri približno 46.400 $.",
    "src": "crypto.news",
    "url": "https://crypto.news/3-major-events-that-could-move-bitcoin-price-this-christmas-week/"
+  },
+  {
+   "k": [
+    "nvidia"
+   ],
+   "cat": "Delnice",
+   "h": "Analitik predlaga, da bi NVIDIA čipe oddajala v najem",
+   "x": "Bernstein ocenjuje, da bi najem računske zmogljivosti prinesel več vrednosti kot prodaja strojne opreme, delnica pa je pred odprtjem borze višje.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-stock-just-added-700-billion-in-six-days-and-the-bulls-have-a-new-argument-104554916.html"
   },
   {
    "k": [
@@ -255,28 +275,52 @@
   },
   {
    "k": [
-    "bitcoin",
-    "ethereum",
-    "pax-gold"
+    "solana",
+    "ripple"
    ],
-   "cat": "Makro",
-   "h": "Japonska centralna banka dvignila obresti",
-   "x": "Banka Japonske je obrestno mero dvignila za 0,25 odstotne točke na najvišjo raven v 31 letih, kar spremljajo tudi kripto trgi.",
-   "src": "KuCoin",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-21-2026"
+   "cat": "ETF",
+   "h": "Solanini skladi z manjšim prilivom, XRP-jevi z rekordnimi odlivi",
+   "x": "Skladi za Solano so v tednu do 18. decembra pridobili okoli 0,46 milijona $, iz XRP-jevih pa je odteklo okoli 5 milijonov $, decembra že več kot v katerem koli mesecu doslej.",
+   "src": "TokenPost",
+   "url": "https://www.tokenpost.com/news/investing/79328"
   },
   {
    "k": [
-    "nvidia"
+    "bitcoin",
+    "ethereum",
+    "solana",
+    "ripple"
    ],
-   "cat": "Delnice",
-   "h": "Korejski mali vlagatelji še naprej kupujejo NVIDIO",
-   "x": "Korejci so v petih dneh do 16. decembra neto kupili za okoli 201 milijon $ delnic NVIDIE, ta pa je nato v treh dneh pridobila 18,5 %.",
-   "src": "Aju Press",
-   "url": "https://www.ajupress.com/view/20261221141744247"
+   "cat": "Varnost",
+   "h": "Izgube zaradi kripto vdorov letos več kot potrojene",
+   "x": "Po podatkih DefiLlama so napadalci letos ukradli okoli 8,9 milijarde $, od tega večino pri oktobrskem vdoru v Binance.",
+   "src": "The Crypto Basic",
+   "url": "https://thecryptobasic.com/2026/12/21/xrp-fell-about-58-as-crypto-hack-losses-more-than-tripled-in-2026/"
   }
  ],
  "posts": [
+  {
+   "t": "15:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "solana",
+    "ripple",
+    "nvidia"
+   ],
+   "h": "Popoldne: kripto trg čez dan izgubil okoli 4 %, NVIDIA pred odprtjem višje",
+   "o": [
+    "Indeks strahu in pohlepa ostaja pri 14, kar je najvišje v zadnjih treh tednih",
+    "Ether in PEPE sta v 7 dneh še vedno v plusu, v Solanine sklade pa so prejšnji teden pritekla sveža sredstva",
+    "NVIDIA je v predtrgovanju okoli 2,6 % višje, kar kaže, da delniški vlagatelji niso v umiku"
+   ],
+   "p": [
+    "Celoten kripto trg je v 24 urah okoli 3,8 % nižje, bitcoin pod 42.000 € in v 7 dneh okoli 3,9 % nižje",
+    "Iz bitcoinovih ETF-jev je prejšnji teden odteklo okoli 900 milijonov $, iz XRP-jevih skladov decembra rekordno veliko",
+    "Letošnje izgube zaradi vdorov so več kot trikrat večje kot lani, kar načenja zaupanje"
+   ],
+   "m": "Razpoloženje ostaja v skrajnem strahu, kripto in delnice pa se danes gibljejo v različnih smereh. Do sredinega podatka o inflaciji PCE in božičnega izteka opcij so lahko nihanja večja kot običajno."
+  },
   {
    "t": "08:00",
    "k": [
