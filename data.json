@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-22T07:45:00+01:00",
- "snapshot": "22. 12. 2026 ob 07:40 · vir: CoinPaprika",
+ "updated": "2026-12-22T14:45:00+01:00",
+ "snapshot": "22. 12. 2026 ob 14:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 41899,
-   "d": -2.6,
-   "w": 1.9
+   "p": 42225,
+   "d": 0.7,
+   "w": 1.1
   },
   {
    "id": "ethereum",
-   "p": 1362.96,
-   "d": -4.2,
-   "w": 7.2
+   "p": 1372.19,
+   "d": -0.7,
+   "w": 6.6
   },
   {
    "id": "solana",
-   "p": 53.13,
-   "d": -3.8,
-   "w": 3.6
+   "p": 53.47,
+   "d": -0.6,
+   "w": 3.2
   },
   {
    "id": "nvidia",
@@ -28,29 +28,29 @@
   },
   {
    "id": "ripple",
-   "p": 0.6917,
-   "d": -4,
-   "w": 1.1
+   "p": 0.6915,
+   "d": -1.1,
+   "w": -0.6
   },
   {
    "id": "pepe",
-   "p": 0.000003622,
-   "d": -3.4,
-   "w": 14.3
+   "p": 0.000003611,
+   "d": -0.3,
+   "w": 9.9
   },
   {
    "id": "pax-gold",
-   "p": 107.66,
-   "d": -1.2,
-   "w": -2.1
+   "p": 107.1,
+   "d": -1.1,
+   "w": -2.3
   }
  ],
  "market": {
-  "cap": 1753352223616,
-  "chg": -2.15,
-  "dom": 51.48,
-  "vol": 59656705544,
-  "note": "Posnetek: 22. 12. 2026 ob 07:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1764789551175,
+  "chg": -0.12,
+  "dom": 51.51,
+  "vol": 60497956401,
+  "note": "Posnetek: 22. 12. 2026 ob 14:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   11,
@@ -90,8 +90,8 @@
   "text": "Podatek bo pokazal, ali se krepijo pričakovanja o januarskem dvigu obresti, ki mu trgi zdaj pripisujejo okoli 85-odstotno verjetnost."
  },
  "nvidia": {
-  "title": "Ponedeljek: NVIDIA četrti dan zapored višje, zaprla pri 141,44 $",
-  "note": "Zaključni tečaj v ponedeljek, 21. 12. 2026 (vir: Public.com); borza se danes odpre ob 15:30 po našem času. Premakni miško ali prst po grafu.",
+  "title": "Pred odprtjem borze: NVIDIA okoli 5 % nižje zaradi novih omejitev izvoza čipov",
+  "note": "Zadnji zaključni tečaj je s ponedeljka, 21. 12. 2026 (vir: Public.com). Pred odprtjem borze je bila delnica v torek okoli 4,7 % nižje (vir: StockAnalysis); borza se odpre ob 15:30 po našem času. Premakni miško ali prst po grafu.",
   "history": [
    [
     "19. 11.",
@@ -188,21 +188,21 @@
   ],
   "cap": "okoli 3,4 bilijona $ ob ponedeljkovem zaprtju (izračun iz 24,06 milijarde delnic, vir: StockAnalysis)",
   "why": [
-   "Delnica je v ponedeljek pridobila okoli 0,2 % in zaprla pri 141,44 $, kar je že četrti zaporedni dan rasti. Ameriški borzni indeksi so bili prav tako četrti dan zapored v plusu, NVIDIA pa je od sredinega dna pri 123 $ pridobila okoli 15 %.",
-   "Podjetje je v zadnjem četrtletju skoraj podvojilo prihodke na 115,8 milijarde $, a je delnica letos še vedno približno 24 % nižje. Vlagatelje skrbijo preiskave o tem, ali so bile nekatere prodaje čipov v tujino pravilno prijavljene, in strožja pravila za izvoz čipov."
+   "Ameriški predstavniški dom je v ponedeljek soglasno (331 : 0) potrdil zakon, ki prepoveduje prodajo najzmogljivejših čipov za umetno inteligenco Kitajski in zahteva, da imajo izvoženi čipi zaščito, ki pokaže morebitno nezakonito preusmeritev. Senat ga je že potrdil, zdaj mora podpisati še predsednik.",
+   "Zato je delnica pred odprtjem borze padla za okoli 4,7 %, podobno tudi drugi proizvajalci čipov, v Aziji pa so padle delnice SK hynixa, Samsunga in TSMC. Kitajski kupci so NVIDII v zadnjem četrtletju prinesli okoli 9,5 % prihodkov."
   ],
   "sources": [
    {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/"
+   },
+   {
+    "name": "Invezz",
+    "url": "https://invezz.com/ng/news/2026/12/22/nvidia-amd-micron-sk-hynix-sandisk-stocks-fall-how-will-us-chip-curbs-hit-them"
+   },
+   {
     "name": "Public.com",
     "url": "https://public.com/stocks/nvda/after-hours"
-   },
-   {
-    "name": "Nacionale",
-    "url": "https://www.nacionale.com/en/articles/is-nvidia-stock-down-for-2026-revenue-doubled-first-time-27-years-unusual-trend"
-   },
-   {
-    "name": "KuCoin (pregled trgov)",
-    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-22-2026"
    }
   ]
  },
@@ -210,24 +210,65 @@
  "news": [
   {
    "k": [
-    "bitcoin"
+    "nvidia"
    ],
-   "cat": "ETF",
-   "h": "Iz bitcoinovih ETF-jev znova odteklo več kot 200 milijonov $",
-   "x": "V ponedeljek so vlagatelji iz ameriških bitcoinovih skladov umaknili okoli 217 milijonov $, letos skupaj že okoli 7,7 milijarde $, bitcoin pa je letos izgubil približno 48 %.",
-   "src": "crypto.news",
-   "url": "https://crypto.news/bitcoin-price-historic-annual-loss-etf-outflows"
+   "cat": "Regulacija",
+   "h": "ZDA sprejele strožja pravila za izvoz čipov, NVIDIA pred odprtjem nižje",
+   "x": "Kongres je potrdil zakon, ki prepoveduje prodajo najmočnejših čipov za umetno inteligenco Kitajski, delnica NVIDIE pa je bila pred odprtjem borze okoli 4,7 % nižje.",
+   "src": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/"
   },
   {
    "k": [
     "bitcoin",
+    "nvidia"
+   ],
+   "cat": "Trg",
+   "h": "Bitcoin miruje pri 45.000 $, tehnološke delnice pod pritiskom",
+   "x": "Medtem ko so terminske pogodbe na indeks Nasdaq 100 padale za skoraj 1,5 %, je bitcoin ostal okoli 45.000 $, ether, Solana in XRP pa so bili okoli 1 % nižje.",
+   "src": "CoinDesk",
+   "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles"
+  },
+  {
+   "k": [
+    "ethereum",
+    "bitcoin"
+   ],
+   "cat": "ETF",
+   "h": "Etrovi skladi tretji dan zapored s prilivi, iz bitcoinovih odliv",
+   "x": "V ponedeljek je v ameriške etrove sklade priteklo okoli 27 milijonov $, iz bitcoinovih je odteklo okoli 217 milijonov $, Strategy pa je kupil še 1.500 BTC.",
+   "src": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
+  },
+  {
+   "k": [
     "ethereum"
    ],
    "cat": "Trg",
-   "h": "Bitcoin zjutraj pod 45.000 $, likvidiranih za 263 milijonov $ pozicij",
-   "x": "Bitcoin je bil zgodaj zjutraj okoli 44.700 $, v 24 urah pa je bilo prisilno zaprtih za okoli 263 milijonov $ pozicij, večinoma tistih, ki so stavile na rast.",
-   "src": "AktienCheck",
-   "url": "https://aktiencheck.de/en/artikel/bitcoin-heute-22-12-2026"
+   "h": "Bitmine po 76 tednih prenehal kupovati ether",
+   "x": "Največji podjetniški imetnik etra ima okoli 6,1 milijona ETH, ki jih je kupoval po povprečno okoli 3.300 $, ether pa je od sobotnega vrha nižje za okoli 6 %.",
+   "src": "Cryptonews",
+   "url": "https://cryptonews.com/news/ether-falls-bitmine-ends-eth-buying/"
+  },
+  {
+   "k": [
+    "bitcoin"
+   ],
+   "cat": "Trg",
+   "h": "Na božič poteče za okoli 9,9 milijarde $ bitcoinovih opcij",
+   "x": "Velik iztek opcij 25. decembra lahko poveča nihanja, največ stav na padec je pri okoli 40.000 $.",
+   "src": "Binance Square",
+   "url": "https://www.binance.com/en/square/post/12-22-2026-bitcoin-news-bitcoin-stalls-near-45-500-as-asian-chip-stocks-slide-on-new-u-s-curbs-9-9b-options-expiry-looms-401618897801419"
+  },
+  {
+   "k": [
+    "pax-gold"
+   ],
+   "cat": "Zlato",
+   "h": "Zlato padlo pod 3.600 $ za unčo",
+   "x": "Donosnost desetletnih ameriških obveznic je nad 5 %, trgi pa pred sredinim podatkom o inflaciji pričakujejo januarski dvig obresti, zato je zlato na najnižji ravni v treh tednih.",
+   "src": "FinanceFeeds",
+   "url": "https://financefeeds.com/gold-price-today-3596-tuesday-below-3600-as-10-year-yield-tops-5-percent-before-pce-bull-3745-bear-3515/"
   },
   {
    "k": [
@@ -250,52 +291,30 @@
    "x": "Neznani vlagatelj je na štiri borze prenesel 540.000 SOL, iz ameriških Solaninih skladov pa je v ponedeljek odteklo okoli 6,4 milijona $.",
    "src": "crypto.news",
    "url": "https://crypto.news/solana-whale-moves-30-9-million-worth-of-sol-to-four-exchanges/"
-  },
-  {
-   "k": [
-    "pax-gold"
-   ],
-   "cat": "Zlato",
-   "h": "Zlato blizu najnižje ravni v treh tednih",
-   "x": "Unča zlata je bila v torek zjutraj okoli 3.614 $, saj trgi z okoli 85-odstotno verjetnostjo pričakujejo januarski dvig obresti, dolar pa ostaja močan.",
-   "src": "Business Recorder (Reuters)",
-   "url": "https://www.brecorder.com/news/40454767/gold-hits-near-three-week-low-as-us-rate-hike-bets-weigh"
-  },
-  {
-   "k": [
-    "nvidia"
-   ],
-   "cat": "Delnice",
-   "h": "Ameriške borze in NVIDIA četrti dan zapored višje",
-   "x": "Indeks S&P 500 je v ponedeljek pridobil 0,66 %, Nasdaq 0,52 %, delnica NVIDIE pa je zaprla okoli 0,2 % višje.",
-   "src": "KuCoin",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-22-2026"
-  },
-  {
-   "k": [
-    "nvidia"
-   ],
-   "cat": "Delnice",
-   "h": "NVIDIA letos nižje, čeprav so se prihodki skoraj podvojili",
-   "x": "Prihodki so v zadnjem četrtletju zrasli za 103 %, delnico pa letos bremenijo predvsem preiskave in negotovost okoli prodaje čipov v tujino.",
-   "src": "Nacionale",
-   "url": "https://www.nacionale.com/en/articles/is-nvidia-stock-down-for-2026-revenue-doubled-first-time-27-years-unusual-trend"
-  },
-  {
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "nvidia",
-    "pax-gold"
-   ],
-   "cat": "Fed",
-   "h": "Donosnost obveznic nad 5 % pred sredinim podatkom PCE",
-   "x": "Desetletna ameriška obveznica ostaja nad 5 %, trgi pa v sredo čakajo podatek o novembrski inflaciji PCE, ki bo vplival na januarsko odločitev Feda.",
-   "src": "FinScans",
-   "url": "https://finscans.com/news/2026/12/22/gold-slips-near-3620-as-us-treasury-yields-climb-above-5"
   }
  ],
  "posts": [
+  {
+   "t": "15:00",
+   "k": [
+    "nvidia",
+    "bitcoin",
+    "ethereum",
+    "pax-gold"
+   ],
+   "h": "Torek popoldne: nove omejitve izvoza čipov pritiskajo na NVIDIO, bitcoin miruje",
+   "o": [
+    "Bitcoin je v 24 urah skoraj nespremenjen pri okoli 45.000 $, celoten kripto trg pa le okoli 0,1 % nižje",
+    "V etrove sklade je tretji dan zapored priteklo denarja, ether je v 7 dneh še vedno okoli 7 % višje",
+    "Strategy je kupil še 1.500 bitcoinov"
+   ],
+   "p": [
+    "NVIDIA je bila pred odprtjem borze okoli 4,7 % nižje zaradi zakona, ki omejuje prodajo čipov Kitajski",
+    "Bitmine je po 76 tednih prenehal kupovati ether, iz bitcoinovih skladov pa je znova odteklo okoli 217 milijonov $",
+    "Zlato je padlo pod 3.600 $ za unčo, saj so donosi obveznic nad 5 %"
+   ],
+   "m": "Tehnološke delnice so danes pod večjim pritiskom kot kriptovalute. Jutrišnji podatek o inflaciji in božični iztek opcij lahko prineseta večja nihanja."
+  },
   {
    "t": "08:00",
    "k": [
