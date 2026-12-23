@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-23T07:50:00+01:00",
- "snapshot": "23. 12. 2026 ob 07:40 · vir: CoinPaprika",
+ "updated": "2026-12-23T14:55:00+01:00",
+ "snapshot": "23. 12. 2026 ob 14:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 44100,
-   "d": 5.1,
-   "w": 6.4
+   "p": 43953,
+   "d": 3.7,
+   "w": 8.1
   },
   {
    "id": "ethereum",
-   "p": 1422.26,
-   "d": 4.7,
-   "w": 9.1
+   "p": 1413.84,
+   "d": 2.7,
+   "w": 12.3
   },
   {
    "id": "solana",
-   "p": 54.72,
-   "d": 2.8,
-   "w": 5.5
+   "p": 54.88,
+   "d": 2.2,
+   "w": 7.2
   },
   {
    "id": "nvidia",
@@ -28,29 +28,29 @@
   },
   {
    "id": "ripple",
-   "p": 0.717,
-   "d": 3.6,
-   "w": 3.4
+   "p": 0.714,
+   "d": 3,
+   "w": 4.5
   },
   {
    "id": "pepe",
-   "p": 0.000003608,
-   "d": 0.1,
-   "w": 10
+   "p": 0.000003622,
+   "d": -0.1,
+   "w": 8.6
   },
   {
    "id": "pax-gold",
-   "p": 107.54,
-   "d": 0,
-   "w": -2.6
+   "p": 107.64,
+   "d": 0.2,
+   "w": -1.4
   }
  ],
  "market": {
-  "cap": 1816342311221,
-  "chg": 3.88,
-  "dom": 52.11,
-  "vol": 81005153695,
-  "note": "Posnetek: 23. 12. 2026 ob 07:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1811623158010,
+  "chg": 2.68,
+  "dom": 52.13,
+  "vol": 79367518392,
+  "note": "Posnetek: 23. 12. 2026 ob 14:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   11,
@@ -87,7 +87,7 @@
  "event": {
   "label": "Danes ob 14:30",
   "title": "Ameriška inflacija PCE za november in BDP za 3. četrtletje",
-  "text": "Pričakuje se, da bo osnovna inflacija PCE mesečno 0,2 % in letno 3,3 %, trgi pa januarskemu dvigu obresti pripisujejo okoli 84-odstotno verjetnost."
+  "text": "Podatki so bili objavljeni ob 14:30, rezultatov ob tej posodobitvi še nismo mogli preveriti; pričakovanja so bila okoli 3,3 % letne osnovne inflacije PCE, kar vpliva na možnost januarskega dviga obresti."
  },
  "nvidia": {
   "title": "NVIDIA v torek zaprla 4,6 % nižje: zakon o izvozu čipov in nižja bonitetna ocena",
@@ -270,6 +270,29 @@
   }
  ],
  "posts": [
+  {
+   "t": "15:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "solana",
+    "ripple",
+    "pepe",
+    "pax-gold"
+   ],
+   "h": "Sreda popoldne: kripto trg obdržal večino jutranjega vzpona",
+   "o": [
+    "Bitcoin je v 24 urah okoli 3,7 % višje in ostaja nad 43.900 €, v 7 dneh pa okoli 8 %",
+    "Ether je v 7 dneh pridobil okoli 12 %, Solana okoli 7 % in PEPE okoli 9 %",
+    "Celoten kripto trg je v 24 urah okoli 2,7 % višje, zlato pa se je ustalilo pri okoli 107,6 € za gram"
+   ],
+   "p": [
+    "Indeks strahu in pohlepa je pri 10, kar pomeni skrajni strah",
+    "Del jutranjega vzpona je že izginil: bitcoin je bil zjutraj okoli 5 % višje, zdaj okoli 3,7 %",
+    "Iz bitcoinovih skladov je v ponedeljek znova odteklo okoli 77 milijonov $, zlato je v 7 dneh okoli 1,4 % nižje"
+   ],
+   "m": "Vzpon se je popoldne nekoliko umiril, strah na trgu pa ostaja velik. Ameriški podatek o inflaciji PCE in prazniki s tanjšim trgovanjem lahko prinesejo večje premike v obe smeri."
+  },
   {
    "t": "08:00",
    "k": [
