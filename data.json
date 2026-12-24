@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-24T07:55:00+01:00",
- "snapshot": "24. 12. 2026 ob 07:40 · vir: CoinPaprika",
+ "updated": "2026-12-24T14:45:00+01:00",
+ "snapshot": "24. 12. 2026 ob 14:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 44680,
-   "d": 1,
-   "w": 6.1
+   "p": 45353,
+   "d": 4.5,
+   "w": 7.6
   },
   {
    "id": "ethereum",
-   "p": 1445,
-   "d": 1.4,
-   "w": 10.3
+   "p": 1466,
+   "d": 5,
+   "w": 9.2
   },
   {
    "id": "solana",
-   "p": 55.76,
-   "d": 1.3,
-   "w": 6.5
+   "p": 56.74,
+   "d": 3.9,
+   "w": 7.2
   },
   {
    "id": "nvidia",
@@ -28,29 +28,29 @@
   },
   {
    "id": "ripple",
-   "p": 0.7366,
-   "d": 2.2,
-   "w": 4.5
-  },
-  {
-   "id": "pepe",
-   "p": 0.000003658,
-   "d": 1.5,
+   "p": 0.7415,
+   "d": 4.8,
    "w": 5
   },
   {
+   "id": "pepe",
+   "p": 0.000003659,
+   "d": 2.2,
+   "w": 2.9
+  },
+  {
    "id": "pax-gold",
-   "p": 109.18,
-   "d": 1.2,
+   "p": 108.79,
+   "d": 1.3,
    "w": -0.6
   }
  ],
  "market": {
-  "cap": 1842481084375,
-  "chg": 1.35,
-  "dom": 52.21,
-  "vol": 57603393520,
-  "note": "Posnetek: 24. 12. 2026 ob 07:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1867547029568,
+  "chg": 3.11,
+  "dom": 52.43,
+  "vol": 65743816650,
+  "note": "Posnetek: 24. 12. 2026 ob 14:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   13,
@@ -206,33 +206,49 @@
  "news": [
   {
    "k": [
-    "bitcoin"
+    "bitcoin",
+    "ethereum"
    ],
    "cat": "Trg",
-   "h": "Jutri izteče za okoli 9 milijard $ bitcoinovih opcij",
-   "x": "Na božič se na borzi Deribit izteče okoli 41 % vseh odprtih bitcoinovih opcij, vlagatelji pa se še vedno ščitijo pred padcem pod 45.000 $.",
-   "src": "TipRanks",
-   "url": "https://www.tipranks.com/news/bitcoin-confronts-9-billion-in-expiring-deribit-options-on-christmas-as-btc-etf-outflows-near-8-billion"
+   "h": "Jutri izteče za 10,6 do 12 milijard $ opcij na bitcoin in ether",
+   "x": "Na Deribitu se ob 9:00 izteče okoli 44 % vseh odprtih opcij na BTC in ETH, zato so v prazničnem, tanjšem trgovanju možni večji premiki.",
+   "src": "CoinAlertNews",
+   "url": "https://coinalertnews.com/news/2026/12/24/bitcoin-ethereum-solana-options-expiry"
   },
   {
    "k": [
-    "bitcoin"
+    "ethereum",
+    "bitcoin",
+    "solana",
+    "ripple"
    ],
-   "cat": "ETF",
-   "h": "V bitcoinove sklade v sredo spet majhen priliv",
-   "x": "Po dveh dneh odlivov v skupni vrednosti okoli 294 milijonov $ so ameriški bitcoinovi skladi v sredo zabeležili neto priliv okoli 20 milijonov $.",
-   "src": "crypto.news",
-   "url": "https://crypto.news/bitcoin-price-47000-breakout-56000-37000-targets/"
+   "cat": "Tokovi",
+   "h": "Denar v zadnjih 24 urah tekel v ether, bitcoin in Solano, iz XRP pa ven",
+   "x": "Največ neto prilivov je imel ether (okoli 21 milijonov $), sledita bitcoin in Solana, pri XRP pa je odteklo okoli 30 milijonov $.",
+   "src": "TokenPost",
+   "url": "https://www.tokenpost.com/news/investing/81860"
   },
   {
    "k": [
+    "bitcoin",
+    "pax-gold",
     "nvidia"
    ],
-   "cat": "Delnice",
-   "h": "NVIDIA zaprla 4,4 % višje zaradi naročila SpaceX",
-   "x": "Poročila o nakupu čipov za okoli 250 milijard $ in Trumpov zadržek do zakona o izvozu čipov sta delnico dvignila na 140,81 $.",
-   "src": "Motley Fool",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
+   "cat": "Makro",
+   "h": "ZDA in Kitajska podaljšali trgovinsko premirje za pol leta",
+   "x": "Novica je pred praznikom dvignila ameriške terminske pogodbe na delnice, nafta pa se je še naprej cenila.",
+   "src": "PremarketDaily",
+   "url": "https://premarketdaily.com/2026/12/24/stock-futures-climb-on-china-trade-truce-while-crude-oil-extends-its-slide/"
+  },
+  {
+   "k": [
+    "pax-gold"
+   ],
+   "cat": "Zlato",
+   "h": "Zlato na božični večer okoli 1,7 % višje",
+   "x": "Unča je okoli 3.640 $, ker se je rast dolarja ustavila, a je zlato še vedno okoli 20 % cenejše kot pred letom dni.",
+   "src": "BullionVault",
+   "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-silver-christmas-dollar-122420261"
   },
   {
    "k": [
@@ -241,55 +257,56 @@
     "nvidia"
    ],
    "cat": "Fed",
-   "h": "Trgi skoraj v celoti pričakujejo januarski dvig obresti",
-   "x": "Po vztrajni inflaciji in močnem trgu dela vlagatelji verjetnost dviga obrestne mere Fed januarja ocenjujejo na okoli 85 %.",
-   "src": "Trading Economics",
-   "url": "https://tradingeconomics.com/commodity/gold"
+   "h": "Najvišja osnovna inflacija v treh letih krepi stave na dvig obresti",
+   "x": "Osnovni indeks PCE je novembra dosegel 3,4 %, trgi pa verjetnost januarskega dviga obrestne mere Fed ocenjujejo na okoli 85 %.",
+   "src": "FXBrokerTrust",
+   "url": "https://www.fxbrokertrust.com/insights/spot-gold-rebounds-above-us3650-as-us-dollar-rally-pauses"
   },
   {
    "k": [
-    "pax-gold"
+    "nvidia"
    ],
-   "cat": "Zlato",
-   "h": "Zlato se je po šibkejših podatkih spet dvignilo nad 3.600 $",
-   "x": "Slabši podatki o naročilih in prodaji novih hiš ter cenejša nafta so zlatu pomagali prekiniti niz štirih dni padanja.",
-   "src": "Mitrade",
-   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-mixed-us-data-christmas"
+   "cat": "Delnice",
+   "h": "NVIDIA pred odprtjem borze po sredinem skoku nekoliko nižje",
+   "x": "Vlagatelji tehtajo poročila o velikem naročilu SpaceX in nov pregled izvoza čipov na Kitajsko, borze pa danes zaprejo že ob 19:00 po našem času.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64427199/whats-going-on-with-nvidia-stock-thursday-8"
   },
   {
    "k": [
-    "bitcoin",
-    "ethereum"
-   ],
-   "cat": "Regulacija",
-   "h": "Ameriški CFTC bo pripravil pravila za trajne terminske pogodbe na kripto",
-   "x": "Predsednik CFTC je naročil pravila za te pogodbe in za žetonizirano zavarovanje, ministrstvo za finance pa je objavilo končna pravila zakona GENIUS o stabilnih kovancih.",
-   "src": "KuCoin",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-24-2026"
-  },
-  {
-   "k": [
-    "ripple",
     "solana"
    ],
    "cat": "Tehnologija",
-   "h": "XRP Ledger pospešuje zaščito pred kvantnimi računalniki",
-   "x": "Glasovanje validatorjev o nadgradnji je predvideno v 1. četrtletju 2027, pri Solani pa nov osnutek predlaga, da validatorji javno navedejo svojo lokacijo.",
-   "src": "KuCoin",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-24-2026"
-  },
-  {
-   "k": [
-    "bitcoin"
-   ],
-   "cat": "Regulacija",
-   "h": "Kitajska odprla javno posvetovanje o kripto rudarjenju",
-   "x": "Kitajski urad za načrtovanje do 21. januarja 2027 zbira pripombe na novo opredelitev rudarjenja kriptovalut.",
+   "h": "Solana letos 86 dni z več kot 100 milijoni transakcij",
+   "x": "Lani ni imela niti enega takega dne, povprečje pa je letos zraslo na okoli 90 milijonov transakcij na dan.",
    "src": "crypto.news",
-   "url": "https://crypto.news/bitcoin-price-47000-breakout-56000-37000-targets/"
+   "url": "https://crypto.news/solana-transactions-100-million-86-days-2026"
   }
  ],
  "posts": [
+  {
+   "t": "15:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "solana",
+    "ripple",
+    "pax-gold",
+    "nvidia"
+   ],
+   "h": "Božični večer: kripto trg v 24 urah okoli 3 % višje",
+   "o": [
+    "Bitcoin je v 24 urah pridobil okoli 4,5 %, ether okoli 5 %, XRP pa okoli 4,8 %",
+    "V ether, bitcoin in Solano je v zadnjih 24 urah priteklo več denarja, kot ga je odteklo",
+    "Podaljšano trgovinsko premirje med ZDA in Kitajsko je izboljšalo razpoloženje na trgih"
+   ],
+   "p": [
+    "Indeks strahu in pohlepa je pri 13, kar je še vedno skrajni strah",
+    "Visoka inflacija krepi pričakovanja, da bo Fed januarja spet dvignil obresti",
+    "Jutri izteče za več kot 10 milijard $ opcij, trgovanje pa je zaradi praznikov tanjše"
+   ],
+   "m": "Cene so se pred praznikom dvignile, a strah ostaja velik. Ob tankem prazničnem trgovanju in jutrišnjem izteku opcij so lahko nihanja večja kot običajno."
+  },
   {
    "t": "08:00",
    "k": [
