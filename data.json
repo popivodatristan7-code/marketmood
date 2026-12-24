@@ -1,59 +1,58 @@
 {
- "updated": "2026-12-23T19:55:00+01:00",
- "snapshot": "23. 12. 2026 ob 19:40 · vir: CoinPaprika",
+ "updated": "2026-12-24T07:55:00+01:00",
+ "snapshot": "24. 12. 2026 ob 07:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 43952,
-   "d": 3.9,
-   "w": 7.8
-  },
-  {
-   "id": "ethereum",
-   "p": 1415.68,
-   "d": 2.6,
-   "w": 12.4
-  },
-  {
-   "id": "solana",
-   "p": 55.8,
-   "d": 3.7,
-   "w": 11.1
-  },
-  {
-   "id": "nvidia",
-   "p": 138.48,
-   "d": 2.6,
-   "w": 12.3
-  },
-  {
-   "id": "ripple",
-   "p": 0.7232,
-   "d": 4.4,
+   "p": 44680,
+   "d": 1,
    "w": 6.1
   },
   {
+   "id": "ethereum",
+   "p": 1445,
+   "d": 1.4,
+   "w": 10.3
+  },
+  {
+   "id": "solana",
+   "p": 55.76,
+   "d": 1.3,
+   "w": 6.5
+  },
+  {
+   "id": "nvidia",
+   "p": 140.81,
+   "d": 4.4,
+   "w": 14.2
+  },
+  {
+   "id": "ripple",
+   "p": 0.7366,
+   "d": 2.2,
+   "w": 4.5
+  },
+  {
    "id": "pepe",
-   "p": 0.000003652,
-   "d": 0.6,
-   "w": 8.4
+   "p": 0.000003658,
+   "d": 1.5,
+   "w": 5
   },
   {
    "id": "pax-gold",
-   "p": 107.89,
-   "d": 0.4,
-   "w": -1.1
+   "p": 109.18,
+   "d": 1.2,
+   "w": -0.6
   }
  ],
  "market": {
-  "cap": 1815646389351,
-  "chg": 2.98,
-  "dom": 52.02,
-  "vol": 81709095394,
-  "note": "Posnetek: 23. 12. 2026 ob 19:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1842481084375,
+  "chg": 1.35,
+  "dom": 52.21,
+  "vol": 57603393520,
+  "note": "Posnetek: 24. 12. 2026 ob 07:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
-  11,
   13,
   11,
   12,
@@ -82,16 +81,17 @@
   13,
   14,
   12,
-  10
+  10,
+  13
  ],
  "event": {
-  "label": "Ta petek",
-  "title": "Iztek bitcoinovih opcij v vrednosti okoli 10,6 milijarde $",
-  "text": "Ob velikih iztekih opcij so cene pogosto bolj nemirne, del vlagateljev pa se še vedno ščiti pred padcem bitcoina proti 35.000 $."
+  "label": "Jutri ob 9:00",
+  "title": "Božični iztek bitcoinovih opcij na Deribitu, vreden okoli 9 milijard $",
+  "text": "Izteče okoli 41 % vseh odprtih bitcoinovih opcij, zato so lahko premiki cene ob prazničnem, tanjšem trgovanju večji kot običajno."
  },
  "nvidia": {
-  "title": "NVIDIA v sredo popoldne okoli 2,6 % višje po torkovem padcu",
-  "note": "Cena med trgovanjem v sredo, 23. 12. 2026, okoli 19:00 po našem času (izračun iz spremembe +2,63 %, vir: StockTitan). Premakni miško ali prst po grafu.",
+  "title": "NVIDIA v sredo 4,4 % višje zaradi poročil o velikem naročilu SpaceX",
+  "note": "Zaključni tečaj v sredo, 23. 12. 2026 (vir: Motley Fool, StockAnalysis). Na božični večer ameriške borze zaprejo predčasno. Premakni miško ali prst po grafu.",
   "history": [
    [
     "23. 11.",
@@ -179,35 +179,61 @@
    ],
    [
     "23. 12.",
-    138.48
+    140.81
    ]
   ],
   "range": [
    118.25,
    243.37
   ],
-  "cap": "okoli 3,4 bilijona $ (vir: Motley Fool)",
+  "cap": "okoli 3,4 bilijona $ (vir: StockAnalysis)",
   "why": [
-   "Po torkovem padcu za 4,6 % zaradi zakona o strožjem izvozu čipov in nižje bonitetne ocene agencije S&P (zdaj AA-) se je delnica v sredo popoldne okrepila za okoli 2,6 %. Predsednik Trump je zakon kritiziral, a ni napovedal, da ga bo zavrnil.",
-   "Prvi mož Jensen Huang je v podkastu predstavil načrt, da bi NVIDIA del strežnikov obdržala in oddajala računsko moč, ter ocenil, da se bo to odlično izšlo za delničarje. Delnica je v zadnjem tednu okoli 12 % višje, od začetka leta pa še vedno okoli 27 % nižje."
+   "Delnica je v sredo zaprla pri 140,81 $, kar je 4,4 % več kot dan prej. Pomagala so poročila, da namerava SpaceX v letu 2027 kupiti NVIDIJINE čipe v vrednosti okoli 250 milijard $, kar bi bil največji posamezni kupec.",
+   "Skrbi glede novega zakona o izvozu čipov so se nekoliko umirile, ker je predsednik Trump nakazal, da ga nerad podpiše, saj bi lahko sprožil trgovinsko vojno. Za odločitev ima čas do 1. januarja. Po zaprtju borze je delnica v poznem trgovanju izgubila okoli 0,9 %."
   ],
   "sources": [
    {
-    "name": "StockTitan",
-    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+    "name": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
    },
    {
-    "name": "24/7 Wall St.",
-    "url": "https://247wallst.com/investing/2026/12/23/for-our-shareholders-its-gonna-turn-out-fantastic-says-jensen-huang-nvda-has-jumped-13-in-a-week-but-is-still-down-27-this-year/"
-   },
-   {
-    "name": "Coinpedia",
-    "url": "https://coinpedia.org/stock-market-news/nvda-premarket-nvidia-shares-edge-higher-after-tuesdays-4-6-drop/"
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/stocks/nvda/"
    }
   ]
  },
- "newsDate": "Današnje novice, 23. decembra, z viri.",
+ "newsDate": "Današnje novice, 24. decembra, z viri.",
  "news": [
+  {
+   "k": [
+    "bitcoin"
+   ],
+   "cat": "Trg",
+   "h": "Jutri izteče za okoli 9 milijard $ bitcoinovih opcij",
+   "x": "Na božič se na borzi Deribit izteče okoli 41 % vseh odprtih bitcoinovih opcij, vlagatelji pa se še vedno ščitijo pred padcem pod 45.000 $.",
+   "src": "TipRanks",
+   "url": "https://www.tipranks.com/news/bitcoin-confronts-9-billion-in-expiring-deribit-options-on-christmas-as-btc-etf-outflows-near-8-billion"
+  },
+  {
+   "k": [
+    "bitcoin"
+   ],
+   "cat": "ETF",
+   "h": "V bitcoinove sklade v sredo spet majhen priliv",
+   "x": "Po dveh dneh odlivov v skupni vrednosti okoli 294 milijonov $ so ameriški bitcoinovi skladi v sredo zabeležili neto priliv okoli 20 milijonov $.",
+   "src": "crypto.news",
+   "url": "https://crypto.news/bitcoin-price-47000-breakout-56000-37000-targets/"
+  },
+  {
+   "k": [
+    "nvidia"
+   ],
+   "cat": "Delnice",
+   "h": "NVIDIA zaprla 4,4 % višje zaradi naročila SpaceX",
+   "x": "Poročila o nakupu čipov za okoli 250 milijard $ in Trumpov zadržek do zakona o izvozu čipov sta delnico dvignila na 140,81 $.",
+   "src": "Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
+  },
   {
    "k": [
     "bitcoin",
@@ -215,142 +241,76 @@
     "nvidia"
    ],
    "cat": "Fed",
-   "h": "Osnovna inflacija PCE v ZDA novembra pri 3,4 %",
-   "x": "Ključno merilo inflacije za Fed je zraslo nad pričakovanja, kar po oceni analitikov ohranja možnost nadaljnjega dviga obrestnih mer v letu 2027.",
-   "src": "FXStreet",
-   "url": "https://www.fxstreet.com/news/us-core-pce-inflation-seen-easing-slightly-unlikely-to-shift-hawkish-federal-reserve-outlook-202612230830"
-  },
-  {
-   "k": [
-    "nvidia"
-   ],
-   "cat": "Delnice",
-   "h": "NVIDIA popoldne okoli 2,6 % višje, Nasdaq nadoknadil jutranje izgube",
-   "x": "Po torkovem padcu se je delnica okrepila, Huang pa je napovedal oddajanje računske moči iz lastnih strežnikov.",
-   "src": "StockTitan",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
-  },
-  {
-   "k": [
-    "bitcoin"
-   ],
-   "cat": "Trg",
-   "h": "Bitcoin se je po skoku proti 50.000 $ umaknil na okoli 47.000 $",
-   "x": "Vzpon je spodbudila objava raziskav o zaščiti kriptografije pred kvantnimi računalniki, nato je del dobička izginil.",
-   "src": "KuCoin",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-23-2026"
-  },
-  {
-   "k": [
-    "ethereum"
-   ],
-   "cat": "Tehnologija",
-   "h": "Za Ethereum nastaja zavezništvo za prehod na kvantno odporno zaščito",
-   "x": "Med sodelujočimi so Coinbase, BNY in Bitmine, razvijalci pa so izbrali predlog, ki bo osrednji del prihodnje nadgradnje Izar.",
-   "src": "KuCoin",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-23-2026"
-  },
-  {
-   "k": [
-    "bitcoin"
-   ],
-   "cat": "ETF",
-   "h": "Iz bitcoinovih skladov v ponedeljek znova odteklo okoli 77 milijonov $",
-   "x": "Odlivi so bili manjši kot prejšnji teden, ko je iz ameriških bitcoinovih skladov odteklo okoli 902 milijona $, sklad IBIT pa je imel majhen priliv.",
-   "src": "Finwire",
-   "url": "https://finwire.io/news/crypto-news/why-is-bitcoin-price-up-today-december-23"
+   "h": "Trgi skoraj v celoti pričakujejo januarski dvig obresti",
+   "x": "Po vztrajni inflaciji in močnem trgu dela vlagatelji verjetnost dviga obrestne mere Fed januarja ocenjujejo na okoli 85 %.",
+   "src": "Trading Economics",
+   "url": "https://tradingeconomics.com/commodity/gold"
   },
   {
    "k": [
     "pax-gold"
    ],
    "cat": "Zlato",
-   "h": "Zlato se je po podatkih o inflaciji rahlo okrepilo",
-   "x": "Cena zlata je bila sredi dneva okoli 0,3 % nad jutranjo, platina pa je pridobila več kot 2 %.",
-   "src": "GSC Markets",
-   "url": "https://goldstockcanada.com/news/mid-day-precious-metals-update-december-23-2026-3511"
+   "h": "Zlato se je po šibkejših podatkih spet dvignilo nad 3.600 $",
+   "x": "Slabši podatki o naročilih in prodaji novih hiš ter cenejša nafta so zlatu pomagali prekiniti niz štirih dni padanja.",
+   "src": "Mitrade",
+   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-mixed-us-data-christmas"
   },
   {
    "k": [
     "bitcoin",
-    "pax-gold"
+    "ethereum"
    ],
-   "cat": "Makro",
-   "h": "Nafta Brent se je pocenila za okoli 3 %, BDP v ZDA rasel 4,3 %",
-   "x": "Po torkovem skoku je nafta padla na okoli 90,8 $, rast ameriškega gospodarstva v 3. četrtletju pa je ostala nespremenjena.",
-   "src": "StockTitan",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+   "cat": "Regulacija",
+   "h": "Ameriški CFTC bo pripravil pravila za trajne terminske pogodbe na kripto",
+   "x": "Predsednik CFTC je naročil pravila za te pogodbe in za žetonizirano zavarovanje, ministrstvo za finance pa je objavilo končna pravila zakona GENIUS o stabilnih kovancih.",
+   "src": "KuCoin",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-24-2026"
+  },
+  {
+   "k": [
+    "ripple",
+    "solana"
+   ],
+   "cat": "Tehnologija",
+   "h": "XRP Ledger pospešuje zaščito pred kvantnimi računalniki",
+   "x": "Glasovanje validatorjev o nadgradnji je predvideno v 1. četrtletju 2027, pri Solani pa nov osnutek predlaga, da validatorji javno navedejo svojo lokacijo.",
+   "src": "KuCoin",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-24-2026"
+  },
+  {
+   "k": [
+    "bitcoin"
+   ],
+   "cat": "Regulacija",
+   "h": "Kitajska odprla javno posvetovanje o kripto rudarjenju",
+   "x": "Kitajski urad za načrtovanje do 21. januarja 2027 zbira pripombe na novo opredelitev rudarjenja kriptovalut.",
+   "src": "crypto.news",
+   "url": "https://crypto.news/bitcoin-price-47000-breakout-56000-37000-targets/"
   }
  ],
  "posts": [
-  {
-   "t": "20:00",
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "solana",
-    "ripple",
-    "nvidia",
-    "pax-gold"
-   ],
-   "h": "Sreda zvečer: kripto trg drži dobiček, NVIDIA se je pobrala",
-   "o": [
-    "Bitcoin je v 24 urah okoli 3,9 % višje, Solana okoli 3,7 %, XRP pa okoli 4,4 %",
-    "Ether je v 7 dneh okoli 12 % višje, Solana okoli 11 %",
-    "NVIDIA je popoldne okoli 2,6 % višje po torkovem padcu za 4,6 %"
-   ],
-   "p": [
-    "Indeks strahu in pohlepa ostaja pri 10, kar je skrajni strah",
-    "Osnovna inflacija PCE v ZDA je pri 3,4 %, kar ohranja možnost višjih obresti",
-    "Bitcoin se je po skoku proti 50.000 $ umaknil, zlato je v 7 dneh okoli 1,1 % nižje"
-   ],
-   "m": "Dan je za kripto trg in NVIDIO pozitiven, a strah ostaja velik, inflacija pa vztrajna. Petkov iztek opcij in praznično tanjše trgovanje lahko prineseta večja nihanja v obe smeri."
-  },
-  {
-   "t": "15:00",
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "solana",
-    "ripple",
-    "pepe",
-    "pax-gold"
-   ],
-   "h": "Sreda popoldne: kripto trg obdržal večino jutranjega vzpona",
-   "o": [
-    "Bitcoin je v 24 urah okoli 3,7 % višje in ostaja nad 43.900 €, v 7 dneh pa okoli 8 %",
-    "Ether je v 7 dneh pridobil okoli 12 %, Solana okoli 7 % in PEPE okoli 9 %",
-    "Celoten kripto trg je v 24 urah okoli 2,7 % višje, zlato pa se je ustalilo pri okoli 107,6 € za gram"
-   ],
-   "p": [
-    "Indeks strahu in pohlepa je pri 10, kar pomeni skrajni strah",
-    "Del jutranjega vzpona je že izginil: bitcoin je bil zjutraj okoli 5 % višje, zdaj okoli 3,7 %",
-    "Iz bitcoinovih skladov je v ponedeljek znova odteklo okoli 77 milijonov $, zlato je v 7 dneh okoli 1,4 % nižje"
-   ],
-   "m": "Vzpon se je popoldne nekoliko umiril, strah na trgu pa ostaja velik. Ameriški podatek o inflaciji PCE in prazniki s tanjšim trgovanjem lahko prinesejo večje premike v obe smeri."
-  },
   {
    "t": "08:00",
    "k": [
     "bitcoin",
     "ethereum",
-    "solana",
     "ripple",
     "nvidia",
     "pax-gold"
    ],
-   "h": "Sreda zjutraj: bitcoin čez noč več kot 5 % višje, pred nami podatek o inflaciji",
+   "h": "Četrtek zjutraj: mirnejši trg pred božičnim iztekom opcij",
    "o": [
-    "Bitcoin je v 24 urah okoli 5 % višje in je presegel 44.000 €, ether okoli 5 %, XRP pa okoli 4 %",
-    "Celoten kripto trg je v 24 urah okoli 4 % višje, del vzpona so pospešila prisilna zapiranja stav na padec",
-    "Ether je v 7 dneh okoli 9 % višje, PEPE pa okoli 10 %"
+    "XRP je v 24 urah okoli 2,2 % višje, ether pa je v 7 dneh pridobil okoli 10 %",
+    "NVIDIA je v sredo zaprla 4,4 % višje zaradi poročil o velikem naročilu SpaceX",
+    "V bitcoinove sklade je v sredo po dveh dneh odlivov spet priteklo okoli 20 milijonov $"
    ],
    "p": [
-    "Indeks strahu in pohlepa je padel na 10, kar je skrajni strah",
-    "Iz bitcoinovih skladov je v ponedeljek znova odteklo okoli 77 milijonov $",
-    "NVIDIA je v torek zaprla 4,6 % nižje, zlato pa je tretji dan zapored padlo, pod 3.600 $ za unčo"
+    "Indeks strahu in pohlepa je pri 13, kar je še vedno skrajni strah",
+    "Trgi z okoli 85-odstotno verjetnostjo pričakujejo januarski dvig obresti Fed",
+    "Jutri izteče za okoli 9 milijard $ opcij, trgovanje pa je zaradi praznikov tanjše"
    ],
-   "m": "Hiter skok cene ob splošnem strahu na trgu pomeni, da so nihanja še vedno velika. Popoldanski podatek o inflaciji PCE in petkov iztek opcij lahko prineseta nove večje premike v obe smeri."
+   "m": "Po hitrem vzponu se je kripto trg umiril, strah pa ostaja velik. Jutrišnji iztek opcij in praznično tanjše trgovanje lahko prineseta večja nihanja v obe smeri."
   }
  ]
 }
