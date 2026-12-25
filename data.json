@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-25T14:45:00+01:00",
- "snapshot": "25. 12. 2026 ob 14:40 · vir: CoinPaprika",
+ "updated": "2026-12-25T19:45:00+01:00",
+ "snapshot": "25. 12. 2026 ob 19:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 46365,
-   "d": 2.8,
-   "w": 11.7
+   "p": 46168,
+   "d": 2,
+   "w": 7.8
   },
   {
    "id": "ethereum",
-   "p": 1481,
-   "d": 1.6,
-   "w": 9.9
+   "p": 1472,
+   "d": 2.4,
+   "w": 4.7
   },
   {
    "id": "solana",
-   "p": 57.37,
+   "p": 57.04,
    "d": 1.9,
-   "w": 11.0
+   "w": 5.3
   },
   {
    "id": "nvidia",
@@ -28,29 +28,29 @@
   },
   {
    "id": "ripple",
-   "p": 0.7624,
-   "d": 2.6,
-   "w": 8.1
+   "p": 0.7596,
+   "d": 2,
+   "w": 5
   },
   {
    "id": "pepe",
-   "p": 3.668e-06,
-   "d": 1.1,
-   "w": 4.6
+   "p": 0.000003655,
+   "d": 0.6,
+   "w": 2.6
   },
   {
    "id": "pax-gold",
-   "p": 108.45,
-   "d": 0.1,
-   "w": -0.4
+   "p": 108.6,
+   "d": 0.2,
+   "w": -0.7
   }
  ],
  "market": {
-  "cap": 1893739747075,
-  "chg": 1.41,
-  "dom": 52.7,
-  "vol": 80794754923,
-  "note": "Posnetek: 25. 12. 2026 ob 14:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1888072490955,
+  "chg": 1.36,
+  "dom": 52.72,
+  "vol": 65796673443,
+  "note": "Posnetek: 25. 12. 2026 ob 19:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   11,
@@ -213,10 +213,23 @@
     "bitcoin"
    ],
    "cat": "Trg",
-   "h": "Bitcoin na božič prvič po 9. decembru nad 50.000 $",
-   "x": "Po izteku opcij se je gibal okoli 50.200 $, kar je približno 4 % več kot dan prej.",
-   "src": "FX Leaders",
-   "url": "https://www.fxleaders.com/news/2026/12/25/bitcoin-price-tests-50000-after-9bn-christmas-options-expiry/"
+   "h": "Bitcoin na božič znova nad 50.000 $, stave na padec izbrisane",
+   "x": "Ob dvigu je bilo v 24 urah prisilno zaprtih za okoli 343 milijonov $ stav na padec cene; zvečer se bitcoin giblje okoli 49.500 $.",
+   "src": "The Crypto Times",
+   "url": "https://www.cryptotimes.io/2026/12/25/bitcoin-price-today-btc-retakes-50k-on-christmas-day-wiping-out-343m-in-bearish-bets/"
+  },
+  {
+   "k": [
+    "ripple",
+    "bitcoin",
+    "ethereum",
+    "solana"
+   ],
+   "cat": "Trg",
+   "h": "XRP na božič poskočil do 0,83 $ in prehitel večje kriptovalute",
+   "x": "XRP je čez dan pridobil okoli 5 % in je od decembrskega dna višje za približno 16 %, ether in Solana pa okoli 3 %.",
+   "src": "The Crypto Basic",
+   "url": "https://thecryptobasic.com/2026/12/25/xrp-climbs-5-to-0-83-on-christmas-day-beating-bitcoin-ethereum-and-solana/"
   },
   {
    "k": [
@@ -241,27 +254,14 @@
   },
   {
    "k": [
-    "ethereum",
-    "solana",
-    "ripple"
+    "bitcoin",
+    "ethereum"
    ],
-   "cat": "Trg",
-   "h": "Ether pri okoli 1.595 $, Solana pri 62 $ in XRP pri 0,82 $",
-   "x": "XRP je v 24 urah pridobil okoli 4 %, Solana okoli 2,6 % in ether okoli 1,4 %.",
-   "src": "TokenPost",
-   "url": "https://www.tokenpost.com/news/investing/82276"
-  },
-  {
-   "k": [
-    "ripple",
-    "solana",
-    "bitcoin"
-   ],
-   "cat": "Trg",
-   "h": "Odprte terminske pozicije na XRP zrasle za skoraj 11 %",
-   "x": "Pri vseh večjih kriptovalutah več trgovcev stavi na rast, stopnje financiranja pa so pozitivne, kar kaže na več vzvoda.",
-   "src": "TokenPost",
-   "url": "https://www.tokenpost.com/news/investing/82272"
+   "cat": "Podjetja",
+   "h": "Podjetja z zalogami kriptovalut v letu 2026 pod pritiskom",
+   "x": "Javna podjetja imajo skupaj okoli 1,24 milijona BTC, a se delnice podjetja Strategy trgujejo pod vrednostjo njegovih bitcoinov.",
+   "src": "The Block",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765"
   },
   {
    "k": [
@@ -296,6 +296,28 @@
   }
  ],
  "posts": [
+  {
+   "t": "20:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "solana",
+    "ripple",
+    "pepe"
+   ],
+   "h": "Božični večer: bitcoin se po dotiku 50.000 $ umiril, XRP vodi",
+   "o": [
+    "Bitcoin je v 24 urah pridobil okoli 2 % in v 7 dneh skoraj 8 %",
+    "Ob dvigu nad 50.000 $ je bilo prisilno zaprtih za okoli 343 milijonov $ stav na padec",
+    "XRP je čez dan dosegel 0,83 $ in je od decembrskega dna višje za okoli 16 %"
+   ],
+   "p": [
+    "Bitcoin je zvečer spet pod 50.000 $, kar kaže, da je ta meja za zdaj odpor",
+    "Indeks strahu in pohlepa je pri 15, torej še vedno skrajni strah",
+    "Bitcoin je okoli 43 % nižje kot lani za božič, podjetja z zalogami kriptovalut pa so pod pritiskom"
+   ],
+   "m": "Dan je bil za kriptovalute pozitiven, a brez preboja nad 50.000 $. Do ponedeljka, ko se odprejo ameriške borze in ETF-ji, je trgovanje tanko, zato so možni hitri premiki v obe smeri."
+  },
   {
    "t": "15:00",
    "k": [
