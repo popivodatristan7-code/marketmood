@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-24T19:45:00+01:00",
- "snapshot": "24. 12. 2026 ob 19:40 · vir: CoinPaprika",
+ "updated": "2026-12-25T07:50:00+01:00",
+ "snapshot": "25. 12. 2026 ob 7:40 · vir: alternative.me (BTC, ETH, SOL, XRP); PEPE in zlato iz 24. 12. ob 19:40 (CoinPaprika)",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 45381,
-   "d": 2.9,
-   "w": 6
+   "p": 47199,
+   "d": 4.1,
+   "w": 11.3
   },
   {
    "id": "ethereum",
-   "p": 1443,
-   "d": 1.6,
-   "w": 4.2
+   "p": 1493,
+   "d": 1.9,
+   "w": 10.3
   },
   {
    "id": "solana",
-   "p": 56.23,
-   "d": 1,
-   "w": 4.5
+   "p": 58.62,
+   "d": 3.7,
+   "w": 11.2
   },
   {
    "id": "nvidia",
-   "p": 142.73,
-   "d": 1.4,
-   "w": 3.6
+   "p": 141.83,
+   "d": 0.7,
+   "w": 2.9
   },
   {
    "id": "ripple",
-   "p": 0.7512,
-   "d": 3.9,
-   "w": 3.2
+   "p": 0.7769,
+   "d": 4,
+   "w": 7.3
   },
   {
    "id": "pepe",
@@ -46,14 +46,13 @@
   }
  ],
  "market": {
-  "cap": 1869143957944,
+  "cap": 1896647474954,
   "chg": 2.99,
-  "dom": 52.57,
-  "vol": 76113472814,
-  "note": "Posnetek: 24. 12. 2026 ob 19:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "dom": 52.8,
+  "vol": 81792903481,
+  "note": "Posnetek: 25. 12. 2026 ob 7:40 · vir: CoinPaprika (sprememba v 24 urah iz 24. 12. ob 19:40). Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
-  13,
   11,
   12,
   10,
@@ -82,16 +81,17 @@
   14,
   12,
   10,
-  13
+  13,
+  15
  ],
  "event": {
-  "label": "Jutri ob 9:00",
+  "label": "Danes ob 9:00",
   "title": "Božični iztek bitcoinovih opcij na Deribitu, vreden okoli 10 milijard $",
-  "text": "Izteče okoli 44 % vseh odprtih bitcoinovih opcij na Deribitu, zato so lahko premiki cene ob prazničnem, tanjšem trgovanju večji kot običajno."
+  "text": "Izteče okoli 44 % odprtih bitcoinovih opcij na Deribitu, ameriške borze pa so danes zaprte, zato so ob tankem trgovanju možni večji premiki cen."
  },
  "nvidia": {
-  "title": "NVIDIA na božični večer drugi dan zapored višje, okoli 142 $",
-  "note": "Zadnja znana cena v skrajšanem trgovanju 24. 12. 2026 (okoli 17:15 po našem času; vir: JKN, Yahoo Finance). Borze so zaprle že ob 19:00. Premakni miško ali prst po grafu.",
+  "title": "NVIDIA na božični večer zaprla okoli 0,7 % višje, pri 141,8 $",
+  "note": "Zaključni tečaj skrajšanega trgovanja 24. 12. 2026 (vir: Kiplinger, Global Eye 24). Danes, 25. 12., so ameriške borze zaprte. Premakni miško ali prst po grafu.",
   "history": [
    [
     "24. 11.",
@@ -179,7 +179,7 @@
    ],
    [
     "24. 12.",
-    142.73
+    141.83
    ]
   ],
   "range": [
@@ -188,45 +188,45 @@
   ],
   "cap": "okoli 3,4 bilijona $ (vir: StockAnalysis)",
   "why": [
-   "Delnica se je v skrajšanem prazničnem trgovanju dvignila za okoli 1,4 % na približno 142,7 $, kar je drugi zaporedni dan rasti. Pomagala sta podaljšano trgovinsko premirje med ZDA in Kitajsko ter boljše razpoloženje do čipov po sredinem skoku zaradi poročil o velikem naročilu SpaceX.",
-   "Po poročanju Yahoo Finance je predsednik Trump dejal, da ne bo vložil veta na zakon o strožjem nadzoru izvoza čipov za umetno inteligenco, kar ostaja tveganje za prodajo na tujih trgih. Delnica je še vedno precej pod 52-tedenskim vrhom pri 243 $."
+   "Delnica je v skrajšanem prazničnem trgovanju pridobila okoli 0,7 % in zaprla pri približno 141,8 $. Rasla je skupaj s celotnim trgom, ki ga je dvignilo podaljšanje trgovinskega premirja med ZDA in Kitajsko do 10. julija 2027. Danes so borze zaradi božiča zaprte.",
+   "Predsednik Trump je potrdil, da bo podpisal zakon, ki omejuje prodajo najzmogljivejših čipov za umetno inteligenco Kitajski, Kitajska pa je zagrozila s protiukrepi. To ostaja glavno tveganje za NVIDIO, delnica pa je še vedno precej pod 52-tedenskim vrhom pri 243 $."
   ],
   "sources": [
    {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+    "name": "Kiplinger",
+    "url": "https://www.kiplinger.com/investing/stocks/s-and-p-500-takes-off-on-a-christmas-eve-flight-stock-market-today"
    },
    {
-    "name": "JKN",
-    "url": "https://news.jkn.co.kr/editions/english/post/1194386"
+    "name": "Unusual Whales",
+    "url": "https://unusualwhales.com/news/stock-market-close-christmas-eve-trade-truce-2026-12-24"
    },
    {
-    "name": "Cryptonomist",
-    "url": "https://en.cryptonomist.ch/2026/12/24/nvda-nvidia-stock-analysis-trades-142-94/"
+    "name": "StockTitan",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
    }
   ]
  },
- "newsDate": "Današnje novice, 24. decembra, z viri.",
+ "newsDate": "Današnje novice, 25. decembra, z viri.",
  "news": [
   {
    "k": [
     "bitcoin"
    ],
    "cat": "Trg",
-   "h": "Bitcoin se je približal 50.000 $, nato nekoliko popustil",
-   "x": "V sredo je dosegel skoraj 49.600 $, v četrtek pa se je gibal okoli 48.600 $, kar je okoli 10 % več kot pred tednom dni.",
-   "src": "crypto.news",
-   "url": "https://crypto.news/bitcoin-price-50000-christmas-options-expiry/"
+   "h": "Bitcoin na božično jutro skoraj pri 50.000 $",
+   "x": "V 24 urah je pridobil okoli 5 % in se zjutraj gibal okoli 49.500 $, kar je približno 9 % več kot pred tednom dni.",
+   "src": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/finance/2026/12/25/bitcoin-jumps-5-percent-on-christmas-nears-50000"
   },
   {
    "k": [
     "bitcoin"
    ],
-   "cat": "ETF",
-   "h": "V bitcoinove ETF-je spet priteklo malo denarja",
-   "x": "V sredo je v ameriške sklade priteklo okoli 20 milijonov $, a so v prvih treh dneh tedna skupaj izgubili okoli 274 milijonov $.",
+   "cat": "Trg",
+   "h": "Skok cene prisilno zaprl za okoli 119 milijonov $ stav na padec",
+   "x": "V 24 urah je bilo likvidiranih okoli 163 milijonov $ terminskih pozicij na bitcoin, večinoma tistih, ki so stavile na nižjo ceno.",
    "src": "crypto.news",
-   "url": "https://crypto.news/bitcoin-price-50000-christmas-options-expiry/"
+   "url": "https://crypto.news/why-is-bitcoin-price-up-today"
   },
   {
    "k": [
@@ -234,136 +234,86 @@
     "ethereum"
    ],
    "cat": "Trg",
-   "h": "Jutri izteče za 10,6 do 12 milijard $ opcij na bitcoin in ether",
-   "x": "Na Deribitu se ob 9:00 izteče okoli 44 % vseh odprtih opcij na BTC in ETH, zato so v prazničnem, tanjšem trgovanju možni večji premiki.",
-   "src": "CoinAlertNews",
-   "url": "https://coinalertnews.com/news/2026/12/24/bitcoin-ethereum-solana-options-expiry"
+   "h": "Danes ob 9:00 izteče okoli 10 milijard $ bitcoinovih opcij",
+   "x": "Na Deribitu se izteče okoli 44 % odprtih bitcoinovih opcij, kar lahko ob prazničnem tankem trgovanju poveča nihanja.",
+   "src": "crypto.news",
+   "url": "https://crypto.news/why-is-bitcoin-price-up-today"
   },
   {
    "k": [
-    "bitcoin",
-    "ethereum",
-    "solana",
-    "ripple"
+    "bitcoin"
    ],
-   "cat": "Regulacija",
-   "h": "ZDA objavile končna pravila za zakon GENIUS o stablecoinih",
-   "x": "Ameriško finančno ministrstvo je objavilo pravila za izvajanje zakona, regulator CFTC pa pripravlja pravila za trajne kripto pogodbe.",
-   "src": "KuCoin",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-24-2026"
+   "cat": "ETF",
+   "h": "Bitcoinovi ETF-ji decembra izgubili okoli 2 milijardi $",
+   "x": "V torek je v ameriške sklade priteklo okoli 20 milijonov $, a je bil mesec doslej skupno v izrazitem odlivu.",
+   "src": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/finance/2026/12/25/bitcoin-jumps-5-percent-on-christmas-nears-50000"
   },
   {
    "k": [
-    "ethereum",
-    "ripple"
+    "bitcoin"
    ],
-   "cat": "Tehnologija",
-   "h": "Ethereum in XRP Ledger pospešujeta zaščito pred kvantnimi računalniki",
-   "x": "Ethereum je izbral rešitev PQ-Orbit za nadgradnjo Izar, pri XRP Ledgerju pa naj bi validatorji o nadgradnji glasovali v prvem četrtletju 2027.",
+   "cat": "ETF",
+   "h": "Citigroup pripravlja produkte, vezane na BlackRockov bitcoinov ETF",
+   "x": "Banka je pri ameriški komisiji SEC vložila dokumente za strukturirane zapise, ki sledijo skladu IBIT.",
    "src": "KuCoin",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-24-2026"
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-25-2026"
   },
   {
    "k": [
     "nvidia"
    ],
-   "cat": "Delnice",
-   "h": "Wall Street na božični večer višje, NVIDIA okoli 1 % v plusu",
-   "x": "Indeksi so v skrajšanem trgovanju pridobili do okoli 0,8 %, NVIDIA pa je drugi dan zapored rasla kljub novici, da Trump ne bo blokiral strožjega nadzora izvoza čipov.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+   "cat": "Regulacija",
+   "h": "Trump bo podpisal zakon o omejitvi izvoza čipov za umetno inteligenco",
+   "x": "Zakon naj bi prepovedal prodajo najzmogljivejših čipov Kitajski, ta pa grozi s protiukrepi; NVIDIA je na božični večer kljub temu zaprla višje.",
+   "src": "StockTitan",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+  },
+  {
+   "k": [
+    "nvidia",
+    "bitcoin"
+   ],
+   "cat": "Makro",
+   "h": "ZDA in Kitajska podaljšali trgovinsko premirje do julija 2027",
+   "x": "Premirje je podaljšano za šest mesecev, kar je na božični večer dvignilo ameriške indekse za okoli 0,7 do 0,9 %.",
+   "src": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/stock-market-close-christmas-eve-trade-truce-2026-12-24"
   },
   {
    "k": [
     "pax-gold"
    ],
    "cat": "Zlato",
-   "h": "Zlato na božični večer okoli 1 % višje, a letos okoli 16 % nižje",
-   "x": "Unča se je gibala okoli 3.650 $, cenejšega zlata pa so krivi visoke obresti in pričakovanja novega dviga obrestne mere Fed.",
-   "src": "Anchor Bullion",
-   "url": "https://anchorbullion.com/blogs/market-intelligence/gold-christmas-eve-2026-12-24"
-  },
-  {
-   "k": [
-    "bitcoin",
-    "pax-gold",
-    "nvidia"
-   ],
-   "cat": "Fed",
-   "h": "Najvišja osnovna inflacija v treh letih krepi stave na dvig obresti",
-   "x": "Osnovni indeks PCE je novembra dosegel 3,4 %, trgi pa verjetnost januarskega dviga obrestne mere Fed ocenjujejo na okoli 85 %.",
-   "src": "FXBrokerTrust",
-   "url": "https://www.fxbrokertrust.com/insights/spot-gold-rebounds-above-us3650-as-us-dollar-rally-pauses"
+   "h": "Zlato se je odbilo na okoli 3.646 $, letos pa je več kot 15 % nižje",
+   "x": "Šibkejši dolar je pomagal ceni, a trgi z okoli 85-odstotno verjetnostjo pričakujejo januarski dvig obrestne mere Fed.",
+   "src": "USAGOLD",
+   "url": "https://www.usagold.com/daily-precious-metals-market-report-december-24-2026/"
   }
  ],
  "posts": [
-  {
-   "t": "20:00",
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "ripple",
-    "pepe",
-    "pax-gold",
-    "nvidia"
-   ],
-   "h": "Božični večer: kripto trg ohranja rast, strah ostaja",
-   "o": [
-    "Bitcoin je v 24 urah okoli 2,9 % višje, XRP okoli 3,9 %, v 7 dneh pa je bitcoin pridobil okoli 6 %",
-    "V bitcoinove ETF-je je v sredo po dveh dneh odlivov spet priteklo okoli 20 milijonov $",
-    "NVIDIA in ameriški indeksi so na božični večer zaprli v plusu"
-   ],
-   "p": [
-    "Indeks strahu in pohlepa je pri 13, kar je skrajni strah",
-    "PEPE je v 24 urah nekoliko nižje, zlato pa je v 7 dneh izgubilo okoli 1,9 %",
-    "Trgi pričakujejo januarski dvig obresti Fed, jutri pa izteče za okoli 10 milijard $ opcij"
-   ],
-   "m": "Cene so se čez dan nekoliko umirile, a ostajajo višje kot včeraj. Med prazniki je trgovanje tanjše, zato so lahko nihanja večja kot običajno."
-  },
-  {
-   "t": "15:00",
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "solana",
-    "ripple",
-    "pax-gold",
-    "nvidia"
-   ],
-   "h": "Božični večer: kripto trg v 24 urah okoli 3 % višje",
-   "o": [
-    "Bitcoin je v 24 urah pridobil okoli 4,5 %, ether okoli 5 %, XRP pa okoli 4,8 %",
-    "V ether, bitcoin in Solano je v zadnjih 24 urah priteklo več denarja, kot ga je odteklo",
-    "Podaljšano trgovinsko premirje med ZDA in Kitajsko je izboljšalo razpoloženje na trgih"
-   ],
-   "p": [
-    "Indeks strahu in pohlepa je pri 13, kar je še vedno skrajni strah",
-    "Visoka inflacija krepi pričakovanja, da bo Fed januarja spet dvignil obresti",
-    "Jutri izteče za več kot 10 milijard $ opcij, trgovanje pa je zaradi praznikov tanjše"
-   ],
-   "m": "Cene so se pred praznikom dvignile, a strah ostaja velik. Ob tankem prazničnem trgovanju in jutrišnjem izteku opcij so lahko nihanja večja kot običajno."
-  },
   {
    "t": "08:00",
    "k": [
     "bitcoin",
     "ethereum",
+    "solana",
     "ripple",
     "nvidia",
     "pax-gold"
    ],
-   "h": "Četrtek zjutraj: mirnejši trg pred božičnim iztekom opcij",
+   "h": "Božično jutro: bitcoin se približuje 50.000 $, strah še ostaja",
    "o": [
-    "XRP je v 24 urah okoli 2,2 % višje, ether pa je v 7 dneh pridobil okoli 10 %",
-    "NVIDIA je v sredo zaprla 4,4 % višje zaradi poročil o velikem naročilu SpaceX",
-    "V bitcoinove sklade je v sredo po dveh dneh odlivov spet priteklo okoli 20 milijonov $"
+    "Bitcoin je v 24 urah pridobil okoli 4 %, Solana in XRP pa okoli 4 % ter v 7 dneh 7 do 11 %",
+    "Hiter dvig je prisilno zaprl za okoli 119 milijonov $ stav na padec cene",
+    "Podaljšano trgovinsko premirje med ZDA in Kitajsko je na božični večer dvignilo delnice, tudi NVIDIO"
    ],
    "p": [
-    "Indeks strahu in pohlepa je pri 13, kar je še vedno skrajni strah",
-    "Trgi z okoli 85-odstotno verjetnostjo pričakujejo januarski dvig obresti Fed",
-    "Jutri izteče za okoli 9 milijard $ opcij, trgovanje pa je zaradi praznikov tanjše"
+    "Indeks strahu in pohlepa je pri 15, kar je še vedno skrajni strah",
+    "Iz bitcoinovih ETF-jev je decembra odteklo okoli 2 milijardi $",
+    "Trgi pričakujejo januarski dvig obresti Fed, ZDA pa bodo omejile izvoz čipov na Kitajsko"
    ],
-   "m": "Po hitrem vzponu se je kripto trg umiril, strah pa ostaja velik. Jutrišnji iztek opcij in praznično tanjše trgovanje lahko prineseta večja nihanja v obe smeri."
+   "m": "Cene so čez noč zrasle, a razpoloženje ostaja previdno. Današnji iztek opcij in zaprte ameriške borze pomenijo tanko trgovanje, zato so možna večja nihanja v obe smeri."
   }
  ]
 }
