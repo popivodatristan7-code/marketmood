@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-25T07:50:00+01:00",
- "snapshot": "25. 12. 2026 ob 7:40 · vir: alternative.me (BTC, ETH, SOL, XRP); PEPE in zlato iz 24. 12. ob 19:40 (CoinPaprika)",
+ "updated": "2026-12-25T14:45:00+01:00",
+ "snapshot": "25. 12. 2026 ob 14:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 47199,
-   "d": 4.1,
-   "w": 11.3
+   "p": 46365,
+   "d": 2.8,
+   "w": 11.7
   },
   {
    "id": "ethereum",
-   "p": 1493,
-   "d": 1.9,
-   "w": 10.3
+   "p": 1481,
+   "d": 1.6,
+   "w": 9.9
   },
   {
    "id": "solana",
-   "p": 58.62,
-   "d": 3.7,
-   "w": 11.2
+   "p": 57.37,
+   "d": 1.9,
+   "w": 11.0
   },
   {
    "id": "nvidia",
@@ -28,29 +28,29 @@
   },
   {
    "id": "ripple",
-   "p": 0.7769,
-   "d": 4,
-   "w": 7.3
+   "p": 0.7624,
+   "d": 2.6,
+   "w": 8.1
   },
   {
    "id": "pepe",
-   "p": 0.000003622,
-   "d": -0.9,
-   "w": -0.9
+   "p": 3.668e-06,
+   "d": 1.1,
+   "w": 4.6
   },
   {
    "id": "pax-gold",
-   "p": 108.47,
-   "d": 0.5,
-   "w": -1.9
+   "p": 108.45,
+   "d": 0.1,
+   "w": -0.4
   }
  ],
  "market": {
-  "cap": 1896647474954,
-  "chg": 2.99,
-  "dom": 52.8,
-  "vol": 81792903481,
-  "note": "Posnetek: 25. 12. 2026 ob 7:40 · vir: CoinPaprika (sprememba v 24 urah iz 24. 12. ob 19:40). Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1893739747075,
+  "chg": 1.41,
+  "dom": 52.7,
+  "vol": 80794754923,
+  "note": "Posnetek: 25. 12. 2026 ob 14:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   11,
@@ -85,9 +85,9 @@
   15
  ],
  "event": {
-  "label": "Danes ob 9:00",
-  "title": "Božični iztek bitcoinovih opcij na Deribitu, vreden okoli 10 milijard $",
-  "text": "Izteče okoli 44 % odprtih bitcoinovih opcij na Deribitu, ameriške borze pa so danes zaprte, zato so ob tankem trgovanju možni večji premiki cen."
+  "label": "Sreda, 30. 12., ob 20:00",
+  "title": "Fed objavi zapisnik decembrske seje",
+  "text": "Vlagatelji bodo v zapisniku iskali namige, ali Fed v letu 2027 načrtuje nove dvige obrestnih mer, kar bi lahko vplivalo na tvegane naložbe."
  },
  "nvidia": {
   "title": "NVIDIA na božični večer zaprla okoli 0,7 % višje, pri 141,8 $",
@@ -213,20 +213,10 @@
     "bitcoin"
    ],
    "cat": "Trg",
-   "h": "Bitcoin na božično jutro skoraj pri 50.000 $",
-   "x": "V 24 urah je pridobil okoli 5 % in se zjutraj gibal okoli 49.500 $, kar je približno 9 % več kot pred tednom dni.",
-   "src": "Seoul Economic Daily",
-   "url": "https://en.sedaily.com/finance/2026/12/25/bitcoin-jumps-5-percent-on-christmas-nears-50000"
-  },
-  {
-   "k": [
-    "bitcoin"
-   ],
-   "cat": "Trg",
-   "h": "Skok cene prisilno zaprl za okoli 119 milijonov $ stav na padec",
-   "x": "V 24 urah je bilo likvidiranih okoli 163 milijonov $ terminskih pozicij na bitcoin, večinoma tistih, ki so stavile na nižjo ceno.",
-   "src": "crypto.news",
-   "url": "https://crypto.news/why-is-bitcoin-price-up-today"
+   "h": "Bitcoin na božič prvič po 9. decembru nad 50.000 $",
+   "x": "Po izteku opcij se je gibal okoli 50.200 $, kar je približno 4 % več kot dan prej.",
+   "src": "FX Leaders",
+   "url": "https://www.fxleaders.com/news/2026/12/25/bitcoin-price-tests-50000-after-9bn-christmas-options-expiry/"
   },
   {
    "k": [
@@ -234,64 +224,100 @@
     "ethereum"
    ],
    "cat": "Trg",
-   "h": "Danes ob 9:00 izteče okoli 10 milijard $ bitcoinovih opcij",
-   "x": "Na Deribitu se izteče okoli 44 % odprtih bitcoinovih opcij, kar lahko ob prazničnem tankem trgovanju poveča nihanja.",
-   "src": "crypto.news",
-   "url": "https://crypto.news/why-is-bitcoin-price-up-today"
+   "h": "Iztek opcij za okoli 10,8 milijarde $ minil brez večjega pretresa",
+   "x": "Ob 9:00 so na Deribitu potekle opcije na bitcoin za okoli 9,5 milijarde $ in na ether za okoli 1,3 milijarde $.",
+   "src": "Global View",
+   "url": "https://global-view.com/market-desk/overnight-bitcoin-options-expiry-christmas/"
   },
   {
    "k": [
     "bitcoin"
    ],
    "cat": "ETF",
-   "h": "Bitcoinovi ETF-ji decembra izgubili okoli 2 milijardi $",
-   "x": "V torek je v ameriške sklade priteklo okoli 20 milijonov $, a je bil mesec doslej skupno v izrazitem odlivu.",
-   "src": "Seoul Economic Daily",
-   "url": "https://en.sedaily.com/finance/2026/12/25/bitcoin-jumps-5-percent-on-christmas-nears-50000"
+   "h": "V bitcoinove ETF-je na božični večer priteklo okoli 282 milijonov $",
+   "x": "Največ sta prejela sklada FBTC in IBIT, a je bilo leto 2026 doslej skupno v odlivu okoli 7,5 milijarde $.",
+   "src": "VuFine",
+   "url": "https://vufine.com/bitcoin-price-today-december-25-2026/"
   },
   {
    "k": [
+    "ethereum",
+    "solana",
+    "ripple"
+   ],
+   "cat": "Trg",
+   "h": "Ether pri okoli 1.595 $, Solana pri 62 $ in XRP pri 0,82 $",
+   "x": "XRP je v 24 urah pridobil okoli 4 %, Solana okoli 2,6 % in ether okoli 1,4 %.",
+   "src": "TokenPost",
+   "url": "https://www.tokenpost.com/news/investing/82276"
+  },
+  {
+   "k": [
+    "ripple",
+    "solana",
     "bitcoin"
    ],
-   "cat": "ETF",
-   "h": "Citigroup pripravlja produkte, vezane na BlackRockov bitcoinov ETF",
-   "x": "Banka je pri ameriški komisiji SEC vložila dokumente za strukturirane zapise, ki sledijo skladu IBIT.",
-   "src": "KuCoin",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-25-2026"
+   "cat": "Trg",
+   "h": "Odprte terminske pozicije na XRP zrasle za skoraj 11 %",
+   "x": "Pri vseh večjih kriptovalutah več trgovcev stavi na rast, stopnje financiranja pa so pozitivne, kar kaže na več vzvoda.",
+   "src": "TokenPost",
+   "url": "https://www.tokenpost.com/news/investing/82272"
   },
   {
    "k": [
     "nvidia"
    ],
    "cat": "Regulacija",
-   "h": "Trump bo podpisal zakon o omejitvi izvoza čipov za umetno inteligenco",
-   "x": "Zakon naj bi prepovedal prodajo najzmogljivejših čipov Kitajski, ta pa grozi s protiukrepi; NVIDIA je na božični večer kljub temu zaprla višje.",
-   "src": "StockTitan",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+   "h": "Kitajska protestira proti ameriškemu zakonu o omejitvi čipov",
+   "x": "Trump bo podpisal zakon, ki Kitajski omejuje dostop do naprednih čipov; azijske borze so danes padle, ameriške pa so zaprte.",
+   "src": "Global View",
+   "url": "https://global-view.com/market-desk/overnight-bitcoin-options-expiry-christmas/"
   },
   {
    "k": [
-    "nvidia",
-    "bitcoin"
+    "bitcoin",
+    "pax-gold"
    ],
    "cat": "Makro",
-   "h": "ZDA in Kitajska podaljšali trgovinsko premirje do julija 2027",
-   "x": "Premirje je podaljšano za šest mesecev, kar je na božični večer dvignilo ameriške indekse za okoli 0,7 do 0,9 %.",
-   "src": "Unusual Whales",
-   "url": "https://unusualwhales.com/news/stock-market-close-christmas-eve-trade-truce-2026-12-24"
+   "h": "Donosnost ameriških obveznic nad 5 %, Fed objavi zapisnik 30. decembra",
+   "x": "Visoke obrestne mere in morebitni nadaljnji dvigi v letu 2027 ostajajo glavno tveganje za tvegane naložbe.",
+   "src": "FX Leaders",
+   "url": "https://www.fxleaders.com/news/2026/12/25/bitcoin-price-tests-50000-after-9bn-christmas-options-expiry/"
   },
   {
    "k": [
     "pax-gold"
    ],
    "cat": "Zlato",
-   "h": "Zlato se je odbilo na okoli 3.646 $, letos pa je več kot 15 % nižje",
-   "x": "Šibkejši dolar je pomagal ceni, a trgi z okoli 85-odstotno verjetnostjo pričakujejo januarski dvig obrestne mere Fed.",
-   "src": "USAGOLD",
-   "url": "https://www.usagold.com/daily-precious-metals-market-report-december-24-2026/"
+   "h": "Zlato pri okoli 3.640 $, trg je za božič zaprt",
+   "x": "Cena se je pred praznikom odbila za okoli 1 %, danes pa trgovanja s fizičnim zlatom ni.",
+   "src": "Global View",
+   "url": "https://global-view.com/market-desk/overnight-bitcoin-options-expiry-christmas/"
   }
  ],
  "posts": [
+  {
+   "t": "15:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "solana",
+    "ripple",
+    "pax-gold"
+   ],
+   "h": "Bitcoin po izteku opcij nad 50.000 $, vlagatelji jemljejo več vzvoda",
+   "o": [
+    "Bitcoin je prvič po 9. decembru presegel 50.000 $ in je v 7 dneh pridobil okoli 12 %",
+    "V bitcoinove ETF-je je na božični večer priteklo okoli 282 milijonov $",
+    "Iztek opcij za okoli 10,8 milijarde $ ni sprožil padca cene"
+   ],
+   "p": [
+    "Indeks strahu in pohlepa je pri 15, kar je še vedno skrajni strah",
+    "Rast odprtih pozicij in pozitivne stopnje financiranja pomenijo več vzvoda, kar lahko ob obratu poveča padec",
+    "Donosnost ameriških obveznic je nad 5 %, Fed pa bi lahko leta 2027 še dvigoval obresti"
+   ],
+   "m": "Cene so po izteku opcij ostale višje, a razpoloženje je še vedno previdno. Ameriški ETF-ji in borze bodo znova odprti šele v ponedeljek, zato je trgovanje do takrat tanko in so možni hitri premiki."
+  },
   {
    "t": "08:00",
    "k": [
