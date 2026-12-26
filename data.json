@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-26T07:45:00+01:00",
- "snapshot": "26. 12. 2026 ob 07:40 · vir: CoinPaprika",
+ "updated": "2026-12-26T14:45:00+01:00",
+ "snapshot": "26. 12. 2026 ob 14:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 45619,
-   "d": -1.3,
-   "w": 3.1
+   "p": 46125,
+   "d": 0.1,
+   "w": 4.1
   },
   {
    "id": "ethereum",
-   "p": 1452,
-   "d": -0.7,
-   "w": -1.3
+   "p": 1473,
+   "d": 0.1,
+   "w": 0.6
   },
   {
    "id": "solana",
-   "p": 55.83,
-   "d": -2.7,
-   "w": -0.9
+   "p": 56.26,
+   "d": -1.6,
+   "w": -0.4
   },
   {
    "id": "nvidia",
@@ -28,29 +28,29 @@
   },
   {
    "id": "ripple",
-   "p": 0.7488,
-   "d": -1.5,
+   "p": 0.7523,
+   "d": -1.1,
    "w": 0.6
   },
   {
    "id": "pepe",
-   "p": 0.000003621,
-   "d": -0.7,
-   "w": -7.9
+   "p": 0.000003628,
+   "d": -1.3,
+   "w": -7.3
   },
   {
    "id": "pax-gold",
-   "p": 108.17,
-   "d": 0,
-   "w": -1.2
+   "p": 108.52,
+   "d": 0.2,
+   "w": -1
   }
  ],
  "market": {
-  "cap": 1872668537079,
-  "chg": -1.16,
-  "dom": 52.6,
-  "vol": 58451723804,
-  "note": "Posnetek: 26. 12. 2026 ob 07:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1886276160470,
+  "chg": -0.28,
+  "dom": 52.7,
+  "vol": 47082883514,
+  "note": "Posnetek: 26. 12. 2026 ob 14:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   12,
@@ -213,10 +213,10 @@
     "bitcoin"
    ],
    "cat": "Trg",
-   "h": "Bitcoin v soboto zjutraj pod 49.000 $, božični dvig izpuhtel",
-   "x": "Po padcu za okoli 1.400 $ je bitcoin izbrisal petkove pridobitve, povprečna velikost posla na Binanceu pa je zrasla za okoli 74 %.",
-   "src": "The Crypto Basic",
-   "url": "https://thecryptobasic.com/2026/12/26/average-binance-trade-jumps-74-as-bitcoin-falls-below-49000/"
+   "h": "Bitcoin po božičnem vrhu znova pod 50.000 $",
+   "x": "Na Coinbaseu je v petek zvečer v dveh urah padel s približno 50.100 na 48.700 $, odprte pozicije na terminskih trgih pa so se v dnevu zmanjšale za okoli 7 %.",
+   "src": "Global View",
+   "url": "https://global-view.com/market-desk/weekend-bitcoin-pullback-50000/"
   },
   {
    "k": [
@@ -227,18 +227,39 @@
     "pepe"
    ],
    "cat": "Trg",
-   "h": "Skupna vrednost kripto trga pod 1,8 bilijona $",
-   "x": "V 24 urah je bilo na največjih borzah prisilno zaprtih za okoli 202 milijona $ pozicij, nekaj več stav na padec kot na rast.",
-   "src": "TokenPost",
-   "url": "https://www.tokenpost.com/news/investing/82454"
+   "h": "V 24 urah prisilno zaprtih za skoraj 300 milijonov $ pozicij",
+   "x": "Skupna vrednost kripto trga je bila zjutraj okoli 1,84 bilijona $, med zaprtimi pozicijami je bilo približno 57 % stav na padec.",
+   "src": "Koin Bülteni",
+   "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-26-2026-296338.html"
+  },
+  {
+   "k": [
+    "bitcoin",
+    "ethereum"
+   ],
+   "cat": "Varnost",
+   "h": "Coinbase po božičnem vdoru ne razkrije višine škode",
+   "x": "Borza pravi, da je šlo za manjši znesek podjetniških sredstev brez vpliva na stranke, analitiki verige pa ocenjujejo odliv na 80 do 86 milijonov $.",
+   "src": "CryptoTicker",
+   "url": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
+  },
+  {
+   "k": [
+    "ripple"
+   ],
+   "cat": "Trg",
+   "h": "1. januarja se iz Ripplovega skrbniškega računa sprosti milijarda XRP",
+   "x": "Gre za redno mesečno sprostitev; zaklenjenih naj bi ostalo še okoli 30,8 milijarde XRP, sam XRP pa se giblje okoli 0,81 $.",
+   "src": "CryptoTicker",
+   "url": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
   },
   {
    "k": [
     "bitcoin"
    ],
    "cat": "Analiza",
-   "h": "Bitcoin je v zadnjem mesecu izgubil okoli 19 %",
-   "x": "Cena ostaja pod 50- in 200-dnevnim drsečim povprečjem, indeks strahu in pohlepa pa kaže 15, torej skrajni strah.",
+   "h": "Bitcoin v mesecu dni nižje za okoli 19 %, v tednu višje za 4 %",
+   "x": "Cena ostaja pod 50- in 200-dnevnim drsečim povprečjem, indeks strahu in pohlepa pa je pri 15, kar pomeni skrajni strah.",
    "src": "The Cryptonomist",
    "url": "https://en.cryptonomist.ch/2026/12/26/bitcoin-price-s-monthly-drop-leaves-recovery-december-26-2026/"
   },
@@ -247,33 +268,11 @@
     "ethereum",
     "bitcoin"
    ],
-   "cat": "Varnost",
-   "h": "Coinbase potrdil ranljivost, ki je premaknila del podjetniških sredstev",
-   "x": "Podatki z verige kažejo dvig okoli 80 milijonov $, Coinbase pa pravi, da gre za manjši znesek in da uporabniški računi niso prizadeti.",
-   "src": "PANews",
-   "url": "https://panews.io/articles/01a2b013-8a39-7703-93b1-4d8b93160997"
-  },
-  {
-   "k": [
-    "ethereum",
-    "bitcoin"
-   ],
    "cat": "Podjetja",
-   "h": "BitMine ustavil nakupe etra, Strategy ima 855.000 BTC",
-   "x": "BitMine je po 76 tednih nakupov končal pri okoli 6,1 milijona ETH, kar je približno 5 % vseh etrov.",
-   "src": "crypto.news",
-   "url": "https://crypto.news/bitcoin-50k-bitmine-ethereum-coinbase-theft-weekly-recap/"
-  },
-  {
-   "k": [
-    "ripple",
-    "bitcoin"
-   ],
-   "cat": "Trg",
-   "h": "XRP je božični dan končal pri okoli 0,82 $",
-   "x": "Čez dan je dosegel približno 0,83 $, bitcoin pa je dan zaprl pri okoli 49.900 $ po vrhu nad 51.000 $.",
-   "src": "The Crypto Basic",
-   "url": "https://thecryptobasic.com/2026/12/26/crypto-price-analysis-btc-xrp-tao-pump-and-hype-dec-26-bitcoin-ends-christmas-day-at-49865-as-xrp-holds-0-80/"
+   "h": "BitMine po 76 tednih ustavil nakupe etra",
+   "x": "Podjetje ima okoli 6,1 milijona ETH, ameriški bitcoin ETF-ji pa so na božični večer prejeli okoli 282 milijonov $ novega denarja.",
+   "src": "Global View",
+   "url": "https://global-view.com/market-desk/weekend-bitcoin-pullback-50000/"
   },
   {
    "k": [
@@ -287,6 +286,28 @@
   }
  ],
  "posts": [
+  {
+   "t": "15:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "solana",
+    "ripple",
+    "pepe"
+   ],
+   "h": "Sobotno popoldne: bitcoin miruje okoli 46.000 €, trg ostaja v strahu",
+   "o": [
+    "Bitcoin je v 7 dneh višje za okoli 4 %, eter in XRP pa za dobrega pol odstotka",
+    "Bitcoin ETF-ji so na božični večer prejeli okoli 282 milijonov $ novega denarja",
+    "Med prisilno zaprtimi pozicijami je bilo več stav na padec kot na rast"
+   ],
+   "p": [
+    "Indeks strahu in pohlepa ostaja pri 15, kar je skrajni strah",
+    "Bitcoin je v zadnjem mesecu izgubil okoli 19 %, PEPE pa v tednu okoli 7 %",
+    "Coinbase še ni razkril, koliko sredstev je izgubil v božičnem vdoru"
+   ],
+   "m": "Po jutranjem padcu se je trg umiril, a razpoloženje je še vedno zelo previdno. Med vikendom je trgovanje tanko, zato so možni hitri premiki v obe smeri."
+  },
   {
    "t": "08:00",
    "k": [
