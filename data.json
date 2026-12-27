@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-27T14:50:00+01:00",
- "snapshot": "27. 12. 2026 ob 14:40 · vir: CoinPaprika",
+ "updated": "2026-12-27T19:45:00+01:00",
+ "snapshot": "27. 12. 2026 ob 19:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 46088,
-   "d": -0.1,
-   "w": 6.3
+   "p": 46750,
+   "d": 1.2,
+   "w": 6.5
   },
   {
    "id": "ethereum",
-   "p": 1471,
-   "d": -0.2,
-   "w": 2.6
+   "p": 1497,
+   "d": 1.5,
+   "w": 3
   },
   {
    "id": "solana",
-   "p": 55.9,
-   "d": -0.6,
-   "w": -0.8
+   "p": 56.8,
+   "d": 1,
+   "w": 0.6
   },
   {
    "id": "nvidia",
@@ -28,29 +28,29 @@
   },
   {
    "id": "ripple",
-   "p": 0.7447,
-   "d": -1.0,
+   "p": 0.7513,
+   "d": -0.3,
    "w": 1.7
   },
   {
    "id": "pepe",
-   "p": 3.514e-06,
-   "d": -3.6,
-   "w": -7.4
+   "p": 0.000003588,
+   "d": -0.9,
+   "w": -6
   },
   {
    "id": "pax-gold",
-   "p": 108.4,
-   "d": -0.1,
-   "w": -0.9
+   "p": 108.5,
+   "d": 0,
+   "w": -0.8
   }
  ],
  "market": {
-  "cap": 1884610414631,
-  "chg": 0.07,
-  "dom": 52.77,
-  "vol": 30811610922,
-  "note": "Posnetek: 27. 12. 2026 ob 14:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1908879527748,
+  "chg": 0.87,
+  "dom": 52.9,
+  "vol": 33917327772,
+  "note": "Posnetek: 27. 12. 2026 ob 19:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   10,
@@ -214,20 +214,45 @@
     "ethereum"
    ],
    "cat": "Trg",
-   "h": "Bitcoin se v nedeljo približuje 50.000 $",
-   "x": "Bitcoin je bil v nedeljo dopoldne pri okoli 49.700 $ in v tednu višje za okoli 7 %, ameriški bitcoin ETF-ji pa so 24. 12. zabeležili za okoli 282 milijonov $ neto prilivov.",
-   "src": "crypto.news",
-   "url": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch"
+   "h": "Mirna nedelja: bitcoin tik pod 50.000 $",
+   "x": "Bitcoin se je v nedeljo gibal med približno 49.000 in 50.000 $, eter pa okoli 1.590 $, oba sta bila v 24 urah višje za slab odstotek.",
+   "src": "News Today World",
+   "url": "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/"
   },
   {
    "k": [
-    "bitcoin"
+    "bitcoin",
+    "ethereum",
+    "ripple",
+    "solana"
    ],
    "cat": "ETF",
-   "h": "Bitcoin ETF-ji skrajšani teden končali skoraj na ničli",
-   "x": "Ameriški spot bitcoin ETF-ji so v prazničnem tednu skupaj pridobili le okoli 7,6 milijona $ neto prilivov, med večjimi kovanci pa je najbolj zrasel Zcash.",
-   "src": "CryptoTicker",
-   "url": "https://cryptoticker.io/en/crypto-market-week-52-2026/"
+   "h": "Iz bitcoin in ether ETF-jev letos odteklo 9,27 milijarde $",
+   "x": "Ameriški ETF-ji za bitcoin in eter so leto 2026 doslej sklenili z neto odlivi, skladi za XRP in Solano pa so skupaj pritegnili okoli 1,2 milijarde $ prilivov.",
+   "src": "Cointribune",
+   "url": "https://www.cointribune.com/en/crypto-etfs-bitcoin-and-ethereum-shed-9-27b-while-xrp-and-solana-hold-firm/"
+  },
+  {
+   "k": [
+    "solana"
+   ],
+   "cat": "Solana",
+   "h": "Solana spet nad 60 $",
+   "x": "SOL je popoldne presegel 60 $, pri tem pa so večino od okoli 2,3 milijona $ prisilnih zaprtij pozicij utrpeli tisti, ki so stavili na rast.",
+   "src": "The Currency Analytics",
+   "url": "https://thecurrencyanalytics.com/altcoins/solana-reclaims-60-longs-dominate-liquidations-316867"
+  },
+  {
+   "k": [
+    "ethereum",
+    "bitcoin",
+    "solana"
+   ],
+   "cat": "Trg",
+   "h": "Na terminskih trgih prevladujejo stave na rast",
+   "x": "Odprte pozicije pri etru so v dnevu zrasle za skoraj 4 % na okoli 4,5 milijarde $, pri Solani pa ima stave na rast skoraj tri četrtine računov.",
+   "src": "TokenPost",
+   "url": "https://www.tokenpost.com/news/investing/82627"
   },
   {
    "k": [
@@ -238,16 +263,6 @@
    "x": "Anatoly Yakovenko meni, da Fed prihodnje leto ne bo zniževal obrestnih mer, hkrati pa ostaja pri napovedi, da bodo stabilni kovanci dosegli 1 bilijon $ (zdaj okoli 278 milijard $).",
    "src": "crypto.news",
    "url": "https://crypto.news/solana-co-founder-anatoly-yakovenko-2027-predictions/"
-  },
-  {
-   "k": [
-    "solana"
-   ],
-   "cat": "Solana",
-   "h": "Na Solani velik promet, cena pa ostaja pod 60 $",
-   "x": "Decentralizirane borze na Solani so v tednu obdelale več milijard dolarjev menjav, a SOL se kljub temu ne uspe trdneje zasidrati nad 60 $.",
-   "src": "Bitcoinist",
-   "url": "https://bitcoinist.com/solana-price-dex-volume-60"
   },
   {
    "k": [
@@ -281,6 +296,29 @@
   }
  ],
  "posts": [
+  {
+   "t": "20:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "solana",
+    "ripple",
+    "pepe",
+    "pax-gold"
+   ],
+   "h": "Nedeljski večer: bitcoin in eter rahlo višje, Solana spet nad 60 $",
+   "o": [
+    "Bitcoin je v 24 urah višje za okoli 1,2 %, v tednu pa za okoli 6,5 %",
+    "Solana je v dolarjih spet presegla 60 $, skladi za XRP in Solano pa so letos pritegnili okoli 1,2 milijarde $",
+    "Indeks strahu in pohlepa je pri 16, najvišje v zadnjem mesecu"
+   ],
+   "p": [
+    "Iz bitcoin in ether ETF-jev je letos neto odteklo okoli 9,3 milijarde $",
+    "PEPE je v tednu nižje za okoli 6 %, indeks pri 16 pa še vedno pomeni skrajni strah",
+    "Trg pričakuje januarski dvig obrestne mere, kar običajno bremeni kripto in zlato"
+   ],
+   "m": "Dan se končuje z zmernimi dobički ob tankem prazničnem trgovanju. V novem tednu bosta za smer pomembna ponedeljkovo odprtje borz in sredin zapisnik Feda."
+  },
   {
    "t": "15:00",
    "k": [
