@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-27T19:45:00+01:00",
- "snapshot": "27. 12. 2026 ob 19:40 · vir: CoinPaprika",
+ "updated": "2026-12-28T07:45:00+01:00",
+ "snapshot": "28. 12. 2026 ob 07:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 46750,
-   "d": 1.2,
-   "w": 6.5
+   "p": 45200,
+   "d": -2.4,
+   "w": 5.1
   },
   {
    "id": "ethereum",
-   "p": 1497,
-   "d": 1.5,
-   "w": 3
+   "p": 1454,
+   "d": -2.2,
+   "w": 2.2
   },
   {
    "id": "solana",
-   "p": 56.8,
-   "d": 1,
-   "w": 0.6
+   "p": 55.3,
+   "d": -1.9,
+   "w": 0.1
   },
   {
    "id": "nvidia",
@@ -28,32 +28,31 @@
   },
   {
    "id": "ripple",
-   "p": 0.7513,
-   "d": -0.3,
-   "w": 1.7
+   "p": 0.7287,
+   "d": -3.5,
+   "w": 1.2
   },
   {
    "id": "pepe",
-   "p": 0.000003588,
+   "p": 0.00000353,
    "d": -0.9,
-   "w": -6
+   "w": -5.9
   },
   {
    "id": "pax-gold",
-   "p": 108.5,
-   "d": 0,
-   "w": -0.8
+   "p": 107.8,
+   "d": -0.8,
+   "w": -1.1
   }
  ],
  "market": {
-  "cap": 1908879527748,
-  "chg": 0.87,
-  "dom": 52.9,
-  "vol": 33917327772,
-  "note": "Posnetek: 27. 12. 2026 ob 19:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1853632457177,
+  "chg": -1.63,
+  "dom": 52.5,
+  "vol": 45175439116,
+  "note": "Posnetek: 28. 12. 2026 ob 07:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
-  10,
   11,
   19,
   12,
@@ -82,16 +81,17 @@
   13,
   15,
   15,
-  16
+  16,
+  13
  ],
  "event": {
   "label": "Sreda, 30. 12., ob 20:00",
   "title": "Fed objavi zapisnik decembrske seje",
-  "text": "Trg že računa z veliko verjetnostjo januarskega dviga obrestne mere, zato bodo vlagatelji v zapisniku iskali potrditev ali namige o nasprotnem."
+  "text": "Trg po podatkih CME ocenjuje verjetnost januarskega dviga obrestne mere na okoli 85 %, zato bodo vlagatelji v zapisniku iskali potrditev ali namige o nasprotnem."
  },
  "nvidia": {
-  "title": "NVIDIA na božični večer zaprla okoli 0,7 % višje, pri 141,8 $",
-  "note": "Zaključni tečaj skrajšanega trgovanja 24. 12. 2026 (vir: Kiplinger, Global Eye 24). Ameriške borze so bile 25. 12. zaprte, med vikendom ni trgovanja, naslednje bo v ponedeljek, 28. 12. Premakni miško ali prst po grafu.",
+  "title": "Zakon o omejitvi izvoza čipov na Kitajsko postaja veljaven, terminske pogodbe za Nasdaq nižje",
+  "note": "Zadnji zaključni tečaj: 24. 12. 2026 (vir: Kiplinger). Borze so bile ob praznikih in vikendu zaprte, trgovanje se znova začne danes, 28. 12., ob 15:30 po našem času. Premakni miško ali prst po grafu.",
   "history": [
    [
     "24. 11.",
@@ -188,160 +188,103 @@
   ],
   "cap": "okoli 3,4 bilijona $ (vir: StockAnalysis)",
   "why": [
-   "Delnica je v skrajšanem prazničnem trgovanju 24. 12. pridobila okoli 0,7 % in zaprla pri približno 141,8 $. Rasla je skupaj s celotnim trgom, ki ga je dvignilo podaljšanje trgovinskega premirja med ZDA in Kitajsko do 10. julija 2027. Na božič so bile borze zaprte.",
-   "Predsednik Trump je potrdil, da bo podpisal zakon, ki omejuje prodajo najzmogljivejših čipov za umetno inteligenco Kitajski, Kitajska pa je zagrozila s protiukrepi. To ostaja glavno tveganje za NVIDIO, delnica pa je še vedno precej pod 52-tedenskim vrhom pri 243 $."
+   "Trump je napovedal, da zakona o strožjih omejitvah prodaje zmogljivih čipov za umetno inteligenco Kitajski ne bo podpisal, a ga bo pustil, da postane veljaven. V Aziji so zato v ponedeljek zjutraj padale delnice proizvajalcev čipov, borzi v Seulu in Tajpeju sta izgubili več kot 1 %, terminske pogodbe za Nasdaq pa okoli 0,6 %.",
+   "Pred praznikom je delnica NVIDIE zaprla pri približno 141,8 $, kar je precej pod 52-tedenskim vrhom pri 243 $. Danes bo prvič vidno, kako se delnica na ameriški borzi odzove na novi zakon in morebitne kitajske protiukrepe."
   ],
   "sources": [
    {
+    "name": "Business Standard (Reuters)",
+    "url": "https://www.business-standard.com/markets/news/global-stocks-hesitant-as-us-bill-to-curb-china-s-chip-access-casts-shadow-126122800058_1.html"
+   },
+   {
+    "name": "Kuwait Times",
+    "url": "https://kuwaittimes.com/article/56297/business/asian-chip-stocks-sink-as-trump-lets-export-bill-become-law/"
+   },
+   {
     "name": "Kiplinger",
     "url": "https://www.kiplinger.com/investing/stocks/s-and-p-500-takes-off-on-a-christmas-eve-flight-stock-market-today"
-   },
-   {
-    "name": "Unusual Whales",
-    "url": "https://unusualwhales.com/news/stock-market-close-christmas-eve-trade-truce-2026-12-24"
-   },
-   {
-    "name": "StockTitan",
-    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
    }
   ]
  },
- "newsDate": "Današnje novice, 27. decembra, z viri.",
+ "newsDate": "Današnje novice, 28. decembra, z viri.",
  "news": [
+  {
+   "k": [
+    "nvidia"
+   ],
+   "cat": "Regulacija",
+   "h": "Zakon o omejitvi izvoza čipov bo postal veljaven brez Trumpovega podpisa",
+   "x": "Delnice proizvajalcev čipov so v Aziji padle, terminske pogodbe za Nasdaq pa so bile zjutraj nižje za okoli 0,6 %.",
+   "src": "Business Standard (Reuters)",
+   "url": "https://www.business-standard.com/markets/news/global-stocks-hesitant-as-us-bill-to-curb-china-s-chip-access-casts-shadow-126122800058_1.html"
+  },
+  {
+   "k": [
+    "bitcoin",
+    "nvidia"
+   ],
+   "cat": "Trg",
+   "h": "Bitcoin po novici o čipih pod 48.500 $",
+   "x": "Bitcoin je v azijskem trgovanju izgubil okoli 2 %, sočasno z objavo, da bo zakon o čipih postal veljaven.",
+   "src": "Shattered (po CoinDesku)",
+   "url": "https://shattered.io/bitcoin-under-48500-trump-china-chip-curbs-law-without-signing-dec-28/"
+  },
+  {
+   "k": [
+    "ethereum",
+    "ripple",
+    "solana"
+   ],
+   "cat": "Trg",
+   "h": "Večji kovanci nižje, XRP izgubil največ",
+   "x": "Eter je padel za okoli 1,4 %, XRP za okoli 2,9 % in Solana za okoli 1,2 %, prisilno zaprtih pa je bilo za okoli 132 milijonov $ pozicij, večinoma stav na rast.",
+   "src": "TokenPost",
+   "url": "https://www.tokenpost.com/news/investing/82840"
+  },
+  {
+   "k": [
+    "bitcoin"
+   ],
+   "cat": "Bitcoin",
+   "h": "Konec leta je za bitcoin pogosto šibek",
+   "x": "Bitcoin je od božičnega vrha pri okoli 50.700 $ izgubil približno 4 %, med božičem in novim letom pa je padel v sedmih od zadnjih desetih let.",
+   "src": "FinScans",
+   "url": "https://finscans.com/news/2026/12/28/bitcoin-slips-to-48500-as-historical-year-end-weakness"
+  },
   {
    "k": [
     "bitcoin",
     "ethereum"
    ],
-   "cat": "Trg",
-   "h": "Mirna nedelja: bitcoin tik pod 50.000 $",
-   "x": "Bitcoin se je v nedeljo gibal med približno 49.000 in 50.000 $, eter pa okoli 1.590 $, oba sta bila v 24 urah višje za slab odstotek.",
-   "src": "News Today World",
-   "url": "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/"
-  },
-  {
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "ripple",
-    "solana"
-   ],
    "cat": "ETF",
-   "h": "Iz bitcoin in ether ETF-jev letos odteklo 9,27 milijarde $",
-   "x": "Ameriški ETF-ji za bitcoin in eter so leto 2026 doslej sklenili z neto odlivi, skladi za XRP in Solano pa so skupaj pritegnili okoli 1,2 milijarde $ prilivov.",
-   "src": "Cointribune",
-   "url": "https://www.cointribune.com/en/crypto-etfs-bitcoin-and-ethereum-shed-9-27b-while-xrp-and-solana-hold-firm/"
-  },
-  {
-   "k": [
-    "solana"
-   ],
-   "cat": "Solana",
-   "h": "Solana spet nad 60 $",
-   "x": "SOL je popoldne presegel 60 $, pri tem pa so večino od okoli 2,3 milijona $ prisilnih zaprtij pozicij utrpeli tisti, ki so stavili na rast.",
-   "src": "The Currency Analytics",
-   "url": "https://thecurrencyanalytics.com/altcoins/solana-reclaims-60-longs-dominate-liquidations-316867"
-  },
-  {
-   "k": [
-    "ethereum",
-    "bitcoin",
-    "solana"
-   ],
-   "cat": "Trg",
-   "h": "Na terminskih trgih prevladujejo stave na rast",
-   "x": "Odprte pozicije pri etru so v dnevu zrasle za skoraj 4 % na okoli 4,5 milijarde $, pri Solani pa ima stave na rast skoraj tri četrtine računov.",
-   "src": "TokenPost",
-   "url": "https://www.tokenpost.com/news/investing/82627"
-  },
-  {
-   "k": [
-    "solana"
-   ],
-   "cat": "Solana",
-   "h": "Soustanovitelj Solane ne pričakuje obrata Feda v 2027",
-   "x": "Anatoly Yakovenko meni, da Fed prihodnje leto ne bo zniževal obrestnih mer, hkrati pa ostaja pri napovedi, da bodo stabilni kovanci dosegli 1 bilijon $ (zdaj okoli 278 milijard $).",
-   "src": "crypto.news",
-   "url": "https://crypto.news/solana-co-founder-anatoly-yakovenko-2027-predictions/"
+   "h": "Prilivi v ETF-je pred božičem, rudarska težavnost nižje",
+   "x": "Bitcoin ETF-ji so 24. 12. pritegnili okoli 282 milijonov $, ether ETF-ji okoli 36 milijonov $, težavnost rudarjenja bitcoina pa se je znižala za skoraj 6 %.",
+   "src": "CoinGabbar",
+   "url": "https://www.coingabbar.com/en/crypto-news-dec-28-market-signals-traders-may-be-missing"
   },
   {
    "k": [
     "pax-gold"
    ],
    "cat": "Zlato",
-   "h": "Zlato pred zapisnikom Feda okoli 3.636 $",
-   "x": "Unča zlata je skrajšani teden sklenila pri približno 3.636 $, vlagatelji pa čakajo sredin zapisnik Feda, ki bi lahko vplival na pričakovanja o obrestnih merah.",
-   "src": "FX Leaders",
-   "url": "https://www.fxleaders.com/news/2026/12/27/gold-price-forecast-xau-usd-holds-3598-pivot-ahead-of-fed-minutes/"
+   "h": "Zlato padlo za 1 %, na poti do najslabšega leta od 2013",
+   "x": "Unča zlata je zjutraj stala okoli 3.604 $, letos je nižje za več kot 16 %, pritiska pa jo pričakovanje januarskega dviga obrestne mere.",
+   "src": "Business Recorder (Reuters)",
+   "url": "https://www.brecorder.com/news/40455588/gold-drops-1-as-fed-rate-hike-bets-firm-dollar-weigh"
   },
   {
    "k": [
-    "nvidia"
+    "ethereum",
+    "bitcoin"
    ],
-   "cat": "Borza",
-   "h": "Ameriške borze so teden sklenile v plusu",
-   "x": "Indeks S&P 500 je v prazničnem tednu pridobil okoli 1,8 %, Dow Jones pa se je vrnil nad 50.000 točk; naslednji teden bodo borze odprte le štiri dni.",
-   "src": "The Cryptonomist",
-   "url": "https://en.cryptonomist.ch/2026/12/27/fed-meeting-minutes/"
-  },
-  {
-   "k": [
-    "nvidia"
-   ],
-   "cat": "Regulacija",
-   "h": "Zakon o omejitvi izvoza čipov ostaja v ospredju",
-   "x": "Trump je napovedal, da bo zakon podpisal, a časovnica in podrobnosti še niso znane, kar za proizvajalce čipov pomeni negotovost.",
+   "cat": "Trg",
+   "h": "Široka korekcija, najbolj padajo projekti druge plasti",
+   "x": "Sektor omrežij druge plasti na Ethereumu je v 24 urah izgubil skoraj 3 %, meme kovanci pa okoli 1,4 %.",
    "src": "KuCoin News",
-   "url": "https://kucoin.com/news/flash/next-week-macro-outlook-fed-minutes-chip-export-bill-and-ukraine-russia-ceasefire"
+   "url": "https://www.kucoin.com/news/flash/crypto-market-sees-broad-correction-layer2-sector-drops-2-92"
   }
  ],
  "posts": [
-  {
-   "t": "20:00",
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "solana",
-    "ripple",
-    "pepe",
-    "pax-gold"
-   ],
-   "h": "Nedeljski večer: bitcoin in eter rahlo višje, Solana spet nad 60 $",
-   "o": [
-    "Bitcoin je v 24 urah višje za okoli 1,2 %, v tednu pa za okoli 6,5 %",
-    "Solana je v dolarjih spet presegla 60 $, skladi za XRP in Solano pa so letos pritegnili okoli 1,2 milijarde $",
-    "Indeks strahu in pohlepa je pri 16, najvišje v zadnjem mesecu"
-   ],
-   "p": [
-    "Iz bitcoin in ether ETF-jev je letos neto odteklo okoli 9,3 milijarde $",
-    "PEPE je v tednu nižje za okoli 6 %, indeks pri 16 pa še vedno pomeni skrajni strah",
-    "Trg pričakuje januarski dvig obrestne mere, kar običajno bremeni kripto in zlato"
-   ],
-   "m": "Dan se končuje z zmernimi dobički ob tankem prazničnem trgovanju. V novem tednu bosta za smer pomembna ponedeljkovo odprtje borz in sredin zapisnik Feda."
-  },
-  {
-   "t": "15:00",
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "solana",
-    "ripple",
-    "pepe",
-    "pax-gold"
-   ],
-   "h": "Mirna nedelja: bitcoin drži tedenski dobiček, PEPE nadaljuje padec",
-   "o": [
-    "Bitcoin je v 7 dneh višje za okoli 6 % in se v dolarjih približuje 50.000 $",
-    "Ameriški bitcoin ETF-ji so na božični večer zabeležili okoli 282 milijonov $ prilivov",
-    "Indeks strahu in pohlepa je pri 16, najvišje v zadnjem mesecu"
-   ],
-   "p": [
-    "Indeks pri 16 še vedno pomeni skrajni strah",
-    "PEPE je v 24 urah nižje za okoli 3,6 %, v tednu pa za več kot 7 %",
-    "Trg pričakuje januarski dvig obrestne mere, kar običajno bremeni kripto in zlato"
-   ],
-   "m": "Popoldne prinaša le majhne premike, saj je ob vikendu in praznikih trgovanja malo. Večja nihanja so možna ob sredini objavi zapisnika Feda."
-  },
   {
    "t": "08:00",
    "k": [
@@ -350,20 +293,21 @@
     "solana",
     "ripple",
     "pepe",
-    "pax-gold"
+    "pax-gold",
+    "nvidia"
    ],
-   "h": "Nedeljsko jutro: bitcoin miruje pri okoli 46.000 €, strah se rahlo umirja",
+   "h": "Ponedeljkovo jutro: zakon o čipih potisnil trge navzdol, bitcoin pod 46.000 €",
    "o": [
-    "Bitcoin je v 7 dneh višje za skoraj 6 %, eter pa v 24 urah za okoli 1 %",
-    "Indeks strahu in pohlepa se je dvignil s 15 na 16, najvišje v zadnjem mesecu",
-    "Ameriške borze so prejšnji teden pridobile, Dow Jones je spet nad 50.000 točk"
+    "Bitcoin je kljub padcu v 7 dneh še vedno višje za okoli 5 %",
+    "Bitcoin ETF-ji so pred božičem pritegnili okoli 282 milijonov $ novih sredstev",
+    "Težavnost rudarjenja se je znižala, kar rudarjem olajša delo"
    ],
    "p": [
-    "Indeks pri 16 še vedno pomeni skrajni strah",
-    "Bitcoin je letos nižje za okoli 43 %, XRP in Solana pa za več kot polovico",
-    "Trg pričakuje januarski dvig obrestne mere, kar običajno bremeni tvegane naložbe in zlato"
+    "Bitcoin je v 24 urah nižje za okoli 2,4 %, XRP pa za okoli 3,5 %",
+    "Indeks strahu in pohlepa je padel s 16 na 13, kar pomeni skrajni strah",
+    "Zlato je padlo za okoli 1 %, trg pa z okoli 85 % verjetnostjo pričakuje januarski dvig obrestne mere"
    ],
-   "m": "Vikend je miren, a pravi preizkus bo zapisnik Feda v sredo. Ob tankem prazničnem trgovanju so možni hitri premiki v obe smeri."
+   "m": "Novi teden se začenja previdno, saj so tvegane naložbe po novici o čipih pod pritiskom. Pomembna bosta današnje odprtje ameriških borz in sredin zapisnik Feda."
   }
  ]
 }
