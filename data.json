@@ -1,59 +1,58 @@
 {
- "updated": "2026-12-29T19:50:00+01:00",
- "snapshot": "29. 12. 2026 ob 19:40 · vir: CoinPaprika",
+ "updated": "2026-12-30T07:50:00+01:00",
+ "snapshot": "30. 12. 2026 ob 07:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 44964,
-   "d": -1.1,
-   "w": 6.3
+   "p": 45698,
+   "d": -0.5,
+   "w": 3.3
   },
   {
    "id": "ethereum",
-   "p": 1441,
-   "d": -0.5,
-   "w": 4.4
+   "p": 1477,
+   "d": 0.3,
+   "w": 3.5
   },
   {
    "id": "solana",
-   "p": 55.47,
+   "p": 56.45,
    "d": 0.1,
-   "w": 3.0
+   "w": 2.5
   },
   {
    "id": "nvidia",
-   "p": 140.36,
-   "d": -1.1,
-   "w": 4.0
+   "p": 140.11,
+   "d": -1.2,
+   "w": 3.8
   },
   {
    "id": "ripple",
-   "p": 0.7014,
-   "d": -1.7,
-   "w": 1.2
+   "p": 0.709,
+   "d": -1.2,
+   "w": -1.6
   },
   {
    "id": "pepe",
-   "p": 3.49e-06,
-   "d": 0.5,
-   "w": -3.8
+   "p": 0.00000359,
+   "d": 1.3,
+   "w": -0.6
   },
   {
    "id": "pax-gold",
-   "p": 106.76,
-   "d": -0.7,
-   "w": -0.6
+   "p": 107.32,
+   "d": -1.3,
+   "w": -0.5
   }
  ],
  "market": {
-  "cap": 1837633405215,
-  "chg": -0.8,
-  "dom": 52.4,
-  "vol": 51521727414,
-  "note": "Posnetek: 29. 12. 2026 ob 19:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1866684927093,
+  "chg": -0.3,
+  "dom": 52.5,
+  "vol": 53484043481,
+  "note": "Posnetek: 30. 12. 2026 ob 07:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
-  19,
   12,
   12,
   13,
@@ -82,21 +81,18 @@
   15,
   16,
   13,
-  12
+  12,
+  10
  ],
  "event": {
-  "label": "Jutri ob 20:00",
+  "label": "Danes ob 20:00",
   "title": "Fed objavi zapisnik decembrske seje",
-  "text": "Zapisnik seje, na kateri je Fed dvignil obrestno mero na 4,00–4,25 %, bo pokazal, kako odločni so člani glede novih dvigov v letu 2027, kar vpliva na zlato, delnice in kriptovalute."
+  "text": "Zapisnik bo pokazal, kako odločni so člani Feda glede novih dvigov obrestne mere v letu 2027, kar lahko premakne zlato, delnice in kriptovalute."
  },
  "nvidia": {
-  "title": "NVIDIA v torek nižje za okoli 1 % pri 140,36 $, čipi pod pritiskom pred zakonom o izvozu",
-  "note": "Cena 140,36 $ je tečaj med trgovanjem 29. 12. ob 18:42 po našem času (vir: CoinGlass); dan še ni končan. Ponedeljkov zaključni tečaj je bil 141,85 $. Premakni miško ali prst po grafu.",
+  "title": "NVIDIA v torek zaprla 1,2 % nižje pri 140,11 $, dva dni pred začetkom zakona o izvozu čipov",
+  "note": "Cena 140,11 $ je zaključni tečaj v torek, 29. 12. (vir: StockAnalysis). Po zaprtju borze je bila delnica pri okoli 139,84 $. Premakni miško ali prst po grafu.",
   "history": [
-   [
-    "27. 11.",
-    150.49
-   ],
    [
     "30. 11.",
     152.55
@@ -179,86 +175,85 @@
    ],
    [
     "29. 12.",
-    140.36
+    140.11
    ]
   ],
   "range": [
    118.25,
    243.37
   ],
-  "cap": "okoli 3,37 bilijona $ (ocena po torkovi ceni; vir: StockAnalysis, CoinGlass)",
+  "cap": "okoli 3,4 bilijona $ (ocena po zaključnem tečaju 29. 12.)",
   "why": [
-   "Delnica je v torek popoldne nižje za okoli 1 % in se giblje med 139,95 in 143,15 $. Delnice proizvajalcev čipov so pod pritiskom, ker bo 1. januarja začel veljati zakon o nadzoru izvoza čipov, ki ga Trump ne bo podpisal, a ga tudi ne bo zavrnil. Prodaja čipov kupcem, povezanim s Kitajsko, je s tem močno omejena.",
-   "Tehnični analitik pri Benzingi opaža, da se je delnica ustavila pri okoli 144 $, kjer je bila prej opora. Pregledi leta poudarjajo, da je NVIDIA letos prodala rekordno količino čipov za umetno inteligenco, a je delnica zaradi preiskav in težav s Kitajsko v letu 2026 izgubila več kot tretjino vrednosti."
+   "Delnica je v torek izgubila 1,23 % in zaprla pri 140,11 $, potem ko se je čez dan gibala med 139,33 in 143,15 $. V primerjavi s ponedeljkom 22. 12. je še vedno višje za okoli 4 %.",
+   "Proizvajalci čipov so pod pritiskom, ker 1. januarja začne veljati zakon, ki prepoveduje licence za prodajo najzmogljivejših čipov za umetno inteligenco na Kitajsko. Predstavniški dom ga je sprejel soglasno, s 331 glasovi proti 0."
   ],
   "sources": [
    {
-    "name": "CoinGlass",
-    "url": "https://www.coinglass.com/stocks/NVDA"
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/stocks/nvda/history/"
    },
    {
-    "name": "Benzinga",
-    "url": "https://www.benzinga.com/trading-ideas/technicals/26/12/64481276/stock-of-the-day-is-this-the-top-for-nvidia"
-   },
-   {
-    "name": "The Motley Fool",
-    "url": "https://www.fool.com/investing/breakfast-news/2026/12/29/breakfast-news/"
+    "name": "StockAnalysis News",
+    "url": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law"
    }
   ]
  },
- "newsDate": "Današnje novice, 29. decembra, z viri.",
+ "newsDate": "Današnje novice, 30. decembra, z viri.",
  "news": [
   {
    "k": [
     "bitcoin",
     "ethereum",
+    "solana",
     "ripple"
    ],
    "cat": "Trg",
-   "h": "Bitcoin zvečer spet pod 48.500 $",
-   "x": "Bitcoin je čez dan za kratek čas padel pod 48.000 $, eter in XRP pa sta izgubila okoli 2–3 %; v 24 urah je bilo likvidiranih za okoli 209 milijonov $ pozicij.",
-   "src": "The Crypto Basic",
-   "url": "https://thecryptobasic.com/2026/12/29/tcb-daily-edition-what-happened-in-crypto-on-december-29-2026/"
+   "h": "Bitcoin zjutraj okoli 48.000 $, ker donosi obveznic presegajo 5 %",
+   "x": "Bitcoin je zdrsnil za okoli 2 % do tik pod 48.000 $, XRP je pri okoli 0,75 $, eter in solana pa sta izgubila 1–2 %.",
+   "src": "Cryptowisser",
+   "url": "https://www.cryptowisser.com/news/bitcoin-falls-below-48k-as-treasury-yields-top-5/"
   },
   {
    "k": [
-    "bitcoin"
+    "bitcoin",
+    "ethereum"
    ],
    "cat": "ETF",
-   "h": "Bitcoin ETF-ji tretji dan zapored s prilivi",
-   "x": "V ponedeljek je v ameriške bitcoin ETF-je priteklo okoli 148 milijonov $, a je letni neto odliv še vedno okoli 7,4 milijarde $.",
-   "src": "The Crypto Basic",
-   "url": "https://thecryptobasic.com/2026/12/29/tcb-daily-edition-what-happened-in-crypto-on-december-29-2026/"
+   "h": "Bitcoin ETF-ji s prilivom, eter ETF-ji z manjšim odlivom",
+   "x": "V ponedeljek je v ameriške bitcoin ETF-je priteklo okoli 148 milijonov $, iz eter ETF-jev pa je odteklo okoli 10 milijonov $.",
+   "src": "KuCoin News",
+   "url": "https://www.kucoin.com/news/flash/us-bitcoin-etfs-see-147-8m-net-inflow-ethereum-etfs-record-9-7m-net-outflow-on-dec-29"
   },
   {
    "k": [
-    "bitcoin"
+    "ethereum",
+    "ripple"
    ],
-   "cat": "Varnost",
-   "h": "Brazilska borza Brasil Bitcoin ustavila dostop po sumu vdora",
-   "x": "Po ocenah varnostnih analitikov je bilo odtujenih okoli 6,7 milijona $, izgube pa še niso uradno potrjene.",
+   "cat": "Trg",
+   "h": "Eter in XRP tretji dan nižje",
+   "x": "Eter je v torek zaprl pri okoli 1.536 $, XRP pa pri okoli 0,75 $, kar je njegov četrti nižji zaključek po božiču.",
    "src": "The Crypto Basic",
-   "url": "https://thecryptobasic.com/2026/12/29/tcb-daily-edition-what-happened-in-crypto-on-december-29-2026/"
+   "url": "https://thecryptobasic.com/2026/12/30/crypto-price-analysis-eth-xrp-hype-aave-and-strk-dec-30-xrp-falls-below-0-75-as-aave-drops-under-90-and-starknet-gains-13-in-24-hours/"
   },
   {
    "k": [
     "ripple"
    ],
    "cat": "XRP",
-   "h": "Na borze priteka manj XRP kot novembra",
-   "x": "V zadnjih 30 dneh je na borze priteklo okoli 4,3 milijarde XRP, novembra pa več kot 4,6 milijarde, kar lahko pomeni manjši pritisk prodaje.",
-   "src": "The Crypto Basic",
-   "url": "https://thecryptobasic.com/2026/12/29/tcb-daily-edition-what-happened-in-crypto-on-december-29-2026/"
+   "h": "Ob koncu leta se sprosti 1 milijarda XRP iz depozita",
+   "x": "Kot vsak mesec se iz Ripplovega depozita sprosti milijarda XRP, del se navadno znova zaklene; XRP ETF-ji imajo decembra okoli 32 milijonov $ odlivov.",
+   "src": "TradingNEWS",
+   "url": "https://www.tradingnews.com/news/xrp-price-forecast-xrp-usd-slides-to-0-7526-close-over-0-7934-opens-0-83-usd-target-before-escrow-unlock"
   },
   {
    "k": [
-    "bitcoin"
+    "pax-gold"
    ],
-   "cat": "Regulacija",
-   "h": "Kazahstan dodaja izrudarjene bitcoine v državno rezervo",
-   "x": "Država je začela v svojo kripto rezervo prenašati doma izrudarjene bitcoine, količine pa ni razkrila.",
-   "src": "The Crypto Basic",
-   "url": "https://thecryptobasic.com/2026/12/29/tcb-daily-edition-what-happened-in-crypto-on-december-29-2026/"
+   "cat": "Zlato",
+   "h": "Zlato blizu najnižje ravni v več kot mesecu dni",
+   "x": "Unča zlata stane okoli 3.554 $; zlato je letos nižje za več kot 17 % in pred zapisnikom Feda ostaja pod pritiskom pričakovanj novih dvigov obrestnih mer.",
+   "src": "Business Recorder (Reuters)",
+   "url": "https://www.brecorder.com/news/40455983/gold-hovers-near-more-than-one-month-low-ahead-of-fed-minutes"
   },
   {
    "k": [
@@ -266,99 +261,56 @@
     "ethereum"
    ],
    "cat": "Regulacija",
-   "h": "EU od 7. januarja prepoveduje posle s kripto ponudniki iz Kirgizistana",
-   "x": "Prepoved je del 22. paketa sankcij proti Rusiji in je povezana z rubeljskim stabilnim kovancem A7A5.",
-   "src": "CryptoTicker",
-   "url": "https://cryptoticker.io/en/crypto-market-december-29-2026/"
+   "h": "Sodišče ustavilo odobritve izvedenih kripto izdelkov na delnice",
+   "x": "Ameriška sodnica je začasno zadržala novembrske odobritve CFTC za trajne pogodbe na posamezne delnice, CFTC pa napoveduje pritožbo.",
+   "src": "CoinGabbar",
+   "url": "https://www.coingabbar.com/en/crypto-news-dec-30-why-traders-are-watching-the-market-closely"
   },
   {
    "k": [
-    "pax-gold"
+    "bitcoin",
+    "ethereum",
+    "ripple"
    ],
-   "cat": "Zlato",
-   "h": "Zlato pred zapisnikom Feda rahlo višje",
-   "x": "Terminske pogodbe za zlato so se dvignile na okoli 3.629 $ za unčo, saj je dolar nekoliko oslabel, višji donosi obveznic pa omejujejo rast.",
-   "src": "Invezz",
-   "url": "https://invezz.com/news/2026/12/29/gold-price-today-rebounds-ahead-of-fed-minutes/"
+   "cat": "Makro",
+   "h": "Delnice in kripto pred zapisnikom Feda rahlo nižje",
+   "x": "Indeks S&P 500 je v torek izgubil 0,34 %, Nasdaq 0,61 %, v kripto trgu pa je bilo v 24 urah likvidiranih za več kot 225 milijonov $ pozicij.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64496041/bitcoin-ethereum-xrp-dogecoin-crypto-market-15"
   },
   {
    "k": [
     "nvidia"
    ],
    "cat": "Delnice",
-   "h": "NVIDIA v torek nižje za okoli 1 %",
-   "x": "Delnica se je popoldne gibala okoli 140 $, saj delnice proizvajalcev čipov pred začetkom veljave zakona o izvozu ostajajo pod pritiskom.",
-   "src": "CoinGlass",
-   "url": "https://www.coinglass.com/stocks/NVDA"
+   "h": "NVIDIA v torek zaprla 1,2 % nižje",
+   "x": "Delnica je zaprla pri 140,11 $, saj proizvajalci čipov ostajajo pod pritiskom pred zakonom o izvozu čipov, ki začne veljati 1. januarja.",
+   "src": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/nvda/history/"
   }
  ],
  "posts": [
-  {
-   "t": "20:00",
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "ripple",
-    "pax-gold",
-    "nvidia"
-   ],
-   "h": "Torkov večer: kripto trg znova nekoliko nižje, strah ostaja skrajen",
-   "o": [
-    "Bitcoin ETF-ji so imeli tretji dan zapored prilive, v ponedeljek okoli 148 milijonov $",
-    "Bitcoin je v 7 dneh še vedno višje za okoli 6 %, eter za okoli 4 %",
-    "Na borze v zadnjem mesecu priteka manj XRP kot novembra"
-   ],
-   "p": [
-    "Indeks strahu in pohlepa ostaja pri 12, kar pomeni skrajni strah",
-    "Bitcoin je čez dan za kratek čas padel pod 48.000 $, XRP je v 24 urah nižje za okoli 1,7 %",
-    "NVIDIA je nižje za okoli 1 %, brazilska borza Brasil Bitcoin pa je ustavila dostop po sumu vdora"
-   ],
-   "m": "Trg je ob koncu dneva nekoliko šibkejši, razpoloženje pa ostaja zelo previdno. Jutrišnji zapisnik Feda in zakon o čipih, ki začne veljati 1. januarja, lahko prineseta večja nihanja."
-  },
-  {
-   "t": "15:00",
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "ripple",
-    "pax-gold",
-    "nvidia"
-   ],
-   "h": "Torkovo popoldne: kripto trg miruje, vse oči na Fedu",
-   "o": [
-    "Eter in solana sta v 24 urah višje za okoli 1 %, bitcoin pa je v 7 dneh še vedno višje za okoli 7 %",
-    "Zlato se je pred zapisnikom Feda dvignilo na okoli 3.629 $ za unčo",
-    "NVIDIA je kljub zakonu o izvozu čipov ponedeljek končala skoraj nespremenjena"
-   ],
-   "p": [
-    "Indeks strahu in pohlepa ostaja pri 12, kar pomeni skrajni strah",
-    "Bitcoin ETF-ji so letos zabeležili rekordni neto odliv, XRP je v 24 urah nižje za okoli 1,4 %",
-    "Pričakovanja novih dvigov obrestnih mer pri Fedu in višji donosi obveznic ostajajo pritisk za trge"
-   ],
-   "m": "Po jutranjem okrevanju se je kripto trg umiril, razpoloženje pa ostaja zelo previdno. Jutrišnji zapisnik Feda bi lahko vplival na vsa sredstva, zato so večja nihanja možna."
-  },
   {
    "t": "08:00",
    "k": [
     "bitcoin",
     "ethereum",
-    "solana",
     "ripple",
     "pax-gold",
     "nvidia"
    ],
-   "h": "Torkovo jutro: kripto trg si rahlo opomore, strah ostaja skrajen",
+   "h": "Sredino jutro: trgi previdni pred večernim zapisnikom Feda",
    "o": [
-    "Bitcoin je v 24 urah višje za okoli 2 %, solana za okoli 3 %, v 7 dneh pa je bitcoin višje za okoli 9 %",
-    "Bitcoin se je po nočnem padcu na 47.646 $ hitro vrnil k okoli 49.000 $",
-    "Zlato je zaradi šibkejšega dolarja rahlo okrevalo nad 3.600 $ za unčo"
+    "Bitcoin ETF-ji so v ponedeljek imeli okoli 148 milijonov $ prilivov, že tretji dan zapored",
+    "Bitcoin in eter sta v 7 dneh še vedno višje za okoli 3 %",
+    "NVIDIA je kljub torkovemu padcu v zadnjem tednu višje za okoli 4 %"
    ],
    "p": [
-    "Indeks strahu in pohlepa je padel na 12, kar pomeni skrajni strah",
-    "Mt. Gox je premaknil okoli 34.000 bitcoinov, bitcoin ETF-ji pa so na poti do prvega letnega odliva",
-    "NVIDIA ostaja pod pritiskom zaradi zakona o izvozu čipov na Kitajsko"
+    "Indeks strahu in pohlepa je padel na 10, kar pomeni skrajni strah",
+    "Donosi ameriških obveznic so nad 5 %, XRP je v 24 urah nižje za okoli 1 %, zlato pa je blizu najnižje ravni v več kot mesecu dni",
+    "Proizvajalci čipov so pod pritiskom pred zakonom o izvozu čipov, ki začne veljati 1. januarja"
    ],
-   "m": "Po ponedeljkovem padcu je kripto trg zjutraj nekoliko mirnejši, a razpoloženje ostaja zelo previdno. V tem tednu bosta pomembna zapisnik Feda in začetek veljave zakona o čipih 1. januarja."
+   "m": "Razpoloženje ostaja zelo previdno, saj visoki donosi obveznic in pričakovanja novih dvigov obrestnih mer pritiskajo na tvegana sredstva in zlato. Zapisnik Feda ob 20:00 lahko prinese večja nihanja."
   }
  ]
 }
