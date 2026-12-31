@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-31T14:55:00+01:00",
- "snapshot": "31. 12. 2026 ob 14:38 · vir: CoinPaprika",
+ "updated": "2026-12-31T19:45:00+01:00",
+ "snapshot": "31. 12. 2026 ob 19:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 47999,
-   "d": 4.1,
-   "w": 6.4
+   "p": 46507,
+   "d": 2.2,
+   "w": 2.8
   },
   {
    "id": "ethereum",
-   "p": 1544,
-   "d": 3.3,
-   "w": 5.8
+   "p": 1497,
+   "d": 2.2,
+   "w": 4.2
   },
   {
    "id": "solana",
-   "p": 59.03,
-   "d": 3.5,
-   "w": 4.7
+   "p": 56.02,
+   "d": 1.4,
+   "w": 0.1
   },
   {
    "id": "nvidia",
-   "p": 136.67,
-   "d": -2.5,
-   "w": -2.9
+   "p": 135.14,
+   "d": -1.1,
+   "w": -4.0
   },
   {
    "id": "ripple",
-   "p": 0.716,
-   "d": 0.6,
-   "w": -3.6
+   "p": 0.699,
+   "d": 0.0,
+   "w": -6.1
   },
   {
    "id": "pepe",
@@ -40,17 +40,17 @@
   },
   {
    "id": "pax-gold",
-   "p": 107.48,
-   "d": 0.5,
-   "w": -0.8
+   "p": 108.54,
+   "d": 2.0,
+   "w": 0.1
   }
  ],
  "market": {
-  "cap": 1929474414712,
-  "chg": 3.3,
-  "dom": 53,
-  "vol": 74152082417,
-  "note": "Posnetek: 31. 12. 2026 ob 14:35 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1876935106422,
+  "chg": 1.0,
+  "dom": 52.7,
+  "vol": 76645209350,
+  "note": "Posnetek: 31. 12. 2026 ob 19:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   12,
@@ -86,12 +86,12 @@
  ],
  "event": {
   "label": "Jutri, 1. januarja",
-  "title": "V ZDA začne veljati zakon o izvozu čipov",
-  "text": "Novi ameriški zakon prepoveduje prodajo NVIDIJINIH naprednejših čipov Blackwell na Kitajsko, zato bodo vlagatelji spremljali odziv proizvajalcev čipov v prvih dneh novega leta."
+  "title": "Borze zaprte, začnejo veljati nova pravila za čipe in baker",
+  "text": "Ameriške borze bodo na novoletni dan zaprte in se odprejo v ponedeljek, 4. januarja, ko bodo vlagatelji prvič lahko odreagirali na prepoved prodaje NVIDIJINIH čipov Blackwell na Kitajsko in nove carine na baker."
  },
  "nvidia": {
-  "title": "NVIDIA v sredo zaprla 2,5 % nižje, pri 136,67 $",
-  "note": "Zadnji zaključni tečaj: 136,67 $ (sreda, 30. 12., vir: BigGo Finance). V četrtek pred odprtjem borze okoli 135,7 $ oziroma 0,7 % nižje (Invezz). Premakni miško ali prst po grafu.",
+  "title": "NVIDIA zadnji trgovalni dan leta nižje, okoli 135 $",
+  "note": "Zadnja preverjena cena med trgovanjem: 135,14 $ (četrtek, 31. 12., ob 16:36 po slovenskem času, vir: The Cryptonomist), 1,1 % pod sredinim zaključkom 136,67 $. Borza se zapre ob 22:00. Premakni miško ali prst po grafu.",
   "history": [
    [
     "1. 12.",
@@ -176,6 +176,10 @@
    [
     "30. 12.",
     136.67
+   ],
+   [
+    "31. 12.",
+    135.14
    ]
   ],
   "range": [
@@ -184,21 +188,21 @@
   ],
   "cap": "okoli 3,3 bilijona $ (MarketBeat, 30. 12.)",
   "why": [
-   "Delnica je v sredo izgubila 3,44 $ oziroma okoli 2,5 % in zaprla pri 136,67 $. Ameriški borzni indeksi so padli že tretji dan zapored, v zadnjih sedmih dneh pa je NVIDIA nižje za okoli 3 %.",
-   "Vlagatelje skrbijo strogi zapisnik Feda, donosi 10-letnih obveznic nad 5 % in strah pred počasnejšim vlaganjem v umetno inteligenco. Z 1. januarjem začne veljati zakon, ki prepoveduje prodajo naprednejših čipov Blackwell na Kitajsko, analitiki pa omenjajo tudi NVIDIJINA visoka poroštva za podatkovne centre."
+   "Na zadnji trgovalni dan leta je delnica v prvih urah izgubila okoli 1 %, potem ko je v sredo padla za 2,5 %. Ameriški indeksi so nižje že četrti dan zapored, NVIDIA pa je letos nižje za okoli 27 %.",
+   "Vlagatelje skrbijo donosi 10-letnih obveznic nad 5 %, zapisnik Feda z napovedjo novih dvigov obrestnih mer in zakon, ki z 1. januarjem prepoveduje prodajo čipov Blackwell na Kitajsko. V Singapurju je podjetje Megaspeed obtoženo nezakonitega prenosa NVIDIJINIH čipov, kar znova odpira vprašanje izvoznih omejitev."
   ],
   "sources": [
    {
-    "name": "BigGo Finance",
-    "url": "https://finance.biggo.com/news/a415d2e9-53ab-4783-ac66-cad17a21e291"
+    "name": "The Cryptonomist",
+    "url": "https://en.cryptonomist.ch/2026/12/31/nvidia-stock-trades-135-14/"
    },
    {
-    "name": "Invezz",
-    "url": "https://invezz.com/news/2026/12/31/why-nvidia-amd-and-intel-stocks-are-falling-in-premarket-today/"
+    "name": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/31/nvidia-is-down-27-in-2026-as-the-megaspeed-chip-probe-hangs-over-the-stock-what-will-it-take-to-get-nvda-stock-back-to-175/"
    },
    {
-    "name": "Benzinga",
-    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64525811/whats-going-on-with-nvidia-stock-on-thursday-6"
+    "name": "Oninvest",
+    "url": "https://en.oninvest.com/article/u-s-stocks-opened-lower-in-the-final-trading-session-of-2026"
    }
   ]
  },
@@ -206,14 +210,33 @@
  "news": [
   {
    "k": [
-    "bitcoin",
-    "ethereum"
+    "nvidia"
    ],
-   "cat": "Trg",
-   "h": "Bitcoin nad 51.000 $, večina likvidacij na stavah na padec",
-   "x": "Bitcoin je ponoči dosegel okoli 51.500 $, v 24 urah je bilo za okoli 340 milijonov $ prisilno zaprtih stav na padec, ameriški bitcoin ETF-ji pa so v sredo zabeležili neto priliv okoli 53 milijonov $.",
-   "src": "crypto.news",
-   "url": "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/"
+   "cat": "Delnice",
+   "h": "Wall Street tudi zadnji dan leta v minusu",
+   "x": "Indeksi S&P 500, Dow in Nasdaq so po odprtju izgubili okoli 0,6 do 0,8 %, med večjimi poraženci sta NVIDIA in Micron, S&P 500 pa bo leto končal z okoli 6,5 % rasti.",
+   "src": "Oninvest",
+   "url": "https://en.oninvest.com/article/u-s-stocks-opened-lower-in-the-final-trading-session-of-2026"
+  },
+  {
+   "k": [
+    "nvidia"
+   ],
+   "cat": "Regulacija",
+   "h": "Singapur obtožil Megaspeed zaradi prenosa NVIDIJINIH čipov",
+   "x": "Obtožba zaradi nezakonitega prenosa čipov ponovno opozarja na tveganje izvoznih omejitev, delnica NVIDIA pa je letos nižje za okoli 27 %.",
+   "src": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/31/nvidia-is-down-27-in-2026-as-the-megaspeed-chip-probe-hangs-over-the-stock-what-will-it-take-to-get-nvda-stock-back-to-175/"
+  },
+  {
+   "k": [
+    "bitcoin"
+   ],
+   "cat": "ETF",
+   "h": "Bitcoin ob koncu težkega leta nekoliko okreva",
+   "x": "Bitcoin je v zadnjem dnevu dosegel najvišjo raven v skoraj štirih tednih, ameriški bitcoin ETF-ji pa so v petih trgovalnih dneh pridobili okoli 490 milijonov $, a je letos še vedno nižje za okoli 43 %.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/crypto/article/bitcoin-gets-some-year-end-relief-after-a-historically-brutal-2026-162432554.html"
   },
   {
    "k": [
@@ -227,23 +250,16 @@
   },
   {
    "k": [
-    "nvidia"
+    "ripple",
+    "solana",
+    "ethereum",
+    "bitcoin"
    ],
-   "cat": "Delnice",
-   "h": "NVIDIA pred odprtjem borze znova nižje",
-   "x": "Delnica je bila pred začetkom trgovanja okoli 0,7 % nižje pri približno 135,7 $, nižje so bile tudi AMD in Intel ter terminske pogodbe na ameriške indekse.",
-   "src": "Invezz",
-   "url": "https://invezz.com/news/2026/12/31/why-nvidia-amd-and-intel-stocks-are-falling-in-premarket-today/"
-  },
-  {
-   "k": [
-    "nvidia"
-   ],
-   "cat": "Delnice",
-   "h": "Pozornost na NVIDIJINA poroštva in kreditno oceno",
-   "x": "Analitiki opozarjajo na do 118 milijard $ poroštev za podatkovne centre in na decembrsko znižanje bonitetne ocene na AA-, cena zavarovanja pred neplačilom pa se je letos močno zvišala.",
+   "cat": "ETF",
+   "h": "XRP, solana in eter od začetka svojih ETF-jev močno nižje",
+   "x": "Od uvedbe ameriških ETF-jev je bitcoin višje za okoli 6 %, eter, XRP in solana pa so izgubili več kot polovico vrednosti, čeprav so ETF-ji za XRP in solano letos imeli prilive.",
    "src": "Benzinga",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64525811/whats-going-on-with-nvidia-stock-on-thursday-6"
+   "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64535074/xrp-solana-down-over-60-since-etf-debuts-but-bitcoin-holds-up"
   },
   {
    "k": [
@@ -259,24 +275,13 @@
   },
   {
    "k": [
-    "bitcoin",
-    "ethereum"
-   ],
-   "cat": "Varnost",
-   "h": "Vdor v Bittensor: soustanovitelj obljublja povračilo",
-   "x": "Iz omrežja Bittensor je bilo odtujenih za okoli 39 milijonov $ žetonov TAO, ki so v dnevu izgubili okoli 14 %, soustanovitelj pa je obljubil, da bo prizadetim uporabnikom žetone nadomestil.",
-   "src": "CryptoTicker",
-   "url": "https://cryptoticker.io/en/crypto-market-december-31-2026/"
-  },
-  {
-   "k": [
     "pax-gold"
    ],
    "cat": "Zlato",
-   "h": "Zlato najnižje v skoraj petih tednih",
-   "x": "Unča zlata je za kratek čas padla na okoli 3.513 $, saj močan dolar in visoki donosi obveznic zmanjšujejo njegovo privlačnost.",
-   "src": "KuCoin",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-31-2026"
+   "h": "Zlato se je po padcu nekoliko pobralo",
+   "x": "Unča zlata je bila v četrtek zjutraj okoli 3.550 $ oziroma 0,8 % višje, a je v zadnjem letu nižje za skoraj 18 %.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-31-110923931.html"
   },
   {
    "k": [
@@ -291,6 +296,27 @@
   }
  ],
  "posts": [
+  {
+   "t": "20:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "nvidia",
+    "pax-gold"
+   ],
+   "h": "Kripto ohranja del dviga, delnice končujejo leto v minusu",
+   "o": [
+    "Bitcoin in eter sta v 24 urah še vedno višje za okoli 2 %, bitcoin je dosegel najvišjo raven v skoraj štirih tednih",
+    "Ameriški bitcoin ETF-ji so v zadnjih petih trgovalnih dneh imeli neto priliv okoli 490 milijonov $",
+    "Zlato je čez dan pridobilo okoli 2 %"
+   ],
+   "p": [
+    "Dnevni dvig bitcoina se je od jutra skoraj prepolovil, XRP je v tednu nižje za okoli 6 %",
+    "NVIDIA je zadnji dan leta okoli 1 % nižje, ameriški indeksi padajo četrti dan zapored",
+    "Indeks strahu in pohlepa ostaja pri 19, v območju skrajnega strahu"
+   ],
+   "m": "Razpoloženje se je ob koncu leta nekoliko izboljšalo, a ostaja previdno. Ker so ameriške borze jutri zaprte, bo pravi odziv na nova pravila za čipe viden šele v ponedeljek."
+  },
   {
    "t": "15:00",
    "k": [
