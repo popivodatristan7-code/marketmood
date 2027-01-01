@@ -1,24 +1,24 @@
 {
- "updated": "2027-01-01T14:45:00+01:00",
- "snapshot": "1. 1. 2027 ob 14:40 · vir: CoinPaprika",
+ "updated": "2027-01-01T19:50:00+01:00",
+ "snapshot": "1. 1. 2027 ob 19:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 46956,
-   "d": -3,
-   "w": 1.9
+   "p": 46520,
+   "d": -0.5,
+   "w": 1
   },
   {
    "id": "ethereum",
-   "p": 1540,
-   "d": -1.1,
-   "w": 4.3
+   "p": 1531,
+   "d": 1.7,
+   "w": 4.2
   },
   {
    "id": "solana",
-   "p": 57.83,
-   "d": -2.4,
-   "w": 1.1
+   "p": 57.58,
+   "d": 2.4,
+   "w": 1.3
   },
   {
    "id": "nvidia",
@@ -29,28 +29,28 @@
   {
    "id": "ripple",
    "p": 0.712,
-   "d": -0.7,
-   "w": -6.5
+   "d": 1.6,
+   "w": -6.3
   },
   {
    "id": "pepe",
-   "p": 0.00000353,
-   "d": -4.1,
-   "w": -4
+   "p": 0.00000348,
+   "d": -1.8,
+   "w": -4.3
   },
   {
    "id": "pax-gold",
-   "p": 108.35,
-   "d": -0.2,
-   "w": 0.1
+   "p": 108.31,
+   "d": -0.1,
+   "w": -0.1
   }
  ],
  "market": {
-  "cap": 1896293393603,
-  "chg": -1.8,
-  "dom": 52.5,
-  "vol": 51297190257,
-  "note": "Posnetek: 1. 1. 2027 ob 14:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1886367856046,
+  "chg": 0.7,
+  "dom": 52.4,
+  "vol": 40872882353,
+  "note": "Posnetek: 1. 1. 2027 ob 19:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   13,
@@ -208,11 +208,43 @@
    "k": [
     "ripple"
    ],
-   "cat": "Trg",
-   "h": "Ripple ima na voljo novo milijardo XRP iz skrbniškega računa",
-   "x": "Z novim mesecem se je sprostila redna mesečna milijarda XRP v vrednosti skoraj 750 milijonov $, XRP pa se je gibal okoli 0,75 $ in je v tednu izgubil skoraj 9 %.",
+   "cat": "Omrežje",
+   "h": "XRP Ledger ob prehodu v novo leto aktiviral varnostno nadgradnjo",
+   "x": "Popravek fixCleanup3_5_0 je 31. decembra podprlo 33 od 35 validatorjev, šest lanskih predlogov, med njimi za posojila in zasebnost, pa še čaka na dovolj podpore.",
    "src": "crypto.news",
-   "url": "https://crypto.news/xrp-price-075-1-billion-escrow-release/"
+   "url": "https://crypto.news/xrp-ledger-security-upgrade-2027"
+  },
+  {
+   "k": [
+    "solana"
+   ],
+   "cat": "Trg",
+   "h": "Trgovanje z izvedenimi posli na Solani najnižje v treh letih",
+   "x": "Tedenski obseg terminskih pogodb na omrežju Solana je padel na okoli 1,7 milijarde $, kar je skoraj 20 % manj kot teden prej, SOL pa se je gibal okoli 60 $.",
+   "src": "PrimeXBT",
+   "url": "https://primexbt.com/news/solana-holds-60-as-weekly-perps-volume-falls-to-lowest-since-january-2024"
+  },
+  {
+   "k": [
+    "pax-gold"
+   ],
+   "cat": "Zlato",
+   "h": "Zlato v novo leto nad 3.500 $, po najslabšem letu od 2013",
+   "x": "Ob tankem prazničnem trgovanju je zlato pridobilo okoli 1,7 % na približno 3.590 $ za unčo, potem ko je lani izgubilo okoli 17 %.",
+   "src": "USAGOLD",
+   "url": "https://www.usagold.com/daily-precious-metals-market-report-january-1-2027/"
+  },
+  {
+   "k": [
+    "bitcoin",
+    "nvidia",
+    "pax-gold"
+   ],
+   "cat": "Makro",
+   "h": "Dražja nafta in višji donosi obveznic ob koncu leta",
+   "x": "Nafta Brent je zadnji dan leta poskočila za okoli 7 % na 90 $, donos 10-letnih ameriških obveznic pa se je dvignil na okoli 5,2 %, kar otežuje razmere za tvegane naložbe.",
+   "src": "Alertsify",
+   "url": "https://alertsify.com/blog/daily-briefing-2027-01-01"
   },
   {
    "k": [
@@ -229,49 +261,6 @@
   },
   {
    "k": [
-    "solana"
-   ],
-   "cat": "Omrežje",
-   "h": "Solana z rekordnim mesecem prenosov stablecoinov",
-   "x": "Omrežje je decembra zabeležilo rekordno število prenosov stablecoinov, v ameriške ETF-je za solano pa je 30. decembra priteklo okoli 5,4 milijona $.",
-   "src": "Coin Gabbar",
-   "url": "https://www.coingabbar.com/en/solana-news-stablecoin-record-quantum-tool"
-  },
-  {
-   "k": [
-    "ethereum",
-    "bitcoin",
-    "ripple"
-   ],
-   "cat": "Koledar",
-   "h": "Januar prinaša nadgradnjo Ethereuma in pomembne podatke iz ZDA",
-   "x": "Med ključnimi datumi meseca so poročilo o zaposlovanju 8. januarja, inflacija 13. januarja, nadgradnja Ethereuma Glamsterdam 26. januarja in odločitev Feda 27. januarja.",
-   "src": "CoinsProbe",
-   "url": "https://coinsprobe.com/january-2027-crypto-calendar-6-dates-that-could-shake-btc-eth-xrp/"
-  },
-  {
-   "k": [
-    "pax-gold"
-   ],
-   "cat": "Zlato",
-   "h": "Analitiki po lanskem padcu za zlato pričakujejo počasno okrevanje",
-   "x": "Zlato je lani s ravni nad 5.400 $ zdrsnilo proti 3.500 $ za unčo, večje banke pa za letos večinoma napovedujejo vrednosti med 4.200 in 4.650 $, ob novih dvigih obrestnih mer pa tudi nižje.",
-   "src": "FX Leaders",
-   "url": "https://www.fxleaders.com/news/2027/01/01/gold-faces-choppy-recovery-in-2027-after-historic-pullback/"
-  },
-  {
-   "k": [
-    "bitcoin",
-    "ethereum"
-   ],
-   "cat": "Makro",
-   "h": "Bitcoin v novo leto nižje zaradi napetosti okoli Irana",
-   "x": "Po poročilih, da ZDA razmišljajo o novih napadih na Iran, je nafta Brent poskočila za okoli 7 %, bitcoin pa je v 24 urah izgubil okoli 4 % in padel pod 50.000 $.",
-   "src": "crypto.news",
-   "url": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
-  },
-  {
-   "k": [
     "bitcoin"
    ],
    "cat": "Analiza",
@@ -279,6 +268,16 @@
    "x": "Po podatkih CryptoQuanta je bitcoin v zadnjih 25 dneh skoraj vsak dan zaključil pod t. i. realizirano ceno okoli 49.400 $, kot največje tveganje za leto 2027 pa analitiki navajajo zamudo pri kvantno varni nadgradnji.",
    "src": "The Crypto Times",
    "url": "https://www.cryptotimes.io/2027/01/01/bitcoin-enters-2027-near-49k-cryptoquant-projects-99k-price-with-post-quantum-caveat/"
+  },
+  {
+   "k": [
+    "ripple"
+   ],
+   "cat": "Trg",
+   "h": "Ripple ima na voljo novo milijardo XRP iz skrbniškega računa",
+   "x": "Z novim mesecem se je sprostila redna mesečna milijarda XRP v vrednosti skoraj 750 milijonov $, XRP pa se je gibal okoli 0,75 $ in je v tednu izgubil skoraj 9 %.",
+   "src": "crypto.news",
+   "url": "https://crypto.news/xrp-price-075-1-billion-escrow-release/"
   },
   {
    "k": [
@@ -292,6 +291,28 @@
   }
  ],
  "posts": [
+  {
+   "t": "20:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "solana",
+    "ripple",
+    "pax-gold"
+   ],
+   "h": "Kripto trg se zvečer stabilizira, razpoloženje ostaja prestrašeno",
+   "o": [
+    "Celotni kripto trg je v 24 urah rahlo v plusu (okoli 0,7 %), eter in solana sta višje za okoli 2 %",
+    "XRP Ledger je aktiviral varnostno nadgradnjo, XRP je v 24 urah višje za okoli 1,6 %",
+    "Zlato je v dolarjih ob praznikih pridobilo okoli 1,7 %"
+   ],
+   "p": [
+    "Bitcoin ostaja pod 50.000 $ in pod povprečno nakupno ceno imetnikov",
+    "Trgovanje z izvedenimi posli na Solani je najnižje v treh letih, kar kaže na manjše zanimanje trgovcev",
+    "Indeks strahu in pohlepa je pri 19, dražja nafta in višji donosi obveznic pritiskajo na tvegane naložbe"
+   ],
+   "m": "Po dopoldanskem padcu se je trg zvečer umiril, a razpoloženje ostaja v območju skrajnega strahu. Ob prazničnem, tankem trgovanju so lahko premiki večji, pravi odziv borz pa bo viden v ponedeljek."
+  },
   {
    "t": "15:00",
    "k": [
