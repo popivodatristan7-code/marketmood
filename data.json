@@ -1,24 +1,24 @@
 {
- "updated": "2027-01-01T07:50:00+01:00",
- "snapshot": "1. 1. 2027 ob 07:37 · vir: CoinPaprika",
+ "updated": "2027-01-01T14:45:00+01:00",
+ "snapshot": "1. 1. 2027 ob 14:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 46799,
-   "d": -3.6,
-   "w": 1.3
+   "p": 46956,
+   "d": -3,
+   "w": 1.9
   },
   {
    "id": "ethereum",
-   "p": 1518,
-   "d": -2.7,
-   "w": 3.8
+   "p": 1540,
+   "d": -1.1,
+   "w": 4.3
   },
   {
    "id": "solana",
-   "p": 56.98,
-   "d": -1.7,
-   "w": -0.7
+   "p": 57.83,
+   "d": -2.4,
+   "w": 1.1
   },
   {
    "id": "nvidia",
@@ -28,29 +28,29 @@
   },
   {
    "id": "ripple",
-   "p": 0.704,
-   "d": -3,
-   "w": -7.3
+   "p": 0.712,
+   "d": -0.7,
+   "w": -6.5
   },
   {
    "id": "pepe",
-   "p": 0.00000355,
-   "d": -4.6,
-   "w": -2.7
+   "p": 0.00000353,
+   "d": -4.1,
+   "w": -4
   },
   {
    "id": "pax-gold",
-   "p": 108.33,
-   "d": 0.3,
+   "p": 108.35,
+   "d": -0.2,
    "w": 0.1
   }
  ],
  "market": {
-  "cap": 1885972981281,
-  "chg": -2.7,
-  "dom": 52.7,
-  "vol": 58924132100,
-  "note": "Posnetek: 1. 1. 2027 ob 07:37 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1896293393603,
+  "chg": -1.8,
+  "dom": 52.5,
+  "vol": 51297190257,
+  "note": "Posnetek: 1. 1. 2027 ob 14:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   13,
@@ -206,24 +206,67 @@
  "news": [
   {
    "k": [
+    "ripple"
+   ],
+   "cat": "Trg",
+   "h": "Ripple ima na voljo novo milijardo XRP iz skrbniškega računa",
+   "x": "Z novim mesecem se je sprostila redna mesečna milijarda XRP v vrednosti skoraj 750 milijonov $, XRP pa se je gibal okoli 0,75 $ in je v tednu izgubil skoraj 9 %.",
+   "src": "crypto.news",
+   "url": "https://crypto.news/xrp-price-075-1-billion-escrow-release/"
+  },
+  {
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "ripple",
+    "solana"
+   ],
+   "cat": "Fed",
+   "h": "Trgi računajo z novim dvigom obrestne mere januarja",
+   "x": "Po decembrskem dvigu na 4,00 do 4,25 % terminski trgi ocenjujejo, da je verjetnost novega dviga na zasedanju Feda 26. in 27. januarja okoli 85 %.",
+   "src": "VuFine",
+   "url": "https://vufine.com/bitcoin-price-today-january-1-2027/"
+  },
+  {
+   "k": [
+    "solana"
+   ],
+   "cat": "Omrežje",
+   "h": "Solana z rekordnim mesecem prenosov stablecoinov",
+   "x": "Omrežje je decembra zabeležilo rekordno število prenosov stablecoinov, v ameriške ETF-je za solano pa je 30. decembra priteklo okoli 5,4 milijona $.",
+   "src": "Coin Gabbar",
+   "url": "https://www.coingabbar.com/en/solana-news-stablecoin-record-quantum-tool"
+  },
+  {
+   "k": [
+    "ethereum",
+    "bitcoin",
+    "ripple"
+   ],
+   "cat": "Koledar",
+   "h": "Januar prinaša nadgradnjo Ethereuma in pomembne podatke iz ZDA",
+   "x": "Med ključnimi datumi meseca so poročilo o zaposlovanju 8. januarja, inflacija 13. januarja, nadgradnja Ethereuma Glamsterdam 26. januarja in odločitev Feda 27. januarja.",
+   "src": "CoinsProbe",
+   "url": "https://coinsprobe.com/january-2027-crypto-calendar-6-dates-that-could-shake-btc-eth-xrp/"
+  },
+  {
+   "k": [
+    "pax-gold"
+   ],
+   "cat": "Zlato",
+   "h": "Analitiki po lanskem padcu za zlato pričakujejo počasno okrevanje",
+   "x": "Zlato je lani s ravni nad 5.400 $ zdrsnilo proti 3.500 $ za unčo, večje banke pa za letos večinoma napovedujejo vrednosti med 4.200 in 4.650 $, ob novih dvigih obrestnih mer pa tudi nižje.",
+   "src": "FX Leaders",
+   "url": "https://www.fxleaders.com/news/2027/01/01/gold-faces-choppy-recovery-in-2027-after-historic-pullback/"
+  },
+  {
+   "k": [
     "bitcoin",
     "ethereum"
    ],
    "cat": "Makro",
    "h": "Bitcoin v novo leto nižje zaradi napetosti okoli Irana",
    "x": "Po poročilih, da ZDA razmišljajo o novih napadih na Iran, je nafta Brent poskočila za okoli 7 %, bitcoin pa je v 24 urah izgubil okoli 4 % in padel pod 50.000 $.",
-   "src": "crypto.news",
-   "url": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
-  },
-  {
-   "k": [
-    "bitcoin",
-    "pax-gold",
-    "nvidia"
-   ],
-   "cat": "Fed",
-   "h": "Donos 10-letnih obveznic leto končal nad 5 %",
-   "x": "Donos ameriških 10-letnih obveznic je leto 2026 sklenil pri okoli 5,2 %, kar se na koncu leta ni zgodilo od leta 2001, višji donosi pa obremenjujejo tvegane naložbe.",
    "src": "crypto.news",
    "url": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
   },
@@ -239,17 +282,6 @@
   },
   {
    "k": [
-    "ethereum",
-    "bitcoin"
-   ],
-   "cat": "Trg",
-   "h": "Velik vlagatelj z bitcoina preklopil na stavo na eter",
-   "x": "Po podatkih Lookonchaina je velik vlagatelj zaprl pozicijo v bitcoinu z okoli 9 milijonov $ dobička in odprl 20-kratno vzvodno pozicijo na eter v vrednosti okoli 38 milijonov $.",
-   "src": "crypto.news",
-   "url": "https://crypto.news/ethereum-whale-37m-long-bitcoin-profit"
-  },
-  {
-   "k": [
     "nvidia"
    ],
    "cat": "Delnice",
@@ -257,19 +289,31 @@
    "x": "NVIDIA je padla za 1,3 % na 134,85 $, S&P 500 in Nasdaq pa za okoli 0,9 do 1 %, ob tem pa so vlagatelje skrbele preiskava preprodaje čipov v Singapurju in nova izvozna pravila.",
    "src": "The Motley Fool",
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/"
-  },
-  {
-   "k": [
-    "pax-gold"
-   ],
-   "cat": "Zlato",
-   "h": "Zlato se je zadnji dan okrepilo, a leto končalo z izgubo",
-   "x": "Terminska pogodba za zlato je 31. decembra pridobila 1,8 % na 3.596,70 $ za unčo, v celem letu 2026 pa je izgubila okoli 17 %, največ po letu 2013.",
-   "src": "El Fondo",
-   "url": "https://www.el-fondo.com/en/news/gold-closes-at-359670-but-ends-2026-down-1714"
   }
  ],
  "posts": [
+  {
+   "t": "15:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "ripple",
+    "solana",
+    "pax-gold"
+   ],
+   "h": "Kripto trg se čez dan nekoliko umirja, strah ostaja",
+   "o": [
+    "Eter je v 7 dneh višje za okoli 4 %, bitcoin za okoli 2 %",
+    "Padec celotnega kripto trga se je zmanjšal na okoli 2 % v 24 urah, XRP je skoraj na ničli",
+    "Solana je decembra postavila rekord pri prenosih stablecoinov, ETF-ji zanjo beležijo pritoke"
+   ],
+   "p": [
+    "Bitcoin je v 24 urah še vedno nižje za okoli 3 %, PEPE za okoli 4 %",
+    "Trgi pričakujejo nov dvig obrestne mere Feda konec januarja, kar običajno obremenjuje tvegane naložbe",
+    "Indeks strahu in pohlepa ostaja pri 19, XRP je v tednu izgubil okoli 6 %"
+   ],
+   "m": "Dopoldanski padec se je nekoliko ublažil, razpoloženje pa ostaja v območju skrajnega strahu. Za smer trga bodo ta mesec pomembni podatki o inflaciji in odločitev Feda."
+  },
   {
    "t": "08:00",
    "k": [
