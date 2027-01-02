@@ -1,24 +1,24 @@
 {
- "updated": "2027-01-02T07:50:00+01:00",
- "snapshot": "2. 1. 2027 ob 07:40 · vir: CoinPaprika",
+ "updated": "2027-01-02T14:45:00+01:00",
+ "snapshot": "2. 1. 2027 ob 14:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 44468,
-   "d": -4.8,
-   "w": -2.9
+   "p": 44626,
+   "d": -4.5,
+   "w": -3.3
   },
   {
    "id": "ethereum",
-   "p": 1446,
-   "d": -4.5,
-   "w": -0.8
+   "p": 1449,
+   "d": -5.4,
+   "w": -1.5
   },
   {
    "id": "solana",
-   "p": 54.49,
-   "d": -4.3,
-   "w": -2.4
+   "p": 54.56,
+   "d": -5.5,
+   "w": -3
   },
   {
    "id": "nvidia",
@@ -28,29 +28,29 @@
   },
   {
    "id": "ripple",
-   "p": 0.681,
-   "d": -3.1,
-   "w": -9.4
+   "p": 0.684,
+   "d": -3.4,
+   "w": -8.9
   },
   {
    "id": "pepe",
-   "p": 0.00000324,
-   "d": -8.9,
-   "w": -10.7
+   "p": 0.00000326,
+   "d": -7.6,
+   "w": -10.6
   },
   {
    "id": "pax-gold",
-   "p": 107.71,
-   "d": -0.5,
+   "p": 107.84,
+   "d": -0.3,
    "w": -0.7
   }
  ],
  "market": {
-  "cap": 1812145899149,
-  "chg": -3.9,
-  "dom": 52.1,
-  "vol": 50291699879,
-  "note": "Posnetek: 2. 1. 2027 ob 07:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1816589715514,
+  "chg": -4.2,
+  "dom": 52.2,
+  "vol": 53708414936,
+  "note": "Posnetek: 2. 1. 2027 ob 14:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
   6,
@@ -229,6 +229,16 @@
   },
   {
    "k": [
+    "bitcoin"
+   ],
+   "cat": "ETF",
+   "h": "Bitcoin ETF-ji na silvestrovo z manjšim odlivom",
+   "x": "Po predhodnih podatkih Farside so vlagatelji zadnji dan leta iz ameriških bitcoin ETF-jev neto umaknili okoli 32 milijonov $.",
+   "src": "CryptoTicker",
+   "url": "https://cryptoticker.io/en/crypto-market-january-2-2027/"
+  },
+  {
+   "k": [
     "bitcoin",
     "nvidia",
     "pax-gold"
@@ -238,6 +248,16 @@
    "x": "Na platformah, ki trgujejo tudi ob koncu tedna, se je ameriška nafta podražila za okoli 8 do 9 %, terminske pogodbe na S&P 500 pa so bile nižje za okoli 1 %, a gre za tanko trgovanje.",
    "src": "MLQ.ai",
    "url": "https://mlq.ai/news/bitcoin-slides-below-47000-as-us-and-israeli-strikes-on-iran-rattle-markets/"
+  },
+  {
+   "k": [
+    "pax-gold"
+   ],
+   "cat": "Zlato",
+   "h": "Zlato je leto 2026 končalo okoli 17 % nižje",
+   "x": "Unča zlata je lani zaključila pri okoli 3.579 $, zadnji dan z rastjo 1,5 %, trgovanje s terminskimi pogodbami pa se po napadih na Iran spet začne v nedeljo zvečer.",
+   "src": "FinanceFeeds",
+   "url": "https://financefeeds.com/gold-price-today-3579-saturday-week-ahead-iran-strikes-before-sunday-open-bull-3802-bear-3515/"
   },
   {
    "k": [
@@ -261,16 +281,6 @@
   },
   {
    "k": [
-    "pax-gold"
-   ],
-   "cat": "Zlato",
-   "h": "Zlato ostaja visoko ob napetostih na Bližnjem vzhodu",
-   "x": "Poročila kot razloge za visoko ceno zlata navajajo napade na Iran, a jo zavira močan dolar in pričakovanje novega dviga obrestne mere Feda.",
-   "src": "Business Today",
-   "url": "https://www.businesstoday.in/personal-finance/story/gold-silver-prices-on-january-2-2027-yellow-metal-nears-rs1-25-lakh-silver-edges-higher-check-latest-rates-here-576799-2027-01-02"
-  },
-  {
-   "k": [
     "bitcoin",
     "ethereum",
     "nvidia"
@@ -283,6 +293,29 @@
   }
  ],
  "posts": [
+  {
+   "t": "15:00",
+   "k": [
+    "bitcoin",
+    "ethereum",
+    "solana",
+    "ripple",
+    "pepe",
+    "pax-gold"
+   ],
+   "h": "Kripto trg ostaja pod pritiskom, strah se ne umirja",
+   "o": [
+    "Bitcoin se drži okoli 44.600 € in od jutra ni bistveno nadaljeval padca",
+    "Zlato je v evrih skoraj nespremenjeno (okoli −0,3 % v 24 urah) in se giblje mirneje od kripta",
+    "Odliv iz bitcoin ETF-jev na silvestrovo je bil z okoli 32 milijoni $ razmeroma majhen"
+   ],
+   "p": [
+    "Eter in solana sta v 24 urah izgubila okoli 5 %, PEPE skoraj 8 %, celoten kripto trg okoli 4 %",
+    "Indeks strahu in pohlepa je pri 12, globoko v območju skrajnega strahu",
+    "Zlato je lani izgubilo okoli 17 %, odziv terminskih trgov na napade na Iran pa bo viden šele v nedeljo zvečer"
+   ],
+   "m": "Razpoloženje ostaja zelo previdno, saj trgi čakajo, kako se bodo razmere okoli Irana razvijale. Pri takšnem strahu so lahko nihanja cen v obe smeri večja kot običajno."
+  },
   {
    "t": "08:00",
    "k": [
