@@ -1,24 +1,24 @@
 {
- "updated": "2027-01-01T19:50:00+01:00",
- "snapshot": "1. 1. 2027 ob 19:40 · vir: CoinPaprika",
+ "updated": "2027-01-02T07:50:00+01:00",
+ "snapshot": "2. 1. 2027 ob 07:40 · vir: CoinPaprika",
  "assets": [
   {
    "id": "bitcoin",
-   "p": 46520,
-   "d": -0.5,
-   "w": 1
+   "p": 44468,
+   "d": -4.8,
+   "w": -2.9
   },
   {
    "id": "ethereum",
-   "p": 1531,
-   "d": 1.7,
-   "w": 4.2
+   "p": 1446,
+   "d": -4.5,
+   "w": -0.8
   },
   {
    "id": "solana",
-   "p": 57.58,
-   "d": 2.4,
-   "w": 1.3
+   "p": 54.49,
+   "d": -4.3,
+   "w": -2.4
   },
   {
    "id": "nvidia",
@@ -28,32 +28,31 @@
   },
   {
    "id": "ripple",
-   "p": 0.712,
-   "d": 1.6,
-   "w": -6.3
+   "p": 0.681,
+   "d": -3.1,
+   "w": -9.4
   },
   {
    "id": "pepe",
-   "p": 0.00000348,
-   "d": -1.8,
-   "w": -4.3
+   "p": 0.00000324,
+   "d": -8.9,
+   "w": -10.7
   },
   {
    "id": "pax-gold",
-   "p": 108.31,
-   "d": -0.1,
-   "w": -0.1
+   "p": 107.71,
+   "d": -0.5,
+   "w": -0.7
   }
  ],
  "market": {
-  "cap": 1886367856046,
-  "chg": 0.7,
-  "dom": 52.4,
-  "vol": 40872882353,
-  "note": "Posnetek: 1. 1. 2027 ob 19:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
+  "cap": 1812145899149,
+  "chg": -3.9,
+  "dom": 52.1,
+  "vol": 50291699879,
+  "note": "Posnetek: 2. 1. 2027 ob 07:40 · vir: CoinPaprika. Na tvoji domeni v živo iz CoinGecka."
  },
  "fearGreed": [
-  13,
   6,
   9,
   8,
@@ -82,12 +81,13 @@
   12,
   10,
   19,
-  19
+  19,
+  12
  ],
  "event": {
-  "label": "Danes, 1. januarja",
-  "title": "Ameriške borze zaprte, kripto trg trguje naprej",
-  "text": "Zaradi novega leta so ameriške borze danes zaprte in se odprejo v ponedeljek, 4. januarja, kriptovalute pa se trgujejo tudi med prazniki, zato so lahko ob manjšem številu trgovcev premiki večji."
+  "label": "Ta vikend",
+  "title": "Napetosti okoli Irana, borze se odprejo v ponedeljek",
+  "text": "Po ameriško-izraelskih napadih na Iran se bo pravi odziv delnic, nafte in zlata pokazal ob odprtju ameriških borz v ponedeljek, 4. januarja, kripto trg pa se medtem trguje naprej."
  },
  "nvidia": {
   "title": "NVIDIA leto končala pri 134,85 $, pod pritiskom preiskave čipov",
@@ -202,37 +202,30 @@
    }
   ]
  },
- "newsDate": "Današnje novice, 1. januarja, z viri.",
+ "newsDate": "Današnje novice, 2. januarja, z viri.",
  "news": [
   {
    "k": [
-    "ripple"
-   ],
-   "cat": "Omrežje",
-   "h": "XRP Ledger ob prehodu v novo leto aktiviral varnostno nadgradnjo",
-   "x": "Popravek fixCleanup3_5_0 je 31. decembra podprlo 33 od 35 validatorjev, šest lanskih predlogov, med njimi za posojila in zasebnost, pa še čaka na dovolj podpore.",
-   "src": "crypto.news",
-   "url": "https://crypto.news/xrp-ledger-security-upgrade-2027"
-  },
-  {
-   "k": [
+    "bitcoin",
+    "ethereum",
     "solana"
    ],
    "cat": "Trg",
-   "h": "Trgovanje z izvedenimi posli na Solani najnižje v treh letih",
-   "x": "Tedenski obseg terminskih pogodb na omrežju Solana je padel na okoli 1,7 milijarde $, kar je skoraj 20 % manj kot teden prej, SOL pa se je gibal okoli 60 $.",
-   "src": "PrimeXBT",
-   "url": "https://primexbt.com/news/solana-holds-60-as-weekly-perps-volume-falls-to-lowest-since-january-2024"
+   "h": "Bitcoin po napadih na Iran padel pod 47.000 $",
+   "x": "Ko so ZDA in Izrael v petek znova napadli Iran, je bitcoin z več kot 51.000 $ ob koncu leta zdrsnil do okoli 46.500 $, eter in solana pa sta izgubila okoli 4 do 5 %.",
+   "src": "Bitcoin.com News",
+   "url": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
   },
   {
    "k": [
-    "pax-gold"
+    "bitcoin",
+    "ethereum"
    ],
-   "cat": "Zlato",
-   "h": "Zlato v novo leto nad 3.500 $, po najslabšem letu od 2013",
-   "x": "Ob tankem prazničnem trgovanju je zlato pridobilo okoli 1,7 % na približno 3.590 $ za unčo, potem ko je lani izgubilo okoli 17 %.",
-   "src": "USAGOLD",
-   "url": "https://www.usagold.com/daily-precious-metals-market-report-january-1-2027/"
+   "cat": "Trg",
+   "h": "Prisilna zapiranja pozicij za več kot 465 milijonov $",
+   "x": "Po podatkih Coinglassa je bilo v 24 urah prisilno zaprtih pozicij več kot 92.000 trgovcev, večinoma tistih, ki so stavili na rast.",
+   "src": "GNcrypto",
+   "url": "https://www.gncrypto.news/news/bitcoin-slides-46500-us-israeli-strikes-iran/"
   },
   {
    "k": [
@@ -241,121 +234,77 @@
     "pax-gold"
    ],
    "cat": "Makro",
-   "h": "Dražja nafta in višji donosi obveznic ob koncu leta",
-   "x": "Nafta Brent je zadnji dan leta poskočila za okoli 7 % na 90 $, donos 10-letnih ameriških obveznic pa se je dvignil na okoli 5,2 %, kar otežuje razmere za tvegane naložbe.",
-   "src": "Alertsify",
-   "url": "https://alertsify.com/blog/daily-briefing-2027-01-01"
-  },
-  {
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "ripple",
-    "solana"
-   ],
-   "cat": "Fed",
-   "h": "Trgi računajo z novim dvigom obrestne mere januarja",
-   "x": "Po decembrskem dvigu na 4,00 do 4,25 % terminski trgi ocenjujejo, da je verjetnost novega dviga na zasedanju Feda 26. in 27. januarja okoli 85 %.",
-   "src": "VuFine",
-   "url": "https://vufine.com/bitcoin-price-today-january-1-2027/"
-  },
-  {
-   "k": [
-    "bitcoin"
-   ],
-   "cat": "Analiza",
-   "h": "Bitcoin pod povprečno nakupno ceno imetnikov",
-   "x": "Po podatkih CryptoQuanta je bitcoin v zadnjih 25 dneh skoraj vsak dan zaključil pod t. i. realizirano ceno okoli 49.400 $, kot največje tveganje za leto 2027 pa analitiki navajajo zamudo pri kvantno varni nadgradnji.",
-   "src": "The Crypto Times",
-   "url": "https://www.cryptotimes.io/2027/01/01/bitcoin-enters-2027-near-49k-cryptoquant-projects-99k-price-with-post-quantum-caveat/"
+   "h": "Nafta v vikend trgovanju višje za okoli 8 %",
+   "x": "Na platformah, ki trgujejo tudi ob koncu tedna, se je ameriška nafta podražila za okoli 8 do 9 %, terminske pogodbe na S&P 500 pa so bile nižje za okoli 1 %, a gre za tanko trgovanje.",
+   "src": "MLQ.ai",
+   "url": "https://mlq.ai/news/bitcoin-slides-below-47000-as-us-and-israeli-strikes-on-iran-rattle-markets/"
   },
   {
    "k": [
     "ripple"
    ],
    "cat": "Trg",
-   "h": "Ripple ima na voljo novo milijardo XRP iz skrbniškega računa",
-   "x": "Z novim mesecem se je sprostila redna mesečna milijarda XRP v vrednosti skoraj 750 milijonov $, XRP pa se je gibal okoli 0,75 $ in je v tednu izgubil skoraj 9 %.",
+   "h": "Ripple sprostil milijardo XRP, 700 milijonov spet zaklenil",
+   "x": "Od januarske milijarde XRP iz skrbniškega računa je Ripple okoli 700 milijonov vrnil v nove pogodbe, zaklenjene do leta 2029, v skrbništvu pa ostaja okoli 30,5 milijarde XRP.",
    "src": "crypto.news",
-   "url": "https://crypto.news/xrp-price-075-1-billion-escrow-release/"
+   "url": "https://crypto.news/ripple-unlocks-1-billion-xrp-january-2027-escrow"
   },
   {
    "k": [
+    "solana"
+   ],
+   "cat": "Omrežje",
+   "h": "Solana zadnji dan leta z rekordom transakcij",
+   "x": "Omrežje je 31. decembra obdelalo okoli 222 milijonov transakcij brez glasov validatorjev, kar je več od prejšnjega vrha avgusta.",
+   "src": "KuCoin News",
+   "url": "https://kucoin.com/news/insight/SOL/6b3875147f54ca0007a1e54d"
+  },
+  {
+   "k": [
+    "pax-gold"
+   ],
+   "cat": "Zlato",
+   "h": "Zlato ostaja visoko ob napetostih na Bližnjem vzhodu",
+   "x": "Poročila kot razloge za visoko ceno zlata navajajo napade na Iran, a jo zavira močan dolar in pričakovanje novega dviga obrestne mere Feda.",
+   "src": "Business Today",
+   "url": "https://www.businesstoday.in/personal-finance/story/gold-silver-prices-on-january-2-2027-yellow-metal-nears-rs1-25-lakh-silver-edges-higher-check-latest-rates-here-576799-2027-01-02"
+  },
+  {
+   "k": [
+    "bitcoin",
+    "ethereum",
     "nvidia"
    ],
-   "cat": "Delnice",
-   "h": "NVIDIA in Wall Street zadnji dan leta v minusu",
-   "x": "NVIDIA je padla za 1,3 % na 134,85 $, S&P 500 in Nasdaq pa za okoli 0,9 do 1 %, ob tem pa so vlagatelje skrbele preiskava preprodaje čipov v Singapurju in nova izvozna pravila.",
-   "src": "The Motley Fool",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/"
+   "cat": "Fed",
+   "h": "Januarja pomembni podatki o zaposlovanju, inflaciji in Fed",
+   "x": "Poročilo o zaposlovanju v ZDA bo 8. januarja, nekaj dni kasneje podatki o inflaciji, Fed pa o obrestni meri odloča 26. in 27. januarja.",
+   "src": "Finwire (crypto.news)",
+   "url": "https://finwire.io/news/crypto-news/crypto-market-outlook-for-january-2027-5-things-to-watch"
   }
  ],
  "posts": [
-  {
-   "t": "20:00",
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "solana",
-    "ripple",
-    "pax-gold"
-   ],
-   "h": "Kripto trg se zvečer stabilizira, razpoloženje ostaja prestrašeno",
-   "o": [
-    "Celotni kripto trg je v 24 urah rahlo v plusu (okoli 0,7 %), eter in solana sta višje za okoli 2 %",
-    "XRP Ledger je aktiviral varnostno nadgradnjo, XRP je v 24 urah višje za okoli 1,6 %",
-    "Zlato je v dolarjih ob praznikih pridobilo okoli 1,7 %"
-   ],
-   "p": [
-    "Bitcoin ostaja pod 50.000 $ in pod povprečno nakupno ceno imetnikov",
-    "Trgovanje z izvedenimi posli na Solani je najnižje v treh letih, kar kaže na manjše zanimanje trgovcev",
-    "Indeks strahu in pohlepa je pri 19, dražja nafta in višji donosi obveznic pritiskajo na tvegane naložbe"
-   ],
-   "m": "Po dopoldanskem padcu se je trg zvečer umiril, a razpoloženje ostaja v območju skrajnega strahu. Ob prazničnem, tankem trgovanju so lahko premiki večji, pravi odziv borz pa bo viden v ponedeljek."
-  },
-  {
-   "t": "15:00",
-   "k": [
-    "bitcoin",
-    "ethereum",
-    "ripple",
-    "solana",
-    "pax-gold"
-   ],
-   "h": "Kripto trg se čez dan nekoliko umirja, strah ostaja",
-   "o": [
-    "Eter je v 7 dneh višje za okoli 4 %, bitcoin za okoli 2 %",
-    "Padec celotnega kripto trga se je zmanjšal na okoli 2 % v 24 urah, XRP je skoraj na ničli",
-    "Solana je decembra postavila rekord pri prenosih stablecoinov, ETF-ji zanjo beležijo pritoke"
-   ],
-   "p": [
-    "Bitcoin je v 24 urah še vedno nižje za okoli 3 %, PEPE za okoli 4 %",
-    "Trgi pričakujejo nov dvig obrestne mere Feda konec januarja, kar običajno obremenjuje tvegane naložbe",
-    "Indeks strahu in pohlepa ostaja pri 19, XRP je v tednu izgubil okoli 6 %"
-   ],
-   "m": "Dopoldanski padec se je nekoliko ublažil, razpoloženje pa ostaja v območju skrajnega strahu. Za smer trga bodo ta mesec pomembni podatki o inflaciji in odločitev Feda."
-  },
   {
    "t": "08:00",
    "k": [
     "bitcoin",
     "ethereum",
+    "solana",
     "ripple",
-    "pax-gold",
-    "nvidia"
+    "pepe",
+    "pax-gold"
    ],
-   "h": "Novo leto se začenja s padcem kripta in skrajnim strahom",
+   "h": "Napadi na Iran potisnili kripto trg navzdol, strah se je okrepil",
    "o": [
-    "Bitcoin je v 7 dneh še vedno višje za okoli 1 %, eter za okoli 4 %",
-    "Zlato je zadnji dan leta pridobilo okoli 1,8 %, v evrih je stabilno",
-    "Prisilna zapiranja pozicij so se v zadnjih 24 urah zmanjšala za okoli dve tretjini, kar kaže na mirnejše trgovanje"
+    "Zlato je v evrih skoraj nespremenjeno (okoli −0,5 % v 24 urah), kar kaže na mirnejše gibanje kot pri kriptu",
+    "Ripple je večino januarske milijarde XRP spet zaklenil do leta 2029, zato na trg ne pride vsa naenkrat",
+    "Solana je zadnji dan leta obdelala rekordno število transakcij"
    ],
    "p": [
-    "Bitcoin je v 24 urah izgubil okoli 4 %, XRP in PEPE okoli 3 do 5 %, XRP je v tednu nižje za okoli 7 %",
-    "Napetosti okoli Irana so dvignile ceno nafte, donos 10-letnih obveznic je leto končal nad 5 %",
-    "Indeks strahu in pohlepa ostaja pri 19, NVIDIA je leto končala z 1,3 % padcem"
+    "Bitcoin je v 24 urah izgubil okoli 5 %, eter in solana okoli 4 %, PEPE skoraj 9 %",
+    "Prisilna zapiranja pozicij so presegla 465 milijonov $, indeks strahu in pohlepa je padel z 19 na 12",
+    "Nafta se je v vikend trgovanju podražila za okoli 8 %, trgi pa pričakujejo nov dvig obrestne mere Feda"
    ],
-   "m": "Razpoloženje na začetku leta ostaja zelo previdno, saj na trg vplivajo geopolitika in visoke obrestne mere. Ker so ameriške borze danes zaprte, bo odziv delnic viden šele v ponedeljek."
+   "m": "Geopolitične napetosti so povečale previdnost in razpoloženje je globoko v območju skrajnega strahu. Ker so borze čez vikend zaprte, bo širši odziv trgov viden šele v ponedeljek."
   }
  ]
 }
